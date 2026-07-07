@@ -1,0 +1,20 @@
+Pattern,Category,Confidence,Active
+total greenhouse gas,Direct GHG,1.00,TRUE
+greenhouse gas,Direct GHG,1.00,TRUE
+carbon dioxide emissions,Component,1.00,TRUE
+co2 emissions,Component,1.00,TRUE
+methane emissions,Component,1.00,TRUE
+ch4 emissions,Component,1.00,TRUE
+nitrous oxide emissions,Component,1.00,TRUE
+n2o emissions,Component,1.00,TRUE
+fluorinated gas,Component,1.00,TRUE
+f-gas,Component,1.00,TRUE
+emission intensity,Derived,0.95,TRUE
+emissions intensity,Derived,0.95,TRUE
+per capita emissions,Derived,0.95,TRUE
+emissions per capita,Derived,0.95,TRUE
+carbon intensity,Derived,0.90,TRUE
+emissions growth,Derived,0.90,TRUE
+emission growth,Derived,0.90,TRUE
+lulucf,Derived,0.85,TRUE
+co2e,Derived,0.80,TRUE
