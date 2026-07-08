@@ -1,0 +1,7 @@
+Category,MatchedPattern,N
+Derived,co2e,21
+Derived,lulucf,12
+Direct GHG,total greenhouse gas,2
+Target,TARGET_VARIABLE,2
+Derived,carbon intensity,2
+Component,f-gas,1

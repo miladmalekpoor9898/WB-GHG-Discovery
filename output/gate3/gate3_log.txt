@@ -1,0 +1,9 @@
+=========================================
+GIAF v2.0 - Gate 3 - Stage 3.1
+Load & Validate Gate 2 Outputs
+=========================================
+Timestamp                 : 2026-07-08 14:53:03.678915
+Candidate indicators      : 585
+Indicators missing IPS    : 46
+Performance rows (test)   : 2156
+=========================================

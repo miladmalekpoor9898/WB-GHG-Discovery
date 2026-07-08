@@ -1,0 +1,11 @@
+Rank,Indicator Code,Indicator Name,DQS,IPS,RS,GDS,Tier
+1,IP.JRN.ARTC.SC,Scientific and technical journal articles,94.06,76.25,91.64,87.22,B
+2,ER.FSH.CAPT.MT,Capture fisheries production (metric tons),98.33,73.29,85.49,86.36,B
+3,AG.PRD.CREL.MT,Cereal production (metric tons),93.16,80.79,82.59,86.19,B
+4,IS.AIR.DPRT,"Air transport, registered carrier departures worldwide",87.39,78.29,93.23,85.67,B
+5,ER.FSH.PROD.MT,Total fisheries production (metric tons),98.55,72.35,83.43,85.6,B
+6,IT.CEL.SETS,Mobile cellular subscriptions,96.03,72.92,83.27,84.75,B
+7,ER.FSH.AQUA.MT,Aquaculture production (metric tons),96.37,66.47,74.38,80.41,B
+8,IS.AIR.GOOD.MT.K1,"Air transport, freight (million ton-km)",85.84,73.33,69.99,77.5,C
+9,AG.LND.FRST.K2,Forest area (sq. km),96.72,68.57,59.14,77.47,C
+10,SP.RUR.TOTL,Rural population,99.25,66.81,55.73,77.02,C

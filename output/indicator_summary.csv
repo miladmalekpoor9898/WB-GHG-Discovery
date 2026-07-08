@@ -1,0 +1,1487 @@
+Indicator Code,Indicator Name,countries,observations,avg_missing,keep
+EG.CFT.ACCS.ZS,Access to clean fuels and technologies for cooking (% of population),266,5688,0.109022556390977,TRUE
+EG.CFT.ACCS.RU.ZS,"Access to clean fuels and technologies for cooking, rural (% of rural population)",266,5688,0.109022556390977,TRUE
+EG.CFT.ACCS.UR.ZS,"Access to clean fuels and technologies for cooking, urban (% of urban population)",266,5688,0.109022556390977,TRUE
+EG.ELC.ACCS.ZS,Access to electricity (% of population),266,6287,0.0151942355889724,TRUE
+EG.ELC.ACCS.RU.ZS,"Access to electricity, rural (% of rural population)",266,5995,0.0609335839598997,TRUE
+EG.ELC.ACCS.UR.ZS,"Access to electricity, urban (% of urban population)",266,6237,0.0230263157894737,TRUE
+FX.OWN.TOTL.ZS,Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+),266,653,0.897713032581456,FALSE
+FX.OWN.TOTL.FE.ZS,"Account ownership at a financial institution or with a mobile-money-service provider, female (% of population ages 15+)",266,627,0.901785714285716,FALSE
+FX.OWN.TOTL.MA.ZS,"Account ownership at a financial institution or with a mobile-money-service provider, male (% of population ages 15+)",266,627,0.901785714285716,FALSE
+FX.OWN.TOTL.OL.ZS,"Account ownership at a financial institution or with a mobile-money-service provider, older adults (% of population ages 25+)",266,627,0.901785714285716,FALSE
+FX.OWN.TOTL.40.ZS,"Account ownership at a financial institution or with a mobile-money-service provider, poorest 40% (% of population ages 15+)",266,615,0.903665413533836,FALSE
+FX.OWN.TOTL.PL.ZS,"Account ownership at a financial institution or with a mobile-money-service provider, primary education or less (% of population ages 15+)",266,626,0.901942355889726,FALSE
+FX.OWN.TOTL.60.ZS,"Account ownership at a financial institution or with a mobile-money-service provider, richest 60% (% of population ages 15+)",266,615,0.903665413533836,FALSE
+FX.OWN.TOTL.SO.ZS,"Account ownership at a financial institution or with a mobile-money-service provider, secondary education or more (% of population ages 15+)",266,626,0.901942355889726,FALSE
+FX.OWN.TOTL.YG.ZS,"Account ownership at a financial institution or with a mobile-money-service provider, young adults (% of population ages 15-24)",266,627,0.901785714285716,FALSE
+per_si_allsi.adq_pop_tot,Adequacy of social insurance programs (% of total welfare of beneficiary households),266,495,0.922462406015038,FALSE
+per_allsp.adq_pop_tot,Adequacy of social protection and labor programs (% of total welfare of beneficiary households),266,541,0.915256892230577,FALSE
+per_sa_allsa.adq_pop_tot,Adequacy of social safety net programs (% of total welfare of beneficiary households),266,479,0.924968671679198,FALSE
+per_lm_alllm.adq_pop_tot,Adequacy of unemployment benefits and ALMP (% of total welfare of beneficiary households),266,113,0.982299498746868,FALSE
+SE.PRM.TENR,"Adjusted net enrollment rate, primary (% of primary school age children)",266,2871,0.550281954887218,FALSE
+SE.PRM.TENR.FE,"Adjusted net enrollment rate, primary, female (% of primary school age children)",266,2118,0.668233082706767,FALSE
+SE.PRM.TENR.MA,"Adjusted net enrollment rate, primary, male (% of primary school age children)",266,2111,0.669329573934837,FALSE
+NY.ADJ.NNTY.KD.ZG,Adjusted net national income (annual % growth),266,3728,0.416040100250626,TRUE
+NY.ADJ.NNTY.KD,Adjusted net national income (constant 2015 US$),266,3748,0.412907268170425,TRUE
+NY.ADJ.NNTY.CD,Adjusted net national income (current US$),266,4890,0.234022556390978,TRUE
+NY.ADJ.NNTY.PC.KD.ZG,Adjusted net national income per capita (annual % growth),266,3728,0.416040100250626,TRUE
+NY.ADJ.NNTY.PC.KD,Adjusted net national income per capita (constant 2015 US$),266,3748,0.412907268170425,TRUE
+NY.ADJ.NNTY.PC.CD,Adjusted net national income per capita (current US$),266,4890,0.234022556390978,TRUE
+NY.ADJ.SVNX.GN.ZS,"Adjusted net savings, excluding particulate emission damage (% of GNI)",266,4118,0.354949874686717,TRUE
+NY.ADJ.SVNX.CD,"Adjusted net savings, excluding particulate emission damage (current US$)",266,3130,0.509711779448621,FALSE
+NY.ADJ.SVNG.GN.ZS,"Adjusted net savings, including particulate emission damage (% of GNI)",266,4012,0.371553884711779,TRUE
+NY.ADJ.SVNG.CD,"Adjusted net savings, including particulate emission damage (current US$)",266,3030,0.525375939849623,FALSE
+NY.ADJ.DCO2.GN.ZS,Adjusted savings: carbon dioxide damage (% of GNI),266,5305,0.169016290726817,TRUE
+NY.ADJ.DCO2.CD,Adjusted savings: carbon dioxide damage (current US$),266,4592,0.280701754385965,TRUE
+NY.ADJ.DKAP.GN.ZS,Adjusted savings: consumption of fixed capital (% of GNI),266,5308,0.168546365914787,TRUE
+NY.ADJ.DKAP.CD,Adjusted savings: consumption of fixed capital (current US$),266,4424,0.307017543859648,TRUE
+NY.ADJ.AEDU.GN.ZS,Adjusted savings: education expenditure (% of GNI),266,5453,0.145833333333333,TRUE
+NY.ADJ.AEDU.CD,Adjusted savings: education expenditure (current US$),266,4114,0.355576441102755,TRUE
+NY.ADJ.DNGY.GN.ZS,Adjusted savings: energy depletion (% of GNI),266,5227,0.181234335839599,TRUE
+NY.ADJ.DNGY.CD,Adjusted savings: energy depletion (current US$),266,4525,0.291196741854636,TRUE
+NY.ADJ.ICTR.GN.ZS,Adjusted savings: gross savings (% of GNI),266,4369,0.3156328320802,TRUE
+NY.ADJ.DMIN.GN.ZS,Adjusted savings: mineral depletion (% of GNI),266,5358,0.160714285714286,TRUE
+NY.ADJ.DMIN.CD,Adjusted savings: mineral depletion (current US$),266,4771,0.252662907268171,TRUE
+NY.ADJ.DRES.GN.ZS,Adjusted savings: natural resources depletion (% of GNI),266,4899,0.232612781954888,TRUE
+NY.ADJ.DFOR.GN.ZS,Adjusted savings: net forest depletion (% of GNI),266,4937,0.226660401002507,TRUE
+NY.ADJ.DFOR.CD,Adjusted savings: net forest depletion (current US$),266,4030,0.368734335839598,TRUE
+NY.ADJ.NNAT.GN.ZS,Adjusted savings: net national savings (% of GNI),266,4357,0.317512531328321,TRUE
+NY.ADJ.NNAT.CD,Adjusted savings: net national savings (current US$),266,3368,0.472431077694235,TRUE
+NY.ADJ.DPEM.GN.ZS,Adjusted savings: particulate emission damage (% of GNI),266,4846,0.240914786967419,TRUE
+NY.ADJ.DPEM.CD,Adjusted savings: particulate emission damage (current US$),266,3865,0.394580200501252,TRUE
+SP.ADO.TFRT,"Adolescent fertility rate (births per 1,000 women ages 15-19)",266,6360,0.0037593984962406,TRUE
+SE.SEC.UNER.LO.ZS,Adolescents out of school (% of lower secondary school age),266,2803,0.5609335839599,FALSE
+SE.SEC.UNER.LO.FE.ZS,"Adolescents out of school, female (% of female lower secondary school age)",266,2283,0.642387218045113,FALSE
+SE.SEC.UNER.LO.MA.ZS,"Adolescents out of school, male (% of male lower secondary school age)",266,2283,0.642387218045113,FALSE
+SH.HIV.INCD.TL,Adults (ages 15+) and children (ages 0-14) newly infected with HIV,266,3499,0.451911027568922,TRUE
+SH.HIV.INCD,Adults (ages 15-49) newly infected with HIV,266,3355,0.474467418546366,TRUE
+SP.POP.DPND,Age dependency ratio (% of working-age population),266,6360,0.0037593984962406,TRUE
+SP.POP.DPND.OL,"Age dependency ratio, old (% of working-age population)",266,6360,0.0037593984962406,TRUE
+SP.POP.DPND.YG,"Age dependency ratio, young (% of working-age population)",266,6360,0.0037593984962406,TRUE
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),266,1215,0.80968045112782,FALSE
+AG.LND.AGRI.ZS,Agricultural land (% of land area),266,6106,0.043546365914787,TRUE
+AG.LND.AGRI.K2,Agricultural land (sq. km),266,6118,0.0416666666666667,TRUE
+TX.VAL.AGRI.ZS.UN,Agricultural raw materials exports (% of merchandise exports),266,5092,0.202380952380952,TRUE
+TM.VAL.AGRI.ZS.UN,Agricultural raw materials imports (% of merchandise imports),266,5129,0.196585213032582,TRUE
+NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing, value added (% of GDP)",266,5821,0.0881892230576441,TRUE
+NV.AGR.TOTL.KD.ZG,"Agriculture, forestry, and fishing, value added (annual % growth)",266,5545,0.131422305764411,TRUE
+NV.AGR.TOTL.KD,"Agriculture, forestry, and fishing, value added (constant 2015 US$)",266,5549,0.130795739348371,TRUE
+NV.AGR.TOTL.KN,"Agriculture, forestry, and fishing, value added (constant LCU)",266,4460,0.301378446115288,TRUE
+NV.AGR.TOTL.CN,"Agriculture, forestry, and fishing, value added (current LCU)",266,4673,0.268013784461153,TRUE
+NV.AGR.TOTL.CD,"Agriculture, forestry, and fishing, value added (current US$)",266,5817,0.0888157894736842,TRUE
+NV.AGR.EMPL.KD,"Agriculture, forestry, and fishing, value added per worker (constant 2015 US$)",266,5188,0.18734335839599,TRUE
+IS.AIR.GOOD.MT.K1,"Air transport, freight (million ton-km)",266,4579,0.282738095238095,TRUE
+IS.AIR.PSGR,"Air transport, passengers carried",266,4727,0.259555137844612,TRUE
+IS.AIR.DPRT,"Air transport, registered carrier departures worldwide",266,4727,0.259555137844612,TRUE
+EG.USE.COMM.CL.ZS,Alternative and nuclear energy (% of total energy use),266,4702,0.263471177944862,TRUE
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",266,4373,0.31500626566416,TRUE
+ER.H2O.FWDM.ZS,"Annual freshwater withdrawals, domestic (% of total freshwater withdrawal)",266,4344,0.319548872180451,TRUE
+ER.H2O.FWIN.ZS,"Annual freshwater withdrawals, industry (% of total freshwater withdrawal)",266,4307,0.325344611528822,TRUE
+ER.H2O.FWTL.ZS,"Annual freshwater withdrawals, total (% of internal resources)",266,4334,0.321115288220552,TRUE
+ER.H2O.FWTL.K3,"Annual freshwater withdrawals, total (billion cubic meters)",266,4420,0.307644110275689,TRUE
+SI.SPR.PC40.ZG,"Annualized average growth rate in per capita real survey mean consumption or income, bottom 40% of population (%)",266,102,0.984022556390979,FALSE
+SI.SPR.PCAP.ZG,"Annualized average growth rate in per capita real survey mean consumption or income, total population (%)",266,102,0.984022556390979,FALSE
+SH.HIV.ARTC.ZS,Antiretroviral therapy coverage (% of people living with HIV),266,3942,0.382518796992481,TRUE
+SH.HIV.PMTC.ZS,Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV),266,2304,0.639097744360902,FALSE
+ER.FSH.AQUA.MT,Aquaculture production (metric tons),266,6269,0.0180137844611529,TRUE
+AG.LND.ARBL.ZS,Arable land (% of land area),266,6012,0.0582706766917293,TRUE
+AG.LND.ARBL.HA.PC,Arable land (hectares per person),266,6060,0.0507518796992481,TRUE
+AG.LND.ARBL.HA,Arable land (hectares),266,4908,0.231203007518797,TRUE
+SH.STA.ARIC.ZS,ARI treatment (% of children under 5 taken to a health provider),266,436,0.93170426065163,FALSE
+MS.MIL.TOTL.TF.ZS,Armed forces personnel (% of total labor force),266,4396,0.31140350877193,TRUE
+MS.MIL.TOTL.P1,"Armed forces personnel, total",266,4436,0.305137844611529,TRUE
+MS.MIL.XPRT.KD,Arms exports (SIPRI trend indicator values),266,1475,0.768953634085213,FALSE
+MS.MIL.MPRT.KD,Arms imports (SIPRI trend indicator values),266,3672,0.424812030075188,TRUE
+SM.POP.ASYS.EA,Asylum-seekers by country or territory of asylum,266,4977,0.220394736842105,TRUE
+SM.POP.ASYS.EO,Asylum-seekers by country or territory of origin,266,5652,0.114661654135338,TRUE
+FB.ATM.TOTL.P5,"Automated teller machines (ATMs) (per 100,000 adults)",266,4231,0.337249373433584,TRUE
+AG.LND.PRCP.MM,Average precipitation in depth (mm per year),266,4160,0.348370927318297,TRUE
+IC.CUS.DURS.EX,Average time to clear exports through customs (days),266,429,0.932800751879699,FALSE
+IC.CUS.DURS.IM,Average time to clear imports through customs (days),266,432,0.93233082706767,FALSE
+SI.RMT.COST.OB.ZS,Average transaction cost of sending remittances from a specific country (%),266,353,0.94470551378446,FALSE
+SI.RMT.COST.IB.ZS,Average transaction cost of sending remittances to a specific country (%),266,780,0.877819548872179,FALSE
+SL.TLF.0714.SW.TM,"Average working hours of children, study and work, ages 7-14 (hours per week)",266,131,0.979479949874687,FALSE
+SL.TLF.0714.SW.FE.TM,"Average working hours of children, study and work, female, ages 7-14 (hours per week)",266,131,0.979479949874687,FALSE
+SL.TLF.0714.SW.MA.TM,"Average working hours of children, study and work, male, ages 7-14 (hours per week)",266,131,0.979479949874687,FALSE
+SL.TLF.0714.WK.TM,"Average working hours of children, working only, ages 7-14 (hours per week)",266,124,0.980576441102757,FALSE
+SL.TLF.0714.WK.FE.TM,"Average working hours of children, working only, female, ages 7-14 (hours per week)",266,122,0.980889724310777,FALSE
+SL.TLF.0714.WK.MA.TM,"Average working hours of children, working only, male, ages 7-14 (hours per week)",266,124,0.980576441102757,FALSE
+FB.BNK.CAPA.ZS,Bank capital to assets ratio (%),266,2061,0.677161654135339,FALSE
+FD.RES.LIQU.AS.ZS,Bank liquid reserves to bank assets ratio (%),266,3964,0.379072681704262,TRUE
+FB.AST.NPER.ZS,Bank nonperforming loans to total gross loans (%),266,2105,0.670269423558897,FALSE
+VC.BTL.DETH,Battle-related deaths (number of people),266,987,0.845394736842105,FALSE
+per_si_allsi.ben_q1_tot,Benefit incidence of social insurance programs to poorest quintile (% of total social insurance benefits),266,496,0.922305764411028,FALSE
+per_allsp.ben_q1_tot,Benefit incidence of social protection and labor programs to poorest quintile (% of total SPL benefits),266,542,0.915100250626567,FALSE
+per_sa_allsa.ben_q1_tot,Benefit incidence of social safety net programs to poorest quintile (% of total safety net benefits),266,480,0.924812030075188,FALSE
+per_lm_alllm.ben_q1_tot,Benefit incidence of unemployment benefits and ALMP to poorest quintile (% of total U/ALMP benefits),266,113,0.982299498746868,FALSE
+TM.TAX.MRCH.BC.ZS,"Binding coverage, all products (%)",266,3028,0.525689223057644,FALSE
+TM.TAX.MANF.BC.ZS,"Binding coverage, manufactured products (%)",266,3028,0.525689223057644,FALSE
+TM.TAX.TCOM.BC.ZS,"Binding coverage, primary products (%)",266,3028,0.525689223057644,FALSE
+EN.BIR.THRD.NO,"Bird species, threatened",266,525,0.917763157894733,FALSE
+SP.DYN.CBRT.IN,"Birth rate, crude (per 1,000 people)",266,6360,0.0037593984962406,TRUE
+SH.STA.BRTC.ZS,Births attended by skilled health staff (% of total),266,2385,0.626409774436091,FALSE
+FB.CBK.BRWR.P3,"Borrowers from commercial banks (per 1,000 adults)",266,2221,0.652098997493734,FALSE
+TM.TAX.MRCH.BR.ZS,"Bound rate, simple mean, all products (%)",266,2869,0.550595238095238,FALSE
+TM.TAX.MANF.BR.ZS,"Bound rate, simple mean, manufactured products (%)",266,2869,0.550595238095238,FALSE
+TM.TAX.TCOM.BR.ZS,"Bound rate, simple mean, primary products (%)",266,2869,0.550595238095238,FALSE
+IC.BRE.BE.P1,B-READY: Business Entry Pillar 1: Quality of Regulations for Business Entry,266,0,1,FALSE
+IC.BRE.BE.P2,B-READY: Business Entry Pillar 2: Digital Public Services and Transparency of Information for Business Entry,266,0,1,FALSE
+IC.BRE.BE.P3,B-READY: Business Entry Pillar 3: Operational Efficiency of Business Entry,266,0,1,FALSE
+IC.BRE.BE.OS,B-READY: Business Entry: Overall Score,266,0,1,FALSE
+IC.BRE.BI.P1,B-READY: Business Insolvency Pillar 1: Quality of Regulations for Judicial Insolvency Proceedings,266,0,1,FALSE
+IC.BRE.BI.P2,B-READY: Business Insolvency Pillar 2: Quality of Institutional and Operational Infrastructure for Judicial Insolvency Proceedings,266,0,1,FALSE
+IC.BRE.BI.P3,B-READY: Business Insolvency Pillar 3: Operational Efficiency of Resolving Judicial Insolvency Proceedings,266,0,1,FALSE
+IC.BRE.BI.OS,B-READY: Business Insolvency: Overall Score,266,0,1,FALSE
+IC.BRE.BL.P1,B-READY: Business Location Pillar 1: Quality of Regulations for Business Location,266,0,1,FALSE
+IC.BRE.BL.P2,B-READY: Business Location Pillar 2: Quality of Public Services and Transparency of Information for Business Location,266,0,1,FALSE
+IC.BRE.BL.P3,B-READY: Business Location Pillar 3: Operational Efficiency of Establishing a Business Location,266,0,1,FALSE
+IC.BRE.BL.OS,B-READY: Business Location: Overall Score,266,0,1,FALSE
+IC.BRE.DR.P1,B-READY: Dispute Resolution Pillar 1: Quality of Regulations for Dispute Resolution,266,0,1,FALSE
+IC.BRE.DR.P2,B-READY: Dispute Resolution Pillar 2: Public Services for Dispute Resolution,266,0,1,FALSE
+IC.BRE.DR.P3,B-READY: Dispute Resolution Pillar 3:  Ease of Resolving a Commercial Dispute,266,0,1,FALSE
+IC.BRE.DR.OS,B-READY: Dispute Resolution: Overall Score,266,0,1,FALSE
+IC.BRE.FS.P1,B-READY: Financial Services Pillar 1: Quality of Regulations for Financial Services,266,0,1,FALSE
+IC.BRE.FS.P2,B-READY: Financial Services Pillar 2: Accessibility of Information in Credit Infrastructure,266,0,1,FALSE
+IC.BRE.FS.P3,B-READY: Financial Services Pillar 3: Operational Efficiency of Receiving Financial Services,266,0,1,FALSE
+IC.BRE.FS.OS,B-READY: Financial Services: Overall Score,266,0,1,FALSE
+IC.BRE.IT.P1,B-READY: International Trade Pillar 1: Quality of Regulations for International Trade,266,0,1,FALSE
+IC.BRE.IT.P2,B-READY: International Trade Pillar 2: Quality of Public Services for the Facilitation of International Trade,266,0,1,FALSE
+IC.BRE.IT.P3,"B-READY: International Trade Pillar 3: Efficiency of Importing Goods, Exporting Goods, and Engaging in Digital Trade",266,0,1,FALSE
+IC.BRE.IT.OS,B-READY: International Trade: Overall Score,266,0,1,FALSE
+IC.BRE.LB.P1,B-READY: Labor Pillar 1: Quality of Labor Regulations,266,0,1,FALSE
+IC.BRE.LB.P2,B-READY: Labor Pillar 2: Adequacy of Public Services for Labor,266,0,1,FALSE
+IC.BRE.LB.P3,B-READY: Labor Pillar 3: Operational Efficiency of Labor Regulations and Public Services in Practice,266,0,1,FALSE
+IC.BRE.LB.OS,B-READY: Labor: Overall Score,266,0,1,FALSE
+IC.BRE.MC.P1,B-READY: Market Competition Pillar 1: Quality of Regulations that Promote Market Competition,266,0,1,FALSE
+IC.BRE.MC.P2,B-READY: Market Competition Pillar 2: Public Services that Promote Market Competition,266,0,1,FALSE
+IC.BRE.MC.P3,B-READY: Market Competition Pillar 3:  Implementation of Key Services Promoting Market Competition,266,0,1,FALSE
+IC.BRE.MC.OS,B-READY: Market Competition: Overall Score,266,0,1,FALSE
+IC.BRE.P1.RF,B-READY: Pillar 1: Regulatory Framework,266,0,1,FALSE
+IC.BRE.P2.PS,B-READY: Pillar 2: Public Services,266,0,1,FALSE
+IC.BRE.P3.OE,B-READY: Pillar 3: Operational Efficiency,266,0,1,FALSE
+IC.BRE.TX.P1,B-READY: Taxation Pillar 1: Quality of Regulations on Taxation,266,0,1,FALSE
+IC.BRE.TX.P2,B-READY: Taxation Pillar 2: Public Services Provided by the Tax Administration,266,0,1,FALSE
+IC.BRE.TX.P3,B-READY: Taxation Pillar 3: Operational Efficiency of Tax Systems in Practice,266,0,1,FALSE
+IC.BRE.TX.OS,B-READY: Taxation: Overall Score,266,0,1,FALSE
+IC.BRE.US.P1,B-READY: Utility Services Pillar 1: Quality of Regulations on Utility Services,266,0,1,FALSE
+IC.BRE.US.P2,B-READY: Utility Services Pillar 2: Quality of Governance and Transparency of Utility Services,266,0,1,FALSE
+IC.BRE.US.P3,B-READY: Utility Services Pillar 3: Operational Efficiency of Utility Service Provision,266,0,1,FALSE
+IC.BRE.US.OS,B-READY: Utility Services: Overall Score,266,0,1,FALSE
+IC.FRM.BRIB.ZS,Bribery incidence (% of firms experiencing at least one bribe payment request),266,371,0.941885964912281,FALSE
+FM.LBL.BMNY.GD.ZS,Broad money (% of GDP),266,4712,0.261904761904762,TRUE
+FM.LBL.BMNY.CN,Broad money (current LCU),266,3706,0.419486215538847,TRUE
+FM.LBL.BMNY.ZG,Broad money growth (annual %),266,3691,0.421835839598998,TRUE
+FM.LBL.BMNY.IR.ZS,Broad money to total reserves ratio,266,3457,0.458489974937344,TRUE
+ER.FSH.CAPT.MT,Capture fisheries production (metric tons),266,6287,0.0151942355889724,TRUE
+EN.GHG.CO2.ZG.AR5,Carbon dioxide (CO2) emissions (total) excluding LULUCF (% change from 1990),266,5976,0.0639097744360902,TRUE
+EN.GHG.CO2.MT.CE.AR5,Carbon dioxide (CO2) emissions (total) excluding LULUCF (Mt CO2e),266,6024,0.056390977443609,TRUE
+EN.GHG.CO2.PC.CE.AR5,Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita),266,6024,0.056390977443609,TRUE
+EN.GHG.CO2.AG.MT.CE.AR5,Carbon dioxide (CO2) emissions from Agriculture (Mt CO2e),266,3744,0.413533834586466,TRUE
+EN.GHG.CO2.BU.MT.CE.AR5,Carbon dioxide (CO2) emissions from Building (Energy) (Mt CO2e),266,5784,0.093984962406015,TRUE
+EN.GHG.CO2.FE.MT.CE.AR5,Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e),266,5712,0.105263157894737,TRUE
+EN.GHG.CO2.IC.MT.CE.AR5,Carbon dioxide (CO2) emissions from Industrial Combustion (Energy) (Mt CO2e),266,5784,0.093984962406015,TRUE
+EN.GHG.CO2.IP.MT.CE.AR5,Carbon dioxide (CO2) emissions from Industrial Processes (Mt CO2e),266,6024,0.056390977443609,TRUE
+EN.GHG.CO2.PI.MT.CE.AR5,Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e),266,5808,0.0902255639097744,TRUE
+EN.GHG.CO2.TR.MT.CE.AR5,Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e),266,5808,0.0902255639097744,TRUE
+EN.GHG.CO2.WA.MT.CE.AR5,Carbon dioxide (CO2) emissions from Waste (Mt CO2e),266,3552,0.443609022556391,TRUE
+EN.GHG.CO2.LU.DF.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Deforestation (Mt CO2e),266,5512,0.136591478696742,TRUE
+EN.GHG.CO2.LU.FL.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Forest Land (Mt CO2e),266,5532,0.133458646616541,TRUE
+EN.GHG.CO2.LU.OS.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Organic Soil (Mt CO2e),266,5122,0.197681704260652,TRUE
+EN.GHG.CO2.LU.OL.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Other Land (Mt CO2e),266,5314,0.167606516290727,TRUE
+EN.GHG.CO2.LU.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Total excluding non-tropical fires (Mt CO2e),266,5544,0.131578947368421,TRUE
+EN.GHG.CO2.RT.GDP.PP.KD,Carbon intensity of GDP (kg CO2e per 2021 PPP $ of GDP),266,5698,0.107456140350877,TRUE
+EN.GHG.CO2.RT.GDP.KD,Carbon intensity of GDP (kg CO2e per constant 2015 US$ of GDP),266,5865,0.081296992481203,TRUE
+SH.DTH.COMM.ZS,"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total)",266,1398,0.781015037593985,FALSE
+SH.DTH.INJR.ZS,"Cause of death, by injury (% of total)",266,1398,0.781015037593985,FALSE
+SH.DTH.NCOM.ZS,"Cause of death, by non-communicable diseases (% of total)",266,1398,0.781015037593985,FALSE
+SH.DTH.OCVD.ZS,"Cause of death, by other COVID-19 pandemic-related outcomes (% of total)",266,1398,0.781015037593985,FALSE
+GC.DOD.TOTL.GD.ZS,"Central government debt, total (% of GDP)",266,1212,0.81015037593985,FALSE
+GC.DOD.TOTL.CN,"Central government debt, total (current LCU)",266,1103,0.827224310776943,FALSE
+AG.PRD.CREL.MT,Cereal production (metric tons),266,5437,0.148339598997494,TRUE
+AG.YLD.CREL.KG,Cereal yield (kg per hectare),266,5426,0.150062656641604,TRUE
+NE.GDI.STKB.KN,Changes in inventories (constant LCU),266,2336,0.634085213032581,FALSE
+NE.GDI.STKB.CN,Changes in inventories (current LCU),266,3869,0.393953634085213,TRUE
+NE.GDI.STKB.CD,Changes in inventories (current US$),266,3866,0.394423558897243,TRUE
+BM.GSR.ROYL.CD,"Charges for the use of intellectual property, payments (BoP, current US$)",266,3462,0.457706766917293,TRUE
+BX.GSR.ROYL.CD,"Charges for the use of intellectual property, receipts (BoP, current US$)",266,2779,0.56469298245614,FALSE
+NV.MNF.CHEM.ZS.UN,Chemicals (% of value added in manufacturing),266,2338,0.633771929824562,FALSE
+SL.AGR.0714.ZS,Child employment in agriculture (% of economically active children ages 7-14),266,134,0.979010025062657,FALSE
+SL.AGR.0714.FE.ZS,"Child employment in agriculture, female (% of female economically active children ages 7-14)",266,141,0.977913533834587,FALSE
+SL.AGR.0714.MA.ZS,"Child employment in agriculture, male (% of male economically active children ages 7-14)",266,141,0.977913533834587,FALSE
+SL.MNF.0714.ZS,Child employment in manufacturing (% of economically active children ages 7-14),266,133,0.979166666666667,FALSE
+SL.MNF.0714.FE.ZS,"Child employment in manufacturing, female (% of female economically active children ages 7-14)",266,140,0.978070175438597,FALSE
+SL.MNF.0714.MA.ZS,"Child employment in manufacturing, male (% of male economically active children ages 7-14)",266,140,0.978070175438597,FALSE
+SL.SRV.0714.ZS,Child employment in services (% of economically active children ages 7-14),266,134,0.979010025062657,FALSE
+SL.SRV.0714.FE.ZS,"Child employment in services, female (% of female economically active children ages 7-14)",266,141,0.977913533834587,FALSE
+SL.SRV.0714.MA.ZS,"Child employment in services, male (% of male economically active children ages 7-14)",266,141,0.977913533834587,FALSE
+SH.HIV.0014,Children (0-14) living with HIV,266,2136,0.665413533834586,FALSE
+SH.HIV.INCD.14,Children (ages 0-14) newly infected with HIV,266,2087,0.673088972431078,FALSE
+SL.TLF.0714.FE.ZS,"Children in employment, female (% of female children ages 7-14)",266,267,0.958176691729323,FALSE
+SL.TLF.0714.MA.ZS,"Children in employment, male (% of male children ages 7-14)",266,267,0.958176691729323,FALSE
+SL.SLF.0714.ZS,"Children in employment, self-employed (% of children in employment, ages 7-14)",266,94,0.985275689223058,FALSE
+SL.SLF.0714.FE.ZS,"Children in employment, self-employed, female (% of female children in employment, ages 7-14)",266,94,0.985275689223058,FALSE
+SL.SLF.0714.MA.ZS,"Children in employment, self-employed, male (% of male children in employment, ages 7-14)",266,94,0.985275689223058,FALSE
+SL.TLF.0714.SW.ZS,"Children in employment, study and work (% of children in employment, ages 7-14)",266,267,0.958176691729323,FALSE
+SL.TLF.0714.SW.FE.ZS,"Children in employment, study and work, female (% of female children in employment, ages 7-14)",266,170,0.973370927318296,FALSE
+SL.TLF.0714.SW.MA.ZS,"Children in employment, study and work, male (% of male children in employment, ages 7-14)",266,170,0.973370927318296,FALSE
+SL.TLF.0714.ZS,"Children in employment, total (% of children ages 7-14)",266,267,0.958176691729323,FALSE
+SL.FAM.0714.ZS,"Children in employment, unpaid family workers (% of children in employment, ages 7-14)",266,160,0.974937343358396,FALSE
+SL.FAM.0714.FE.ZS,"Children in employment, unpaid family workers, female (% of female children in employment, ages 7-14)",266,160,0.974937343358396,FALSE
+SL.FAM.0714.MA.ZS,"Children in employment, unpaid family workers, male (% of male children in employment, ages 7-14)",266,160,0.974937343358396,FALSE
+SL.WAG.0714.ZS,"Children in employment, wage workers (% of children in employment, ages 7-14)",266,158,0.975250626566416,FALSE
+SL.WAG.0714.FE.ZS,"Children in employment, wage workers, female (% of female children in employment, ages 7-14)",266,158,0.975250626566416,FALSE
+SL.WAG.0714.MA.ZS,"Children in employment, wage workers, male (% of male children in employment, ages 7-14)",266,158,0.975250626566416,FALSE
+SL.TLF.0714.WK.ZS,"Children in employment, work only (% of children in employment, ages 7-14)",266,268,0.958020050125313,FALSE
+SL.TLF.0714.WK.FE.ZS,"Children in employment, work only, female (% of female children in employment, ages 7-14)",266,170,0.973370927318296,FALSE
+SL.TLF.0714.WK.MA.ZS,"Children in employment, work only, male (% of male children in employment, ages 7-14)",266,170,0.973370927318296,FALSE
+SE.PRM.UNER.ZS,Children out of school (% of primary school age),266,3277,0.486685463659148,TRUE
+SE.PRM.UNER.FE.ZS,"Children out of school, female (% of female primary school age)",266,2480,0.611528822055138,FALSE
+SE.PRM.UNER.MA.ZS,"Children out of school, male (% of male primary school age)",266,2480,0.611528822055138,FALSE
+SE.PRM.UNER,"Children out of school, primary",266,3303,0.482612781954888,TRUE
+SE.PRM.UNER.FE,"Children out of school, primary, female",266,2496,0.609022556390977,FALSE
+SE.PRM.UNER.MA,"Children out of school, primary, male",266,2496,0.609022556390977,FALSE
+SH.MLR.TRET.ZS,Children with fever receiving antimalarial drugs (% of children under age 5 with fever),266,314,0.950814536340853,FALSE
+FM.AST.CGOV.ZG.M3,Claims on central government (annual growth as % of broad money),266,3637,0.430294486215539,TRUE
+FS.AST.CGOV.GD.ZS,"Claims on central government, etc. (% GDP)",266,5216,0.182957393483709,TRUE
+FS.AST.DOMO.GD.ZS,Claims on other sectors of the domestic economy (% of GDP),266,981,0.846334586466165,FALSE
+FM.AST.DOMO.ZG.M3,Claims on other sectors of the domestic economy (annual growth as % of broad money),266,2787,0.56343984962406,FALSE
+FM.AST.PRVT.ZG.M3,Claims on private sector (annual growth as % of broad money),266,3629,0.431547619047619,TRUE
+NY.GDP.COAL.RT.ZS,Coal rents (% of GDP),266,5322,0.166353383458647,TRUE
+EG.USE.CRNW.ZS,Combustible renewables and waste (% of total energy),266,4639,0.273339598997494,TRUE
+FB.CBK.BRCH.P5,"Commercial bank branches (per 100,000 adults)",266,4399,0.3109335839599,TRUE
+DT.NFL.PCBO.CD,"Commercial banks and other lending (PPG + PNG) (NFL, current US$)",266,2281,0.642700501253133,FALSE
+TX.VAL.SERV.CD.WT,Commercial service exports (current US$),266,5348,0.162280701754386,TRUE
+TM.VAL.SERV.CD.WT,Commercial service imports (current US$),266,5381,0.157111528822055,TRUE
+BX.GSR.CMCP.ZS,"Communications, computer, etc. (% of service exports, BoP)",266,5255,0.176848370927318,TRUE
+BM.GSR.CMCP.ZS,"Communications, computer, etc. (% of service imports, BoP)",266,5271,0.174342105263158,TRUE
+SH.MED.CMHW.P3,"Community health workers (per 1,000 people)",266,174,0.972744360902256,FALSE
+GC.XPN.COMP.ZS,Compensation of employees (% of expense),266,3615,0.433740601503759,TRUE
+GC.XPN.COMP.CN,Compensation of employees (current LCU),266,2872,0.550125313283208,FALSE
+SP.REG.BRTH.ZS,Completeness of birth registration (%),266,654,0.897556390977444,FALSE
+SP.REG.BRTH.FE.ZS,"Completeness of birth registration, female (%)",266,258,0.959586466165415,FALSE
+SP.REG.BRTH.MA.ZS,"Completeness of birth registration, male (%)",266,258,0.959586466165415,FALSE
+SP.REG.BRTH.RU.ZS,"Completeness of birth registration, rural (%)",266,362,0.943295739348371,FALSE
+SP.REG.BRTH.UR.ZS,"Completeness of birth registration, urban (%)",266,362,0.943295739348371,FALSE
+SP.REG.DTHS.ZS,Completeness of death registration with cause-of-death information (%),266,460,0.927944862155389,FALSE
+SE.COM.DURS,"Compulsory education, duration (years)",266,5556,0.129699248120301,TRUE
+TX.VAL.OTHR.ZS.WT,"Computer, communications and other services (% of commercial service exports)",266,5260,0.176065162907268,TRUE
+TM.VAL.OTHR.ZS.WT,"Computer, communications and other services (% of commercial service imports)",266,5284,0.172305764411028,TRUE
+SH.CON.1524.FE.ZS,"Condom use, population ages 15-24, female (% of females ages 15-24)",266,145,0.977286967418546,FALSE
+SH.CON.1524.MA.ZS,"Condom use, population ages 15-24, male (% of males ages 15-24)",266,123,0.980733082706767,FALSE
+FP.CPI.TOTL,Consumer price index (2010 = 100),266,4370,0.315476190476191,TRUE
+SN.ITK.SALT.ZS,Consumption of iodized salt (% of households),266,406,0.93640350877193,FALSE
+IS.SHP.GOOD.TU,Container port traffic (TEU: 20 foot equivalent units),266,3518,0.448934837092732,TRUE
+SP.DYN.CONU.ZS,"Contraceptive prevalence, any method (% of married women ages 15-49)",266,841,0.868264411027569,FALSE
+SP.DYN.CONM.ZS,"Contraceptive prevalence, any modern method (% of married women ages 15-49)",266,799,0.87484335839599,FALSE
+SL.FAM.WORK.FE.ZS,"Contributing family workers, female (% of female employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.FAM.WORK.MA.ZS,"Contributing family workers, male (% of male employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.FAM.WORK.ZS,"Contributing family workers, total (% of total employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+per_si_allsi.cov_pop_tot,Coverage of social insurance programs (% of population),266,521,0.918389724310778,FALSE
+per_si_allsi.cov_q2_tot,Coverage of social insurance programs in 2nd quintile (% of population),266,521,0.918389724310778,FALSE
+per_si_allsi.cov_q3_tot,Coverage of social insurance programs in 3rd quintile (% of population),266,521,0.918389724310778,FALSE
+per_si_allsi.cov_q4_tot,Coverage of social insurance programs in 4th quintile (% of population),266,521,0.918389724310778,FALSE
+per_si_allsi.cov_q1_tot,Coverage of social insurance programs in poorest quintile (% of population),266,521,0.918389724310778,FALSE
+per_si_allsi.cov_q5_tot,Coverage of social insurance programs in richest quintile (% of population),266,521,0.918389724310778,FALSE
+per_allsp.cov_pop_tot,Coverage of social protection and labor programs (% of population),266,609,0.904605263157895,FALSE
+per_sa_allsa.cov_pop_tot,Coverage of social safety net programs (% of population),266,565,0.911497493734336,FALSE
+per_sa_allsa.cov_q2_tot,Coverage of social safety net programs in 2nd quintile (% of population),266,565,0.911497493734336,FALSE
+per_sa_allsa.cov_q3_tot,Coverage of social safety net programs in 3rd quintile (% of population),266,565,0.911497493734336,FALSE
+per_sa_allsa.cov_q4_tot,Coverage of social safety net programs in 4th quintile (% of population),266,565,0.911497493734336,FALSE
+per_sa_allsa.cov_q1_tot,Coverage of social safety net programs in poorest quintile (% of population),266,565,0.911497493734336,FALSE
+per_sa_allsa.cov_q5_tot,Coverage of social safety net programs in richest quintile (% of population),266,565,0.911497493734336,FALSE
+per_lm_alllm.cov_pop_tot,Coverage of unemployment benefits and ALMP (% of population),266,273,0.957236842105263,FALSE
+per_lm_alllm.cov_q2_tot,Coverage of unemployment benefits and ALMP in 2nd quintile (% of population),266,272,0.957393483709273,FALSE
+per_lm_alllm.cov_q3_tot,Coverage of unemployment benefits and ALMP in 3rd quintile (% of population),266,273,0.957236842105263,FALSE
+per_lm_alllm.cov_q4_tot,Coverage of unemployment benefits and ALMP in 4th quintile (% of population),266,273,0.957236842105263,FALSE
+per_lm_alllm.cov_q1_tot,Coverage of unemployment benefits and ALMP in poorest quintile (% of population),266,272,0.957393483709273,FALSE
+per_lm_alllm.cov_q5_tot,Coverage of unemployment benefits and ALMP in richest quintile (% of population),266,273,0.957236842105263,FALSE
+IQ.CPA.HRES.XQ,CPIA building human resources rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.BREG.XQ,CPIA business regulatory environment rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.DEBT.XQ,CPIA debt policy rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.ECON.XQ,CPIA economic management cluster average (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.REVN.XQ,CPIA efficiency of revenue mobilization rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.PRES.XQ,CPIA equity of public resource use rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.FINS.XQ,CPIA financial sector rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.FISP.XQ,CPIA fiscal policy rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.GNDR.XQ,CPIA gender equality rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.MACR.XQ,CPIA macroeconomic management rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.SOCI.XQ,CPIA policies for social inclusion/equity cluster average (1=low to 6=high),266,2235,0.649906015037594,FALSE
+IQ.CPA.ENVR.XQ,CPIA policy and institutions for environmental sustainability rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.PROP.XQ,CPIA property rights and rule-based governance rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.PUBS.XQ,CPIA public sector management and institutions cluster average (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.FINQ.XQ,CPIA quality of budgetary and financial management rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.PADM.XQ,CPIA quality of public administration rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.PROT.XQ,CPIA social protection rating (1=low to 6=high),266,2232,0.650375939849624,FALSE
+IQ.CPA.STRC.XQ,CPIA structural policies cluster average (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.TRAD.XQ,CPIA trade rating (1=low to 6=high),266,2240,0.649122807017544,FALSE
+IQ.CPA.TRAN.XQ,"CPIA transparency, accountability, and corruption in the public sector rating (1=low to 6=high)",266,2240,0.649122807017544,FALSE
+AG.PRD.CROP.XD,Crop production index (2014-2016 = 100),266,5457,0.145206766917293,TRUE
+BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),266,4248,0.334586466165414,TRUE
+BN.CAB.XOKA.CD,"Current account balance (BoP, current US$)",266,4276,0.330200501253133,TRUE
+SE.XPD.CPRM.ZS,"Current education expenditure, primary (% of total expenditure in primary public institutions)",266,1977,0.690319548872181,FALSE
+SE.XPD.CSEC.ZS,"Current education expenditure, secondary (% of total expenditure in secondary public institutions)",266,2001,0.68656015037594,FALSE
+SE.XPD.CTER.ZS,"Current education expenditure, tertiary (% of total expenditure in tertiary public institutions)",266,1937,0.696585213032582,FALSE
+SE.XPD.CTOT.ZS,"Current education expenditure, total (% of total expenditure in public institutions)",266,2021,0.68342731829574,FALSE
+SH.XPD.CHEX.GD.ZS,Current health expenditure (% of GDP),266,5692,0.108395989974937,TRUE
+SH.XPD.CHEX.PC.CD,Current health expenditure per capita (current US$),266,5689,0.108865914786967,TRUE
+SH.XPD.CHEX.PP.CD,"Current health expenditure per capita, PPP (current international $)",266,5691,0.108552631578947,TRUE
+GC.TAX.IMPT.ZS,Customs and other import duties (% of tax revenue),266,2307,0.638627819548872,FALSE
+GC.TAX.IMPT.CN,Customs and other import duties (current LCU),266,2307,0.638627819548872,FALSE
+SP.DYN.CDRT.IN,"Death rate, crude (per 1,000 people)",266,6360,0.0037593984962406,TRUE
+DT.TDS.DPPF.XP.ZS,"Debt service (PPG and IMF only, % of exports of goods, services and primary income)",266,3340,0.476817042606516,TRUE
+DT.TDS.DPPG.CD,"Debt service on external debt, public and publicly guaranteed (PPG) (TDS, current US$)",266,3125,0.510494987468672,FALSE
+DT.TDS.DECT.CD,"Debt service on external debt, total (TDS, current US$)",266,3130,0.509711779448621,FALSE
+PA.NUS.ATLS,DEC alternative conversion factor (LCU per US$),266,5101,0.200971177944862,TRUE
+SH.FPL.SATM.ZS,Demand for family planning satisfied by modern methods (% of married women with demand for family planning),266,219,0.965695488721805,FALSE
+FR.INR.DPST,Deposit interest rate (%),266,3060,0.520676691729323,FALSE
+FB.CBK.DPTR.P3,"Depositors with commercial banks (per 1,000 adults)",266,2103,0.670582706766917,FALSE
+SH.STA.DIAB.ZS,Diabetes prevalence (% of population ages 20 to 79),266,268,0.958020050125316,FALSE
+SH.STA.ORCF.ZS,Diarrhea treatment (% of children under 5 receiving oral rehydration and continued feeding),266,432,0.93233082706767,FALSE
+SH.STA.ORTH,Diarrhea treatment (% of children under 5 who received ORS packet),266,466,0.927005012531329,FALSE
+EN.CLC.DRSK.XQ,Disaster risk reduction progress score (1-5 scale; 5=best),266,83,0.986998746867169,FALSE
+NY.GDP.DISC.KN,Discrepancy in expenditure estimate of GDP (constant LCU),266,2021,0.68342731829574,FALSE
+NY.GDP.DISC.CN,Discrepancy in expenditure estimate of GDP (current LCU),266,4028,0.369047619047619,TRUE
+FS.AST.DOMS.GD.ZS,Domestic credit provided by financial sector (% of GDP),266,1090,0.829260651629073,FALSE
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),266,4911,0.230733082706767,TRUE
+FD.AST.PRVT.GD.ZS,Domestic credit to private sector by banks (% of GDP),266,5309,0.168389724310777,TRUE
+SH.XPD.GHED.CH.ZS,Domestic general government health expenditure (% of current health expenditure),266,5692,0.108395989974937,TRUE
+SH.XPD.GHED.GD.ZS,Domestic general government health expenditure (% of GDP),266,5692,0.108395989974937,TRUE
+SH.XPD.GHED.GE.ZS,Domestic general government health expenditure (% of general government expenditure),266,4971,0.221334586466165,TRUE
+SH.XPD.GHED.PC.CD,Domestic general government health expenditure per capita (current US$),266,5689,0.108865914786967,TRUE
+SH.XPD.GHED.PP.CD,"Domestic general government health expenditure per capita, PPP (current international $)",266,5691,0.108552631578947,TRUE
+SH.XPD.PVTD.CH.ZS,Domestic private health expenditure (% of current health expenditure),266,5692,0.108395989974937,TRUE
+SH.XPD.PVTD.PC.CD,Domestic private health expenditure per capita (current US$),266,5689,0.108865914786967,TRUE
+SH.XPD.PVTD.PP.CD,"Domestic private health expenditure per capita, PPP (current international $)",266,5691,0.108552631578947,TRUE
+EN.CLC.MDAT.ZS,"Droughts, floods, extreme temperatures (% of population, average 1990-2009)",266,168,0.973684210526319,FALSE
+SE.TER.CUAT.BA.FE.ZS,"Educational attainment, at least Bachelor's or equivalent, population 25+, female (%) (cumulative)",266,1316,0.793859649122807,FALSE
+SE.TER.CUAT.BA.MA.ZS,"Educational attainment, at least Bachelor's or equivalent, population 25+, male (%) (cumulative)",266,1312,0.794486215538847,FALSE
+SE.TER.CUAT.BA.ZS,"Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative)",266,1317,0.793703007518797,FALSE
+SE.SEC.CUAT.LO.FE.ZS,"Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative)",266,1745,0.726660401002506,FALSE
+SE.SEC.CUAT.LO.MA.ZS,"Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative)",266,1765,0.723527568922306,FALSE
+SE.SEC.CUAT.LO.ZS,"Educational attainment, at least completed lower secondary, population 25+, total (%) (cumulative)",266,1753,0.725407268170426,FALSE
+SE.SEC.CUAT.PO.FE.ZS,"Educational attainment, at least completed post-secondary, population 25+, female (%) (cumulative)",266,1322,0.792919799498748,FALSE
+SE.SEC.CUAT.PO.MA.ZS,"Educational attainment, at least completed post-secondary, population 25+, male (%) (cumulative)",266,1323,0.792763157894738,FALSE
+SE.SEC.CUAT.PO.ZS,"Educational attainment, at least completed post-secondary, population 25+, total (%) (cumulative)",266,1324,0.792606516290728,FALSE
+SE.PRM.CUAT.FE.ZS,"Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative)",266,2060,0.677318295739348,FALSE
+SE.PRM.CUAT.MA.ZS,"Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative)",266,2095,0.671835839598997,FALSE
+SE.PRM.CUAT.ZS,"Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative)",266,2085,0.673402255639097,FALSE
+SE.TER.CUAT.ST.FE.ZS,"Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative)",266,1934,0.697055137844612,FALSE
+SE.TER.CUAT.ST.MA.ZS,"Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative)",266,1941,0.695958646616541,FALSE
+SE.TER.CUAT.ST.ZS,"Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative)",266,1950,0.694548872180451,FALSE
+SE.SEC.CUAT.UP.FE.ZS,"Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative)",266,2111,0.669329573934837,FALSE
+SE.SEC.CUAT.UP.MA.ZS,"Educational attainment, at least completed upper secondary, population 25+, male (%) (cumulative)",266,2121,0.667763157894737,FALSE
+SE.SEC.CUAT.UP.ZS,"Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative)",266,2120,0.667919799498747,FALSE
+SE.TER.CUAT.MS.FE.ZS,"Educational attainment, at least Master's or equivalent, population 25+, female (%) (cumulative)",266,1009,0.841948621553885,FALSE
+SE.TER.CUAT.MS.MA.ZS,"Educational attainment, at least Master's or equivalent, population 25+, male (%) (cumulative)",266,1044,0.836466165413535,FALSE
+SE.TER.CUAT.MS.ZS,"Educational attainment, at least Master's or equivalent, population 25+, total (%) (cumulative)",266,1056,0.834586466165414,FALSE
+SE.TER.CUAT.DO.FE.ZS,"Educational attainment, Doctoral or equivalent, population 25+, female (%) (cumulative)",266,678,0.893796992481204,FALSE
+SE.TER.CUAT.DO.MA.ZS,"Educational attainment, Doctoral or equivalent, population 25+, male (%) (cumulative)",266,758,0.881265664160402,FALSE
+SE.TER.CUAT.DO.ZS,"Educational attainment, Doctoral or equivalent, population 25+, total (%) (cumulative)",266,794,0.875626566416041,FALSE
+EG.USE.ELEC.KH.PC,Electric power consumption (kWh per capita),266,4629,0.274906015037594,TRUE
+EG.ELC.LOSS.ZS,Electric power transmission and distribution losses (% of output),266,4641,0.273026315789474,TRUE
+EG.ELC.COAL.ZS,Electricity production from coal sources (% of total),266,5880,0.0789473684210526,TRUE
+EG.ELC.HYRO.ZS,Electricity production from hydroelectric sources (% of total),266,5965,0.0656328320802005,TRUE
+EG.ELC.NGAS.ZS,Electricity production from natural gas sources (% of total),266,5940,0.0695488721804511,TRUE
+EG.ELC.NUCL.ZS,Electricity production from nuclear sources (% of total),266,5757,0.0982142857142855,TRUE
+EG.ELC.PETR.ZS,Electricity production from oil sources (% of total),266,5991,0.0615601503759399,TRUE
+EG.ELC.FOSL.ZS,"Electricity production from oil, gas and coal sources (% of total)",266,5883,0.0784774436090226,TRUE
+EG.ELC.RNWX.ZS,"Electricity production from renewable sources, excluding hydroelectric (% of total)",266,5617,0.120144110275689,TRUE
+EG.ELC.RNWX.KH,"Electricity production from renewable sources, excluding hydroelectric (kWh)",266,5648,0.115288220551378,TRUE
+SL.EMP.MPYR.FE.ZS,"Employers, female (% of female employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.MPYR.MA.ZS,"Employers, male (% of male employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.MPYR.ZS,"Employers, total (% of total employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),266,5636,0.117167919799499,TRUE
+SL.AGR.EMPL.FE.ZS,"Employment in agriculture, female (% of female employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.AGR.EMPL.MA.ZS,"Employment in agriculture, male (% of male employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.IND.EMPL.ZS,Employment in industry (% of total employment) (modeled ILO estimate),266,5636,0.117167919799499,TRUE
+SL.IND.EMPL.FE.ZS,"Employment in industry, female (% of female employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.IND.EMPL.MA.ZS,"Employment in industry, male (% of male employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.SRV.EMPL.ZS,Employment in services (% of total employment) (modeled ILO estimate),266,5636,0.117167919799499,TRUE
+SL.SRV.EMPL.FE.ZS,"Employment in services, female (% of female employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.SRV.EMPL.MA.ZS,"Employment in services, male (% of male employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.TOTL.SP.FE.ZS,"Employment to population ratio, 15+, female (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.TOTL.SP.FE.NE.ZS,"Employment to population ratio, 15+, female (%) (national estimate)",266,3175,0.50266290726817,FALSE
+SL.EMP.TOTL.SP.MA.ZS,"Employment to population ratio, 15+, male (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.TOTL.SP.MA.NE.ZS,"Employment to population ratio, 15+, male (%) (national estimate)",266,3173,0.502976190476191,FALSE
+SL.EMP.TOTL.SP.ZS,"Employment to population ratio, 15+, total (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.TOTL.SP.NE.ZS,"Employment to population ratio, 15+, total (%) (national estimate)",266,3382,0.470238095238095,TRUE
+SL.EMP.1524.SP.FE.ZS,"Employment to population ratio, ages 15-24, female (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.1524.SP.FE.NE.ZS,"Employment to population ratio, ages 15-24, female (%) (national estimate)",266,2889,0.547462406015037,FALSE
+SL.EMP.1524.SP.MA.ZS,"Employment to population ratio, ages 15-24, male (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.1524.SP.MA.NE.ZS,"Employment to population ratio, ages 15-24, male (%) (national estimate)",266,2889,0.547462406015037,FALSE
+SL.EMP.1524.SP.ZS,"Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.1524.SP.NE.ZS,"Employment to population ratio, ages 15-24, total (%) (national estimate)",266,2902,0.545426065162907,FALSE
+EG.IMP.CONS.ZS,"Energy imports, net (% of energy use)",266,4233,0.336936090225564,TRUE
+EG.EGY.PRIM.PP.KD,Energy intensity level of primary energy (MJ/$2021 PPP GDP),266,5556,0.129699248120301,TRUE
+EG.USE.PCAP.KG.OE,Energy use (kg of oil equivalent per capita),266,4758,0.254699248120301,TRUE
+EG.USE.COMM.GD.PP.KD,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",266,4565,0.284931077694236,TRUE
+SH.STA.BFED.ZS,Exclusive breastfeeding (% of children under 6 months),266,639,0.899906015037595,FALSE
+SE.XPD.PRIM.ZS,Expenditure on primary education (% of government expenditure on education),266,1711,0.731986215538848,FALSE
+SE.XPD.SECO.ZS,Expenditure on secondary education (% of government expenditure on education),266,1705,0.732926065162907,FALSE
+SE.XPD.TERT.ZS,Expenditure on tertiary education (% of government expenditure on education),266,1908,0.701127819548872,FALSE
+GC.XPN.TOTL.GD.ZS,Expense (% of GDP),266,3376,0.471177944862155,TRUE
+GC.XPN.TOTL.CN,Expense (current LCU),266,2886,0.547932330827068,FALSE
+TX.UVI.MRCH.XD.WD,Export unit value index (2015 = 100),266,4917,0.229793233082707,TRUE
+TX.VAL.MRCH.XD.WD,Export value index (2015 = 100),266,4867,0.237625313283208,TRUE
+TX.QTY.MRCH.XD.WD,Export volume index (2015 = 100),266,4862,0.238408521303258,TRUE
+NY.EXP.CAPM.KN,Exports as a capacity to import (constant LCU),266,3845,0.397713032581454,TRUE
+NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),266,5307,0.168703007518797,TRUE
+NE.EXP.GNFS.KD.ZG,Exports of goods and services (annual % growth),266,4621,0.276159147869674,TRUE
+BX.GSR.GNFS.CD,"Exports of goods and services (BoP, current US$)",266,4324,0.322681704260652,TRUE
+NE.EXP.GNFS.KD,Exports of goods and services (constant 2015 US$),266,4616,0.276942355889724,TRUE
+NE.EXP.GNFS.KN,Exports of goods and services (constant LCU),266,3852,0.396616541353384,TRUE
+NE.EXP.GNFS.CN,Exports of goods and services (current LCU),266,4252,0.333959899749373,TRUE
+NE.EXP.GNFS.CD,Exports of goods and services (current US$),266,5304,0.169172932330827,TRUE
+BX.GSR.TOTL.CD,"Exports of goods, services and primary income (BoP, current US$)",266,5328,0.165413533834586,TRUE
+NE.RSB.GNFS.ZS,External balance on goods and services (% of GDP),266,5307,0.168703007518797,TRUE
+NE.RSB.GNFS.KN,External balance on goods and services (constant LCU),266,2149,0.663377192982456,FALSE
+NE.RSB.GNFS.CN,External balance on goods and services (current LCU),266,4252,0.333959899749373,TRUE
+NE.RSB.GNFS.CD,External balance on goods and services (current US$),266,4249,0.334429824561404,TRUE
+DT.DOD.DECT.GN.ZS,External debt stocks (% of GNI),266,3094,0.515350877192982,FALSE
+DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)",266,3121,0.511121553884712,FALSE
+DT.DOD.DPNG.CD,"External debt stocks, private nonguaranteed (PNG) (DOD, current US$)",266,2199,0.655545112781955,FALSE
+DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",266,3130,0.509711779448621,FALSE
+DT.DOD.DSTC.CD,"External debt stocks, short-term (DOD, current US$)",266,3128,0.510025062656642,FALSE
+DT.DOD.DECT.CD,"External debt stocks, total (DOD, current US$)",266,3128,0.510025062656642,FALSE
+SH.XPD.EHEX.CH.ZS,External health expenditure (% of current health expenditure),266,4986,0.218984962406015,TRUE
+SH.XPD.EHEX.PC.CD,External health expenditure per capita (current US$),266,4983,0.219454887218045,TRUE
+SH.XPD.EHEX.PP.CD,"External health expenditure per capita, PPP (current international $)",266,4985,0.219141604010025,TRUE
+SH.STA.FGMS.ZS,Female genital mutilation prevalence (%),266,79,0.987625313283208,FALSE
+SP.HOU.FEMA.ZS,Female headed households (% of households with a female head),266,253,0.960369674185464,FALSE
+SE.LPV.PRIM.SD.FE,Female primary school age children out-of-school (%),266,285,0.955357142857143,FALSE
+SE.LPV.PRIM.LD.FE,Female pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,266,285,0.955357142857143,FALSE
+SL.EMP.SMGT.FE.ZS,Female share of employment in senior and middle management (%),266,1673,0.737938596491228,FALSE
+SP.DYN.TFRT.IN,"Fertility rate, total (births per woman)",266,6360,0.0037593984962406,TRUE
+AG.CON.FERT.PT.ZS,Fertilizer consumption (% of fertilizer production),266,2992,0.531328320802005,FALSE
+AG.CON.FERT.ZS,Fertilizer consumption (kilograms per hectare of arable land),266,5701,0.106986215538847,TRUE
+EN.GHG.FGAS.IP.MT.CE.AR5,F-gases emissions from Industrial Processes (Mt CO2e),266,4848,0.240601503759399,TRUE
+NE.CON.TOTL.ZS,Final consumption expenditure (% of GDP),266,4112,0.355889724310777,TRUE
+NE.CON.TOTL.KD.ZG,Final consumption expenditure (annual % growth),266,4785,0.25046992481203,TRUE
+NE.CON.TOTL.KD,Final consumption expenditure (constant 2015 US$),266,4780,0.25125313283208,TRUE
+NE.CON.TOTL.KN,Final consumption expenditure (constant LCU),266,3826,0.400689223057644,TRUE
+NE.CON.TOTL.CN,Final consumption expenditure (current LCU),266,4112,0.355889724310777,TRUE
+NE.CON.TOTL.CD,Final consumption expenditure (current US$),266,5117,0.198464912280702,TRUE
+NV.FSM.TOTL.KN,Financial intermediary services indirectly Measured (FISIM) (constant LCU),266,760,0.880952380952381,FALSE
+NV.FSM.TOTL.CN,Financial intermediary services indirectly Measured (FISIM) (current LCU),266,978,0.846804511278196,FALSE
+IC.FRM.ENGM.ZS,Firms adopting energy management measures to reduce emissions (% of firms),266,48,0.992481203007519,FALSE
+IC.FRM.CMPU.ZS,Firms competing against unregistered firms (% of firms),266,361,0.943452380952381,FALSE
+IC.TAX.GIFT.ZS,Firms expected to give gifts in meetings with tax officials (% of firms),266,439,0.931234335839599,FALSE
+IC.ELC.OUTG.ZS,Firms experiencing electrical outages (% of firms),266,356,0.944235588972431,FALSE
+IC.FRM.EXS.ZS,Firms exporting directly at least 10% of sales (% of firms),266,357,0.944078947368421,FALSE
+IC.FRM.TAXE.ZS,Firms filling taxes electronically (% of firms),266,50,0.992167919799499,FALSE
+IC.FRM.FREG.ZS,Firms formally registered when operations started (% of firms),266,345,0.945958646616542,FALSE
+IC.FRM.CO2.ZS,Firms monitoring own CO2 emissions (% of firms),266,50,0.992167919799499,FALSE
+IC.FRM.TRNG.ZS,Firms offering formal training (% of firms),266,440,0.931077694235589,FALSE
+IC.FRM.CRDC.FL.ZS,Firms that are fully credit constrained (% of firms),266,165,0.974154135338346,FALSE
+IC.FRM.CRDC.PT.ZS,Firms that are partially credit constrained (% of firms),266,165,0.974154135338346,FALSE
+IC.FRM.NPRD.ZS,"Firms that introduced a new product/service and process, and spent on R&D",266,263,0.958803258145364,FALSE
+IC.FRM.CDP.ZS,Firms that use a third party to resolve commercial disputes (% of firms),266,50,0.992167919799499,FALSE
+IC.FRM.BNKS.ZS,Firms using banks to finance investment (% of firms),266,442,0.930764411027569,FALSE
+IC.FRM.BKWC.ZS,Firms using banks to finance working capital (% of firms),266,414,0.93515037593985,FALSE
+IC.FRM.METG.ZS,Firms visited or required meetings with tax officials (% of firms),266,357,0.944078947368421,FALSE
+IC.FRM.LOTM.ZS,Firms where largest owner is also the top manager (% of firms),266,91,0.985745614035088,FALSE
+IC.FRM.BNKL.ZS,Firms with a bank loan/line of credit (% of firms),266,356,0.944235588972431,FALSE
+IC.FRM.FO.ZS,Firms with at least 10% foreign ownership,266,356,0.944235588972431,FALSE
+IC.FRM.FEMO.ZS,Firms with female participation in ownership (% of firms),266,406,0.93640350877193,FALSE
+IC.FRM.FEMM.ZS,Firms with female top manager (% of firms),266,308,0.951754385964913,FALSE
+EN.FSH.THRD.NO,"Fish species, threatened",266,525,0.917763157894733,FALSE
+IT.NET.BBND,Fixed broadband subscriptions,266,5096,0.201754385964912,TRUE
+IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),266,5095,0.201911027568922,TRUE
+IT.MLT.MAIN,Fixed telephone subscriptions,266,5970,0.0648496240601504,TRUE
+IT.MLT.MAIN.P2,Fixed telephone subscriptions (per 100 people),266,6041,0.0537280701754386,TRUE
+TX.VAL.FOOD.ZS.UN,Food exports (% of merchandise exports),266,5120,0.197994987468672,TRUE
+TM.VAL.FOOD.ZS.UN,Food imports (% of merchandise imports),266,5147,0.193765664160401,TRUE
+AG.PRD.FOOD.XD,Food production index (2014-2016 = 100),266,5457,0.145206766917293,TRUE
+NV.MNF.FBTO.ZS.UN,"Food, beverages and tobacco (% of value added in manufacturing)",266,2558,0.599310776942356,FALSE
+SM.POP.FDIP,Forcibly displaced people,266,3110,0.512844611528823,FALSE
+BN.KLT.DINV.CD,"Foreign direct investment, net (BoP, current US$)",266,4238,0.336152882205514,TRUE
+BX.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net inflows (% of GDP)",266,5786,0.093671679197995,TRUE
+BX.KLT.DINV.CD.WD,"Foreign direct investment, net inflows (BoP, current US$)",266,5841,0.0850563909774436,TRUE
+BM.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net outflows (% of GDP)",266,4982,0.219611528822055,TRUE
+BM.KLT.DINV.CD.WD,"Foreign direct investment, net outflows (BoP, current US$)",266,5077,0.204730576441103,TRUE
+AG.LND.FRST.ZS,Forest area (% of land area),266,6169,0.0336779448621554,TRUE
+AG.LND.FRST.K2,Forest area (sq. km),266,6169,0.0336779448621554,TRUE
+NY.GDP.FRST.RT.ZS,Forest rents (% of GDP),266,5609,0.121397243107769,TRUE
+EG.USE.COMM.FO.ZS,Fossil fuel energy consumption (% of total),266,4684,0.266290726817043,TRUE
+TX.VAL.FUEL.ZS.UN,Fuel exports (% of merchandise exports),266,4952,0.224310776942356,TRUE
+TM.VAL.FUEL.ZS.UN,Fuel imports (% of merchandise imports),266,5137,0.195332080200501,TRUE
+NY.GDP.MKTP.KD,GDP (constant 2015 US$),266,6111,0.0427631578947368,TRUE
+NY.GDP.MKTP.KN,GDP (constant LCU),266,4983,0.219454887218045,TRUE
+NY.GDP.MKTP.CN,GDP (current LCU),266,5045,0.209743107769424,TRUE
+NY.GDP.MKTP.CD,GDP (current US$),266,6193,0.0299185463659148,TRUE
+NY.GDP.DEFL.ZS,GDP deflator (base year varies by country),266,4978,0.220238095238095,TRUE
+NY.GDP.DEFL.ZS.AD,GDP deflator: linked series (base year varies by country),266,4974,0.220864661654135,TRUE
+NY.GDP.MKTP.KD.ZG,GDP growth (annual %),266,6119,0.0415100250626566,TRUE
+NY.GDP.PCAP.KD,GDP per capita (constant 2015 US$),266,6111,0.0427631578947368,TRUE
+NY.GDP.PCAP.KN,GDP per capita (constant LCU),266,4983,0.219454887218045,TRUE
+NY.GDP.PCAP.CN,GDP per capita (current LCU),266,5045,0.209743107769424,TRUE
+NY.GDP.PCAP.CD,GDP per capita (current US$),266,6193,0.0299185463659148,TRUE
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),266,6119,0.0415100250626566,TRUE
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",266,5873,0.0800438596491228,TRUE
+NY.GDP.PCAP.PP.CD,"GDP per capita, PPP (current international $)",266,5902,0.0755012531328321,TRUE
+SL.GDP.PCAP.EM.KD,GDP per person employed (constant 2021 PPP $),266,5379,0.157424812030075,TRUE
+EG.GDP.PUSE.KO.PP.KD,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),266,4565,0.284931077694236,TRUE
+EG.GDP.PUSE.KO.PP,GDP per unit of energy use (PPP $ per kg of oil equivalent),266,4590,0.281015037593985,TRUE
+NY.GDP.MKTP.PP.KD,"GDP, PPP (constant 2021 international $)",266,5873,0.0800438596491228,TRUE
+NY.GDP.MKTP.PP.CD,"GDP, PPP (current international $)",266,5902,0.0755012531328321,TRUE
+NY.GDP.MKTP.CN.AD,GDP: linked series (current LCU),266,4974,0.220864661654135,TRUE
+NE.CON.GOVT.ZS,General government final consumption expenditure (% of GDP),266,5084,0.203634085213033,TRUE
+NE.CON.GOVT.KD.ZG,General government final consumption expenditure (annual % growth),266,4473,0.299342105263158,TRUE
+NE.CON.GOVT.KD,General government final consumption expenditure (constant 2015 US$),266,4461,0.301221804511278,TRUE
+NE.CON.GOVT.KN,General government final consumption expenditure (constant LCU),266,3740,0.414160401002507,TRUE
+NE.CON.GOVT.CN,General government final consumption expenditure (current LCU),266,4080,0.360902255639098,TRUE
+NE.CON.GOVT.CD,General government final consumption expenditure (current US$),266,5081,0.204104010025063,TRUE
+SI.POV.GINI,Gini index,266,1833,0.712875939849624,FALSE
+NY.GNP.MKTP.KD,GNI (constant 2015 US$),266,4050,0.365601503759398,TRUE
+NY.GNP.MKTP.KN,GNI (constant LCU),266,3512,0.449874686716792,TRUE
+NY.GNP.MKTP.CN,GNI (current LCU),266,4814,0.245927318295739,TRUE
+NY.GNP.MKTP.CD,GNI (current US$),266,5934,0.0704887218045113,TRUE
+NY.GNP.MKTP.KD.ZG,GNI growth (annual %),266,3952,0.380952380952381,TRUE
+NY.GNP.PCAP.KD,GNI per capita (constant 2015 US$),266,4050,0.365601503759398,TRUE
+NY.GNP.PCAP.KN,GNI per capita (constant LCU),266,3512,0.449874686716792,TRUE
+NY.GNP.PCAP.CN,GNI per capita (current LCU),266,4814,0.245927318295739,TRUE
+NY.GNP.PCAP.KD.ZG,GNI per capita growth (annual %),266,4007,0.37233709273183,TRUE
+NY.GNP.PCAP.CD,"GNI per capita, Atlas method (current US$)",266,5869,0.0806704260651629,TRUE
+NY.GNP.PCAP.PP.KD,"GNI per capita, PPP (constant 2021 international $)",266,3969,0.37828947368421,TRUE
+NY.GNP.PCAP.PP.CD,"GNI per capita, PPP (current international $)",266,5752,0.0989974937343358,TRUE
+NY.GNP.ATLS.CD,"GNI, Atlas method (current US$)",266,5869,0.0806704260651629,TRUE
+NY.GNP.MKTP.PP.KD,"GNI, PPP (constant 2021 international $)",266,3969,0.37828947368421,TRUE
+NY.GNP.MKTP.PP.CD,"GNI, PPP (current international $)",266,5752,0.0989974937343358,TRUE
+NY.GNP.MKTP.CN.AD,GNI: linked series (current LCU),266,4734,0.258458646616541,TRUE
+GC.XPN.GSRV.ZS,Goods and services expense (% of expense),266,3581,0.4390664160401,TRUE
+GC.XPN.GSRV.CN,Goods and services expense (current LCU),266,2848,0.553884711779449,FALSE
+BX.GSR.MRCH.CD,"Goods exports (BoP, current US$)",266,4324,0.322681704260652,TRUE
+BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",266,4324,0.322681704260652,TRUE
+SE.XPD.TOTL.GD.ZS,"Government expenditure on education, total (% of GDP)",266,4282,0.329260651629073,TRUE
+SE.XPD.TOTL.GB.ZS,"Government expenditure on education, total (% of government expenditure)",266,4137,0.351973684210527,TRUE
+SE.XPD.PRIM.PC.ZS,"Government expenditure per student, primary (% of GDP per capita)",266,1775,0.721961152882206,FALSE
+SE.XPD.SECO.PC.ZS,"Government expenditure per student, secondary (% of GDP per capita)",266,1558,0.755952380952381,FALSE
+SE.XPD.TERT.PC.ZS,"Government expenditure per student, tertiary (% of GDP per capita)",266,1595,0.75015664160401,FALSE
+GC.REV.GOTR.ZS,Grants and other revenue (% of revenue),266,3416,0.464912280701754,TRUE
+GC.REV.GOTR.CN,Grants and other revenue (current LCU),266,2615,0.590382205513785,FALSE
+BX.GRT.EXTA.CD.WD,"Grants, excluding technical cooperation (BoP, current US$)",266,3459,0.458176691729323,TRUE
+NE.GDI.TOTL.ZS,Gross capital formation (% of GDP),266,5071,0.205670426065163,TRUE
+NE.GDI.TOTL.KD.ZG,Gross capital formation (annual % growth),266,4492,0.296365914786967,TRUE
+NE.GDI.TOTL.KD,Gross capital formation (constant 2015 US$),266,4490,0.296679197994987,TRUE
+NE.GDI.TOTL.KN,Gross capital formation (constant LCU),266,3618,0.43327067669173,TRUE
+NE.GDI.TOTL.CN,Gross capital formation (current LCU),266,4063,0.363565162907268,TRUE
+NE.GDI.TOTL.CD,Gross capital formation (current US$),266,5068,0.206140350877193,TRUE
+NY.GDY.TOTL.KN,Gross domestic income (constant LCU),266,3845,0.397713032581454,TRUE
+NY.GDS.TOTL.ZS,Gross domestic savings (% of GDP),266,5120,0.197994987468672,TRUE
+NY.GDS.TOTL.CN,Gross domestic savings (current LCU),266,4112,0.355889724310777,TRUE
+NY.GDS.TOTL.CD,Gross domestic savings (current US$),266,5117,0.198464912280702,TRUE
+NE.GDI.FTOT.ZS,Gross fixed capital formation (% of GDP),266,4959,0.223214285714286,TRUE
+NE.GDI.FTOT.KD.ZG,Gross fixed capital formation (annual % growth),266,4356,0.317669172932331,TRUE
+NE.GDI.FTOT.KD,Gross fixed capital formation (constant 2015 US$),266,4350,0.318609022556391,TRUE
+NE.GDI.FTOT.KN,Gross fixed capital formation (constant LCU),266,3637,0.430294486215539,TRUE
+NE.GDI.FTOT.CN,Gross fixed capital formation (current LCU),266,3951,0.381109022556391,TRUE
+NE.GDI.FTOT.CD,Gross fixed capital formation (current US$),266,4956,0.223684210526316,TRUE
+NE.GDI.FPRV.ZS,"Gross fixed capital formation, private sector (% of GDP)",266,1865,0.707863408521304,FALSE
+NE.GDI.FPRV.CN,"Gross fixed capital formation, private sector (current LCU)",266,1633,0.744204260651629,FALSE
+SE.PRM.GINT.FE.ZS,"Gross intake ratio in first grade of primary education, female (% of relevant age group)",266,3459,0.458176691729323,TRUE
+SE.PRM.GINT.MA.ZS,"Gross intake ratio in first grade of primary education, male (% of relevant age group)",266,3459,0.458176691729323,TRUE
+SE.PRM.GINT.ZS,"Gross intake ratio in first grade of primary education, total (% of relevant age group)",266,3509,0.450344611528822,TRUE
+NE.DAB.TOTL.ZS,Gross national expenditure (% of GDP),266,4028,0.369047619047619,TRUE
+NE.DAB.TOTL.KD,Gross national expenditure (constant 2015 US$),266,4520,0.291979949874687,TRUE
+NE.DAB.TOTL.KN,Gross national expenditure (constant LCU),266,3610,0.43452380952381,TRUE
+NE.DAB.TOTL.CN,Gross national expenditure (current LCU),266,4028,0.369047619047619,TRUE
+NE.DAB.TOTL.CD,Gross national expenditure (current US$),266,5033,0.211622807017544,TRUE
+NE.DAB.DEFL.ZS,Gross national expenditure deflator (base year varies by country),266,3593,0.43718671679198,TRUE
+NY.GNS.ICTR.ZS,Gross savings (% of GDP),266,4541,0.288690476190476,TRUE
+NY.GNS.ICTR.GN.ZS,Gross savings (% of GNI),266,4638,0.273496240601504,TRUE
+NY.GNS.ICTR.CN,Gross savings (current LCU),266,3654,0.427631578947368,TRUE
+NY.GNS.ICTR.CD,Gross savings (current US$),266,3654,0.427631578947368,TRUE
+NY.GDP.FCST.KD,Gross value added at basic prices (GVA) (constant 2015 US$),266,5124,0.197368421052632,TRUE
+NY.GDP.FCST.KN,Gross value added at basic prices (GVA) (constant LCU),266,4338,0.320488721804511,TRUE
+NY.GDP.FCST.CN,Gross value added at basic prices (GVA) (current LCU),266,4551,0.287124060150376,TRUE
+NY.GDP.FCST.CD,Gross value added at basic prices (GVA) (current US$),266,5475,0.142387218045113,TRUE
+TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),266,3183,0.501409774436091,FALSE
+TX.VAL.TECH.CD,High-technology exports (current US$),266,3085,0.516760651629073,FALSE
+SH.MED.BEDS.ZS,"Hospital beds (per 1,000 people)",266,3657,0.427161654135338,TRUE
+NE.CON.PRVT.ZS,Households and NPISHs final consumption expenditure (% of GDP),266,5128,0.196741854636591,TRUE
+NE.CON.PRVT.KD.ZG,Households and NPISHs Final consumption expenditure (annual % growth),266,4769,0.25297619047619,TRUE
+NE.CON.PRVT.KD,Households and NPISHs Final consumption expenditure (constant 2015 US$),266,4755,0.255169172932331,TRUE
+NE.CON.PRVT.KN,Households and NPISHs Final consumption expenditure (constant LCU),266,3819,0.401785714285715,TRUE
+NE.CON.PRVT.CN,Households and NPISHs Final consumption expenditure (current LCU),266,4125,0.353853383458647,TRUE
+NE.CON.PRVT.CD,Households and NPISHs Final consumption expenditure (current US$),266,5125,0.197211779448621,TRUE
+NE.CON.PRVT.PC.KD,Households and NPISHs Final consumption expenditure per capita (constant 2015 US$),266,4755,0.255169172932331,TRUE
+NE.CON.PRVT.PC.KD.ZG,Households and NPISHs Final consumption expenditure per capita growth (annual %),266,4697,0.264254385964912,TRUE
+NE.CON.PCAP.PP.KD,"Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $)",266,4670,0.268483709273183,TRUE
+NE.CON.PCAP.PP.CD,"Households and NPISHs Final consumption expenditure per capita, PPP (current international $)",266,4789,0.24984335839599,TRUE
+NE.CON.PRVT.PP.KD,"Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $)",266,4670,0.268483709273183,TRUE
+NE.CON.PRVT.PP.CD,"Households and NPISHs Final consumption expenditure, PPP (current international $)",266,4789,0.24984335839599,TRUE
+NE.CON.PRVT.CN.AD,Households and NPISHs final consumption expenditure: linked series (current LCU),266,4082,0.360588972431078,TRUE
+HD_HCIP_OVRL_MA,"Human capital index plus (HCI+): overall score, male (scale 0–325)",266,370,0.94204260651629,FALSE
+HD_HCIP_OVRL_TO,"Human capital index plus (HCI+): overall score, total (scale 0–325)",266,415,0.934993734335839,FALSE
+HD_HCIP_EDUC_FE,"Human capital index plus (HCI+): education pillar score, female (scale 0–188)",266,415,0.934993734335839,FALSE
+HD_HCIP_EDUC_MA,"Human capital index plus (HCI+): education pillar score, male (scale 0–188)",266,416,0.934837092731829,FALSE
+HD_HCIP_EDUC_TO,"Human capital index plus (HCI+): education pillar score, total (scale 0–188)",266,427,0.933114035087719,FALSE
+HD_HCIP_HLTH_FE,"Human capital index plus (HCI+): health pillar score, female (scale 0–50)",266,615,0.903665413533835,FALSE
+HD_HCIP_HLTH_MA,"Human capital index plus (HCI+): health pillar score, male (scale 0–50)",266,615,0.903665413533835,FALSE
+HD_HCIP_HLTH_TO,"Human capital index plus (HCI+): health pillar score, total (scale 0–50)",266,615,0.903665413533835,FALSE
+HD_HCIP_OTJL_FE,"Human capital index plus (HCI+): on-the-job learning pillar score, female (scale -30–87)",266,442,0.930764411027568,FALSE
+HD_HCIP_OTJL_MA,"Human capital index plus (HCI+): on-the-job learning pillar score, male (scale -30–87)",266,442,0.930764411027568,FALSE
+HD_HCIP_OTJL_TO,"Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30–87)",266,516,0.919172932330827,FALSE
+HD_HCIP_OVRL_FE,"Human capital index plus (HCI+): overall score, female (scale 0–325)",266,369,0.9421992481203,FALSE
+DT.DOD.MWBG.CD,"IBRD loans and IDA credits (DOD, current US$)",266,3091,0.515820802005013,FALSE
+TX.VAL.ICTG.ZS.UN,ICT goods exports (% of total goods exports),266,4460,0.301378446115288,TRUE
+TM.VAL.ICTG.ZS.UN,ICT goods imports (% total goods imports),266,4652,0.271303258145363,TRUE
+BX.GSR.CCIS.ZS,"ICT service exports (% of service exports, BoP)",266,4975,0.220708020050125,TRUE
+BX.GSR.CCIS.CD,"ICT service exports (BoP, current US$)",266,4956,0.223684210526316,TRUE
+IQ.CPA.IRAI.XQ,IDA resource allocation index (1=low to 6=high),266,2240,0.649122807017544,FALSE
+DT.NFL.NIFC.CD,"IFC, private nonguaranteed (NFL, US$)",266,4008,0.372180451127819,TRUE
+DT.TDS.DIMF.CD,"IMF repurchases and charges (TDS, current US$)",266,3148,0.506892230576441,FALSE
+SH.IMM.IDPT,"Immunization, DPT (% of children ages 12-23 months)",266,5765,0.0969611528822055,TRUE
+SH.IMM.HEPB,"Immunization, HepB3 (% of one-year-old children)",266,5172,0.18984962406015,TRUE
+SH.IMM.MEAS,"Immunization, measles (% of children ages 12-23 months)",266,5765,0.0969611528822055,TRUE
+TM.UVI.MRCH.XD.WD,Import unit value index (2015 = 100),266,4917,0.229793233082707,TRUE
+TM.VAL.MRCH.XD.WD,Import value index (2015 = 100),266,4867,0.237625313283208,TRUE
+TM.QTY.MRCH.XD.WD,Import volume index (2015 = 100),266,4862,0.238408521303258,TRUE
+NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),266,5332,0.164786967418546,TRUE
+NE.IMP.GNFS.KD.ZG,Imports of goods and services (annual % growth),266,4668,0.268796992481203,TRUE
+BM.GSR.GNFS.CD,"Imports of goods and services (BoP, current US$)",266,4324,0.322681704260652,TRUE
+NE.IMP.GNFS.KD,Imports of goods and services (constant 2015 US$),266,4663,0.269580200501253,TRUE
+NE.IMP.GNFS.KN,Imports of goods and services (constant LCU),266,3852,0.396616541353384,TRUE
+NE.IMP.GNFS.CN,Imports of goods and services (current LCU),266,4252,0.333959899749373,TRUE
+NE.IMP.GNFS.CD,Imports of goods and services (current US$),266,5329,0.165256892230576,TRUE
+BM.GSR.TOTL.CD,"Imports of goods, services and primary income (BoP, current US$)",266,5386,0.156328320802005,TRUE
+SH.HIV.INCD.YG.P3,"Incidence of HIV, ages 15-24 (per 1,000 uninfected population ages 15-24)",266,3625,0.432174185463659,TRUE
+SH.HIV.INCD.ZS,"Incidence of HIV, ages 15-49 (per 1,000 uninfected population ages 15-49)",266,3998,0.37374686716792,TRUE
+SH.HIV.INCD.TL.P3,"Incidence of HIV, all (per 1,000 uninfected population)",266,3945,0.382048872180451,TRUE
+SH.MLR.INCD.P3,"Incidence of malaria (per 1,000 population at risk)",266,3338,0.477130325814536,TRUE
+SH.TBS.INCD,"Incidence of tuberculosis (per 100,000 people)",266,5405,0.153352130325815,TRUE
+SI.DST.04TH.20,Income share held by fourth 20%,266,1833,0.712875939849624,FALSE
+SI.DST.10TH.10,Income share held by highest 10%,266,1833,0.712875939849624,FALSE
+SI.DST.05TH.20,Income share held by highest 20%,266,1833,0.712875939849624,FALSE
+SI.DST.FRST.10,Income share held by lowest 10%,266,1833,0.712875939849624,FALSE
+SI.DST.FRST.20,Income share held by lowest 20%,266,1833,0.712875939849624,FALSE
+SI.DST.02ND.20,Income share held by second 20%,266,1833,0.712875939849624,FALSE
+SI.DST.03RD.20,Income share held by third 20%,266,1833,0.712875939849624,FALSE
+IT.NET.USER.ZS,Individuals using the Internet (% of population),266,5335,0.164317042606516,TRUE
+IT.NET.USER.FE.ZS,"Individuals using the Internet, female (% of female population)",266,1455,0.772086466165414,FALSE
+IT.NET.USER.MA.ZS,"Individuals using the Internet, male (% of male population)",266,1456,0.771929824561404,FALSE
+IP.IDS.NRCT,"Industrial design applications, nonresident, by count",266,1971,0.69125939849624,FALSE
+IP.IDS.RSCT,"Industrial design applications, resident, by count",266,1968,0.691729323308271,FALSE
+NV.IND.TOTL.ZS,"Industry (including construction), value added (% of GDP)",266,5808,0.0902255639097744,TRUE
+NV.IND.TOTL.KD.ZG,"Industry (including construction), value added (annual % growth)",266,5510,0.136904761904762,TRUE
+NV.IND.TOTL.KD,"Industry (including construction), value added (constant 2015 US$)",266,5517,0.135808270676692,TRUE
+NV.IND.TOTL.KN,"Industry (including construction), value added (constant LCU)",266,4475,0.299028822055138,TRUE
+NV.IND.TOTL.CN,"Industry (including construction), value added (current LCU)",266,4686,0.265977443609023,TRUE
+NV.IND.TOTL.CD,"Industry (including construction), value added (current US$)",266,5804,0.0908521303258146,TRUE
+NV.IND.EMPL.KD,"Industry (including construction), value added per worker (constant 2015 US$)",266,5189,0.18718671679198,TRUE
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",266,4393,0.31187343358396,TRUE
+NY.GDP.DEFL.KD.ZG,"Inflation, GDP deflator (annual %)",266,6112,0.0426065162907268,TRUE
+NY.GDP.DEFL.KD.ZG.AD,"Inflation, GDP deflator: linked series (annual %)",266,4959,0.223214285714286,TRUE
+IC.FRM.CORR.ZS,Informal payments to public officials (% of firms),266,436,0.931704260651629,FALSE
+TX.VAL.INSF.ZS.WT,Insurance and financial services (% of commercial service exports),266,4923,0.228853383458647,TRUE
+TM.VAL.INSF.ZS.WT,Insurance and financial services (% of commercial service imports),266,5221,0.182174185463659,TRUE
+BX.GSR.INSF.ZS,"Insurance and financial services (% of service exports, BoP)",266,4924,0.228696741854637,TRUE
+BM.GSR.INSF.ZS,"Insurance and financial services (% of service imports, BoP)",266,5221,0.182174185463659,TRUE
+VC.IHR.PSRC.P5,"Intentional homicides (per 100,000 people)",266,3463,0.457550125313283,TRUE
+VC.IHR.PSRC.FE.P5,"Intentional homicides, female (per 100,000 female)",266,2419,0.62108395989975,FALSE
+VC.IHR.PSRC.MA.P5,"Intentional homicides, male (per 100,000 male)",266,2462,0.614348370927319,FALSE
+GC.XPN.INTP.ZS,Interest payments (% of expense),266,3562,0.442042606516291,TRUE
+GC.XPN.INTP.RV.ZS,Interest payments (% of revenue),266,3643,0.429354636591479,TRUE
+GC.XPN.INTP.CN,Interest payments (current LCU),266,2851,0.553414786967419,FALSE
+FR.INR.LNDP,"Interest rate spread (lending rate minus deposit rate, %)",266,3552,0.443609022556391,TRUE
+SM.POP.IDPC,Internally displaced people (IDP) by country or territory of asylum / origin,266,1455,0.772086466165414,FALSE
+VC.IDP.NWCV,"Internally displaced persons, new displacement associated with conflict and violence (number of cases)",266,685,0.892700501253133,FALSE
+VC.IDP.NWDS,"Internally displaced persons, new displacement associated with disasters (number of cases)",266,2384,0.626566416040101,FALSE
+SM.POP.TOTL.ZS,International migrant stock (% of population),266,1320,0.793233082706764,FALSE
+SM.POP.TOTL,"International migrant stock, total",266,1315,0.794016290726815,FALSE
+ST.INT.XPND.MP.ZS,"International tourism, expenditures (% of total imports)",266,4014,0.371240601503759,TRUE
+ST.INT.XPND.CD,"International tourism, expenditures (current US$)",266,4071,0.362312030075188,TRUE
+ST.INT.TRNX.CD,"International tourism, expenditures for passenger transport items (current US$)",266,3691,0.421835839598998,TRUE
+ST.INT.TVLX.CD,"International tourism, expenditures for travel items (current US$)",266,4638,0.273496240601504,TRUE
+ST.INT.ARVL,"International tourism, number of arrivals",266,4734,0.258458646616541,TRUE
+ST.INT.DPRT,"International tourism, number of departures",266,2486,0.610588972431078,FALSE
+ST.INT.RCPT.XP.ZS,"International tourism, receipts (% of total exports)",266,3949,0.381422305764411,TRUE
+ST.INT.RCPT.CD,"International tourism, receipts (current US$)",266,4108,0.356516290726817,TRUE
+ST.INT.TRNR.CD,"International tourism, receipts for passenger transport items (current US$)",266,3524,0.447994987468672,TRUE
+ST.INT.TVLR.CD,"International tourism, receipts for travel items (current US$)",266,4660,0.270050125313283,TRUE
+IE.PPI.ENGY.CD,Investment in energy with private participation (current US$),266,1265,0.801848370927318,FALSE
+IE.PPI.ICTI.CD,Investment in ICT with private participation (current US$),266,196,0.969298245614035,FALSE
+IE.PPI.TRAN.CD,Investment in transport with private participation (current US$),266,729,0.885808270676692,FALSE
+IE.PPI.WATR.CD,Investment in water and sanitation with private participation (current US$),266,310,0.951441102756892,FALSE
+SL.TLF.ACTI.1524.FE.ZS,"Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.ACTI.1524.FE.NE.ZS,"Labor force participation rate for ages 15-24, female (%) (national estimate)",266,2958,0.536654135338346,FALSE
+SL.TLF.ACTI.1524.MA.ZS,"Labor force participation rate for ages 15-24, male (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.ACTI.1524.MA.NE.ZS,"Labor force participation rate for ages 15-24, male (%) (national estimate)",266,2958,0.536654135338346,FALSE
+SL.TLF.ACTI.1524.ZS,"Labor force participation rate for ages 15-24, total (%) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.ACTI.1524.NE.ZS,"Labor force participation rate for ages 15-24, total (%) (national estimate)",266,2978,0.533521303258145,FALSE
+SL.TLF.CACT.FE.ZS,"Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.CACT.FE.NE.ZS,"Labor force participation rate, female (% of female population ages 15+) (national estimate)",266,3268,0.488095238095238,TRUE
+SL.TLF.ACTI.FE.ZS,"Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.CACT.MA.ZS,"Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.CACT.MA.NE.ZS,"Labor force participation rate, male (% of male population ages 15+) (national estimate)",266,3267,0.488251879699248,TRUE
+SL.TLF.ACTI.MA.ZS,"Labor force participation rate, male (% of male population ages 15-64) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.CACT.ZS,"Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.CACT.NE.ZS,"Labor force participation rate, total (% of total population ages 15+) (national estimate)",266,3455,0.458803258145364,TRUE
+SL.TLF.ACTI.ZS,"Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.TLF.ADVN.ZS,Labor force with advanced education (% of total working-age population with advanced education),266,2459,0.614818295739348,FALSE
+SL.TLF.ADVN.FE.ZS,"Labor force with advanced education, female (% of female working-age population with advanced education)",266,2455,0.615444862155388,FALSE
+SL.TLF.ADVN.MA.ZS,"Labor force with advanced education, male (% of male working-age population with advanced education)",266,2457,0.615131578947368,FALSE
+SL.TLF.BASC.ZS,Labor force with basic education (% of total working-age population with basic education),266,2482,0.611215538847117,FALSE
+SL.TLF.BASC.FE.ZS,"Labor force with basic education, female (% of female working-age population with basic education)",266,2484,0.610902255639097,FALSE
+SL.TLF.BASC.MA.ZS,"Labor force with basic education, male (% of male working-age population with basic education)",266,2479,0.611685463659148,FALSE
+SL.TLF.INTM.ZS,Labor force with intermediate education (% of total working-age population with intermediate education),266,2480,0.611528822055138,FALSE
+SL.TLF.INTM.FE.ZS,"Labor force with intermediate education, female (% of female working-age population with intermediate education)",266,2479,0.611685463659148,FALSE
+SL.TLF.INTM.MA.ZS,"Labor force with intermediate education, male (% of male working-age population with intermediate education)",266,2478,0.611842105263158,FALSE
+SL.TLF.TOTL.FE.ZS,"Labor force, female (% of total labor force)",266,5636,0.117167919799499,TRUE
+SL.TLF.TOTL.IN,"Labor force, total",266,5636,0.117167919799499,TRUE
+AG.LND.TOTL.K2,Land area (sq. km),266,6217,0.0261591478696742,TRUE
+AG.LND.EL5M.ZS,Land area where elevation is below 5 meters (% of total land area),266,526,0.917606516290723,FALSE
+AG.LND.CREL.HA,Land under cereal production (hectares),266,5437,0.148339598997494,TRUE
+LP.EXP.DURS.MD,"Lead time to export, median case (days)",266,928,0.854636591478697,FALSE
+LP.IMP.DURS.MD,"Lead time to import, median case (days)",266,913,0.856986215538847,FALSE
+SE.LPV.PRIM,Learning poverty: Share of Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),266,384,0.939849624060151,FALSE
+SE.LPV.PRIM.FE,Learning poverty: Share of Female Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),266,305,0.952224310776942,FALSE
+SE.LPV.PRIM.MA,Learning poverty: Share of Male Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),266,305,0.952224310776942,FALSE
+FR.INR.LEND,Lending interest rate (%),266,2985,0.532424812030075,FALSE
+ER.H2O.FWST.ZS,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,266,3953,0.380795739348372,TRUE
+SP.DYN.LE00.FE.IN,"Life expectancy at birth, female (years)",266,6360,0.0037593984962406,TRUE
+SP.DYN.LE00.MA.IN,"Life expectancy at birth, male (years)",266,6360,0.0037593984962406,TRUE
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",266,6360,0.0037593984962406,TRUE
+SH.MMR.RISK.ZS,Lifetime risk of maternal death (%),266,5808,0.0902255639097744,TRUE
+SH.MMR.RISK,Lifetime risk of maternal death (1 in: rate varies by country),266,5808,0.0902255639097744,TRUE
+IS.SHP.GCNW.XQ,Liner shipping connectivity index (maximum value in 2004 = 100),266,2628,0.588345864661654,FALSE
+CM.MKT.LDOM.NO,"Listed domestic companies, total",266,2621,0.589442355889724,FALSE
+SE.ADT.LITR.FE.ZS,"Literacy rate, adult female (% of females ages 15 and above)",266,1825,0.714129072681704,FALSE
+SE.ADT.LITR.MA.ZS,"Literacy rate, adult male (% of males ages 15 and above)",266,1809,0.716635338345864,FALSE
+SE.ADT.LITR.ZS,"Literacy rate, adult total (% of people ages 15 and above)",266,1812,0.716165413533834,FALSE
+SE.ADT.1524.LT.FM.ZS,"Literacy rate, youth (ages 15-24), gender parity index (GPI)",266,1976,0.69047619047619,FALSE
+SE.ADT.1524.LT.FE.ZS,"Literacy rate, youth female (% of females ages 15-24)",266,2051,0.678728070175439,FALSE
+SE.ADT.1524.LT.MA.ZS,"Literacy rate, youth male (% of males ages 15-24)",266,1975,0.6906328320802,FALSE
+SE.ADT.1524.LT.ZS,"Literacy rate, youth total (% of people ages 15-24)",266,1973,0.69094611528822,FALSE
+AG.PRD.LVSK.XD,Livestock production index (2014-2016 = 100),266,5434,0.148809523809524,TRUE
+LP.LPI.TRAC.XQ,Logistics performance index: Ability to track and trace consignments (1=low to 5=high),266,1407,0.779605263157896,FALSE
+LP.LPI.LOGS.XQ,Logistics performance index: Competence and quality of logistics services (1=low to 5=high),266,1407,0.779605263157896,FALSE
+LP.LPI.ITRN.XQ,Logistics performance index: Ease of arranging competitively priced shipments (1=low to 5=high),266,1407,0.779605263157896,FALSE
+LP.LPI.CUST.XQ,Logistics performance index: Efficiency of customs clearance process (1=low to 5=high),266,1407,0.779605263157896,FALSE
+LP.LPI.TIME.XQ,Logistics performance index: Frequency with which shipments reach consignee within scheduled or expected time (1=low to 5=high),266,1407,0.779605263157896,FALSE
+LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),266,1407,0.779605263157896,FALSE
+LP.LPI.INFR.XQ,Logistics performance index: Quality of trade and transport-related infrastructure (1=low to 5=high),266,1407,0.779605263157896,FALSE
+SH.STA.BRTW.ZS,Low-birthweight babies (% of births),266,3953,0.380795739348371,TRUE
+SE.SEC.CMPT.LO.FE.ZS,"Lower secondary completion rate, female (% of relevant age group)",266,3925,0.385181704260652,TRUE
+SE.SEC.CMPT.LO.MA.ZS,"Lower secondary completion rate, male (% of relevant age group)",266,3924,0.385338345864662,TRUE
+SE.SEC.CMPT.LO.ZS,"Lower secondary completion rate, total (% of relevant age group)",266,3985,0.37578320802005,TRUE
+SE.SEC.AGES,Lower secondary school starting age (years),266,4946,0.225250626566416,TRUE
+NV.MNF.MTRN.ZS.UN,Machinery and transport equipment (% of value added in manufacturing),266,2374,0.6281328320802,FALSE
+SE.LPV.PRIM.SD.MA,Male primary school age children out-of-school (%),266,285,0.955357142857143,FALSE
+SE.LPV.PRIM.LD.MA,Male pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,266,285,0.955357142857143,FALSE
+EN.MAM.THRD.NO,"Mammal species, threatened",266,525,0.917763157894733,FALSE
+IC.MNG.IND,Management practices index,266,113,0.982299498746869,FALSE
+TX.VAL.MANF.ZS.UN,Manufactures exports (% of merchandise exports),266,5103,0.200657894736842,TRUE
+TM.VAL.MANF.ZS.UN,Manufactures imports (% of merchandise imports),266,5147,0.193765664160401,TRUE
+NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",266,5510,0.136904761904762,TRUE
+NV.IND.MANF.KD.ZG,"Manufacturing, value added (annual % growth)",266,4982,0.219611528822055,TRUE
+NV.IND.MANF.KD,"Manufacturing, value added (constant 2015 US$)",266,4995,0.217575187969925,TRUE
+NV.IND.MANF.KN,"Manufacturing, value added (constant LCU)",266,4219,0.339129072681704,TRUE
+NV.IND.MANF.CN,"Manufacturing, value added (current LCU)",266,4462,0.301065162907268,TRUE
+NV.IND.MANF.CD,"Manufacturing, value added (current US$)",266,5506,0.137531328320802,TRUE
+ER.MRN.PTMR.ZS,Marine protected areas (% of territorial waters),266,2403,0.623590225563909,FALSE
+CM.MKT.LCAP.GD.ZS,Market capitalization of listed domestic companies (% of GDP),266,2438,0.618107769423559,FALSE
+CM.MKT.LCAP.CD,Market capitalization of listed domestic companies (current US$),266,2444,0.617167919799499,FALSE
+SH.STA.MMRT,"Maternal mortality ratio (modeled estimate, per 100,000 live births)",266,5808,0.0902255639097744,TRUE
+SH.STA.MMRT.NE,"Maternal mortality ratio (national estimate, per 100,000 live births)",266,1051,0.835369674185464,FALSE
+TX.MNF.TECH.ZS.UN,Medium and high-tech exports (% manufactured exports),266,3518,0.448934837092733,TRUE
+NV.MNF.TECH.ZS.UN,Medium and high-tech manufacturing value added (% manufacturing value added),266,3518,0.448934837092733,TRUE
+TX.VAL.MRCH.CD.WT,Merchandise exports (current US$),266,5980,0.0632832080200501,TRUE
+TX.VAL.MRCH.WL.CD,Merchandise exports by the reporting economy (current US$),266,6017,0.0574874686716792,TRUE
+TX.VAL.MRCH.RS.ZS,"Merchandise exports by the reporting economy, residual (% of total merchandise exports)",266,6017,0.0574874686716792,TRUE
+TX.VAL.MRCH.AL.ZS,Merchandise exports to economies in the Arab World (% of total merchandise exports),266,5794,0.0924185463659148,TRUE
+TX.VAL.MRCH.HI.ZS,Merchandise exports to high-income economies (% of total merchandise exports),266,6015,0.0578007518796993,TRUE
+TX.VAL.MRCH.R1.ZS,Merchandise exports to low- and middle-income economies in East Asia & Pacific (% of total merchandise exports),266,5949,0.0681390977443609,TRUE
+TX.VAL.MRCH.R2.ZS,Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports),266,5585,0.12515664160401,TRUE
+TX.VAL.MRCH.R3.ZS,Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports),266,5721,0.103853383458647,TRUE
+TX.VAL.MRCH.R4.ZS,Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports),266,5585,0.12515664160401,TRUE
+TX.VAL.MRCH.R5.ZS,Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports),266,5751,0.0991541353383459,TRUE
+TX.VAL.MRCH.R6.ZS,Merchandise exports to low- and middle-income economies in Sub-Saharan Africa (% of total merchandise exports),266,5831,0.0866228070175439,TRUE
+TX.VAL.MRCH.OR.ZS,Merchandise exports to low- and middle-income economies outside region (% of total merchandise exports),266,5938,0.0698621553884712,TRUE
+TX.VAL.MRCH.WR.ZS,Merchandise exports to low- and middle-income economies within region (% of total merchandise exports),266,5906,0.074874686716792,TRUE
+TM.VAL.MRCH.CD.WT,Merchandise imports (current US$),266,5969,0.0650062656641604,TRUE
+TM.VAL.MRCH.WL.CD,Merchandise imports by the reporting economy (current US$),266,6014,0.0579573934837093,TRUE
+TM.VAL.MRCH.RS.ZS,"Merchandise imports by the reporting economy, residual (% of total merchandise imports)",266,6014,0.0579573934837093,TRUE
+TM.VAL.MRCH.AL.ZS,Merchandise imports from economies in the Arab World (% of total merchandise imports),266,5779,0.0947681704260652,TRUE
+TM.VAL.MRCH.HI.ZS,Merchandise imports from high-income economies (% of total merchandise imports),266,6011,0.0584273182957394,TRUE
+TM.VAL.MRCH.R1.ZS,Merchandise imports from low- and middle-income economies in East Asia & Pacific (% of total merchandise imports),266,5985,0.0625,TRUE
+TM.VAL.MRCH.R2.ZS,Merchandise imports from low- and middle-income economies in Europe & Central Asia (% of total merchandise imports),266,5815,0.0891290726817043,TRUE
+TM.VAL.MRCH.R3.ZS,Merchandise imports from low- and middle-income economies in Latin America & the Caribbean (% of total merchandise imports),266,5869,0.0806704260651629,TRUE
+TM.VAL.MRCH.R4.ZS,Merchandise imports from low- and middle-income economies in Middle East & North Africa (% of total merchandise imports),266,5705,0.106359649122807,TRUE
+TM.VAL.MRCH.R5.ZS,Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports),266,5935,0.0703320802005012,TRUE
+TM.VAL.MRCH.R6.ZS,Merchandise imports from low- and middle-income economies in Sub-Saharan Africa (% of total merchandise imports),266,5879,0.0791040100250627,TRUE
+TM.VAL.MRCH.OR.ZS,Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports),266,5988,0.0620300751879699,TRUE
+TM.VAL.MRCH.WR.ZS,Merchandise imports from low- and middle-income economies within region (% of total merchandise imports),266,5896,0.0764411027568922,TRUE
+TG.VAL.TOTL.GD.ZS,Merchandise trade (% of GDP),266,5925,0.0718984962406015,TRUE
+EN.GHG.CH4.ZG.AR5,Methane (CH4) emissions (total) excluding LULUCF (% change from 1990),266,6024,0.056390977443609,TRUE
+EN.GHG.CH4.MT.CE.AR5,Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e),266,6024,0.056390977443609,TRUE
+EN.GHG.CH4.AG.MT.CE.AR5,Methane (CH4) emissions from Agriculture (Mt CO2e),266,5976,0.0639097744360902,TRUE
+EN.GHG.CH4.BU.MT.CE.AR5,Methane (CH4) emissions from Building (Energy) (Mt CO2e),266,5880,0.0789473684210526,TRUE
+EN.GHG.CH4.FE.MT.CE.AR5,Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e),266,5760,0.0977443609022556,TRUE
+EN.GHG.CH4.IC.MT.CE.AR5,Methane (CH4) emissions from Industrial Combustion (Energy) (Mt CO2e),266,5784,0.093984962406015,TRUE
+EN.GHG.CH4.IP.MT.CE.AR5,Methane (CH4) emissions from Industrial Processes (Mt CO2e),266,3384,0.469924812030075,TRUE
+EN.GHG.CH4.PI.MT.CE.AR5,Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e),266,5808,0.0902255639097744,TRUE
+EN.GHG.CH4.TR.MT.CE.AR5,Methane (CH4) emissions from Transport (Energy) (Mt CO2e),266,5808,0.0902255639097744,TRUE
+EN.GHG.CH4.WA.MT.CE.AR5,Methane (CH4) emissions from Waste (Mt CO2e),266,6024,0.056390977443609,TRUE
+MS.MIL.XPND.GD.ZS,Military expenditure (% of GDP),266,4686,0.265977443609023,TRUE
+MS.MIL.XPND.ZS,Military expenditure (% of general government expenditure),266,4436,0.305137844611529,TRUE
+MS.MIL.XPND.CN,Military expenditure (current LCU),266,3711,0.418703007518797,TRUE
+MS.MIL.XPND.CD,Military expenditure (current USD),266,4794,0.24906015037594,TRUE
+NY.GDP.MINR.RT.ZS,Mineral rents (% of GDP),266,5609,0.121397243107769,TRUE
+IT.CEL.SETS,Mobile cellular subscriptions,266,5945,0.068765664160401,TRUE
+IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),266,5945,0.068765664160401,TRUE
+FM.AST.PRVT.GD.ZS,Monetary Sector credit to private sector (% GDP),266,5194,0.18640350877193,TRUE
+SH.STA.TRAF.P5,"Mortality caused by road traffic injury (per 100,000 population)",266,4629,0.274906015037594,TRUE
+SH.DYN.NCOM.ZS,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%)",266,5126,0.197055137844612,TRUE
+SH.DYN.NCOM.FE.ZS,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%)",266,5126,0.197055137844612,TRUE
+SH.DYN.NCOM.MA.ZS,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%)",266,5126,0.197055137844612,TRUE
+SH.STA.AIRP.P5,"Mortality rate attributed to household and ambient air pollution, age-standardized (per 100,000 population)",266,231,0.963815789473687,FALSE
+SH.STA.AIRP.FE.P5,"Mortality rate attributed to household and ambient air pollution, age-standardized, female (per 100,000 female population)",266,231,0.963815789473687,FALSE
+SH.STA.AIRP.MA.P5,"Mortality rate attributed to household and ambient air pollution, age-standardized, male (per 100,000 male population)",266,231,0.963815789473687,FALSE
+SH.STA.POIS.P5,"Mortality rate attributed to unintentional poisoning (per 100,000 population)",266,5126,0.197055137844612,TRUE
+SH.STA.POIS.P5.FE,"Mortality rate attributed to unintentional poisoning, female (per 100,000 female population)",266,5126,0.197055137844612,TRUE
+SH.STA.POIS.P5.MA,"Mortality rate attributed to unintentional poisoning, male (per 100,000 male population)",266,5126,0.197055137844612,TRUE
+SH.STA.WASH.P5,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (per 100,000 population)",266,231,0.963815789473687,FALSE
+SP.DYN.AMRT.FE,"Mortality rate, adult, female (per 1,000 female adults)",266,6332,0.0081453634085213,TRUE
+SP.DYN.AMRT.MA,"Mortality rate, adult, male (per 1,000 male adults)",266,6332,0.0081453634085213,TRUE
+SP.DYN.IMRT.IN,"Mortality rate, infant (per 1,000 live births)",266,5856,0.0827067669172932,TRUE
+SP.DYN.IMRT.FE.IN,"Mortality rate, infant, female (per 1,000 live births)",266,5856,0.0827067669172932,TRUE
+SP.DYN.IMRT.MA.IN,"Mortality rate, infant, male (per 1,000 live births)",266,5856,0.0827067669172932,TRUE
+SH.DYN.NMRT,"Mortality rate, neonatal (per 1,000 live births)",266,5856,0.0827067669172932,TRUE
+SH.DYN.MORT,"Mortality rate, under-5 (per 1,000 live births)",266,5856,0.0827067669172932,TRUE
+SH.DYN.MORT.FE,"Mortality rate, under-5, female (per 1,000 live births)",266,5856,0.0827067669172932,TRUE
+SH.DYN.MORT.MA,"Mortality rate, under-5, male (per 1,000 live births)",266,5856,0.0827067669172932,TRUE
+SI.POV.MPUN,Multidimensional poverty headcount ratio (UNDP) (% of population),266,109,0.982926065162909,FALSE
+SI.POV.MPWB,Multidimensional poverty headcount ratio (World Bank) (% of population),266,1088,0.829573934837093,FALSE
+DT.TDS.MLAT.PG.ZS,Multilateral debt service (% of public and publicly guaranteed debt service),266,3096,0.515037593984963,FALSE
+DT.TDS.MLAT.CD,"Multilateral debt service (TDS, current US$)",266,3124,0.510651629072682,FALSE
+NY.GDP.NGAS.RT.ZS,Natural gas rents (% of GDP),266,5350,0.161967418546366,TRUE
+GC.AST.TOTL.GD.ZS,Net acquisition of financial assets (% of GDP),266,2196,0.656015037593985,FALSE
+GC.AST.TOTL.CN,Net acquisition of financial assets (current LCU),266,1978,0.690162907268171,FALSE
+TT.PRI.MRCH.XD.WD,Net barter terms of trade index (2015 = 100),266,4881,0.235432330827068,TRUE
+DC.DAC.AUSL.CD,"Net bilateral aid flows from DAC donors, Australia (current US$)",266,3525,0.447838345864662,TRUE
+DC.DAC.AUTL.CD,"Net bilateral aid flows from DAC donors, Austria (current US$)",266,3779,0.408051378446115,TRUE
+DC.DAC.BELL.CD,"Net bilateral aid flows from DAC donors, Belgium (current US$)",266,3449,0.459743107769424,TRUE
+DC.DAC.CANL.CD,"Net bilateral aid flows from DAC donors, Canada (current US$)",266,4296,0.327067669172932,TRUE
+DC.DAC.CZEL.CD,"Net bilateral aid flows from DAC donors, Czechia (current US$)",266,2468,0.613408521303258,FALSE
+DC.DAC.DNKL.CD,"Net bilateral aid flows from DAC donors, Denmark (current US$)",266,3054,0.521616541353384,FALSE
+DC.DAC.ESTL.CD,"Net bilateral aid flows from DAC donors, Estonia (current US$)",266,1112,0.825814536340852,FALSE
+DC.DAC.CECL.CD,"Net bilateral aid flows from DAC donors, European Union institutions (current US$)",266,4439,0.304667919799499,TRUE
+DC.DAC.FINL.CD,"Net bilateral aid flows from DAC donors, Finland (current US$)",266,3497,0.452224310776942,TRUE
+DC.DAC.FRAL.CD,"Net bilateral aid flows from DAC donors, France (current US$)",266,4334,0.321115288220551,TRUE
+DC.DAC.DEUL.CD,"Net bilateral aid flows from DAC donors, Germany (current US$)",266,4340,0.320175438596491,TRUE
+DC.DAC.GRCL.CD,"Net bilateral aid flows from DAC donors, Greece (current US$)",266,2762,0.567355889724311,FALSE
+DC.DAC.HUNL.CD,"Net bilateral aid flows from DAC donors, Hungary (current US$)",266,2073,0.675281954887218,FALSE
+DC.DAC.ISLL.CD,"Net bilateral aid flows from DAC donors, Iceland (current US$)",266,1344,0.789473684210527,FALSE
+DC.DAC.IRLL.CD,"Net bilateral aid flows from DAC donors, Ireland (current US$)",266,3162,0.504699248120301,FALSE
+DC.DAC.ITAL.CD,"Net bilateral aid flows from DAC donors, Italy (current US$)",266,3809,0.403352130325815,TRUE
+DC.DAC.JPNL.CD,"Net bilateral aid flows from DAC donors, Japan (current US$)",266,4458,0.301691729323308,TRUE
+DC.DAC.KORL.CD,"Net bilateral aid flows from DAC donors, Korea, Rep. (current US$)",266,4100,0.357769423558897,TRUE
+DC.DAC.LTUL.CD,"Net bilateral aid flows from DAC donors, Lithuania (current US$)",266,1384,0.783208020050125,FALSE
+DC.DAC.LUXL.CD,"Net bilateral aid flows from DAC donors, Luxembourg (current US$)",266,3031,0.525219298245614,FALSE
+DC.DAC.NLDL.CD,"Net bilateral aid flows from DAC donors, Netherlands (current US$)",266,3361,0.473527568922306,TRUE
+DC.DAC.NZLL.CD,"Net bilateral aid flows from DAC donors, New Zealand (current US$)",266,2865,0.551221804511278,FALSE
+DC.DAC.NORL.CD,"Net bilateral aid flows from DAC donors, Norway (current US$)",266,3747,0.413063909774436,TRUE
+DC.DAC.POLL.CD,"Net bilateral aid flows from DAC donors, Poland (current US$)",266,2457,0.615131578947369,FALSE
+DC.DAC.PRTL.CD,"Net bilateral aid flows from DAC donors, Portugal (current US$)",266,2411,0.622337092731829,FALSE
+DC.DAC.SVKL.CD,"Net bilateral aid flows from DAC donors, Slovak Republic (current US$)",266,1387,0.782738095238096,FALSE
+DC.DAC.SVNL.CD,"Net bilateral aid flows from DAC donors, Slovenia (current US$)",266,1290,0.797932330827068,FALSE
+DC.DAC.ESPL.CD,"Net bilateral aid flows from DAC donors, Spain (current US$)",266,3745,0.413377192982456,TRUE
+DC.DAC.SWEL.CD,"Net bilateral aid flows from DAC donors, Sweden (current US$)",266,3795,0.405545112781955,TRUE
+DC.DAC.CHEL.CD,"Net bilateral aid flows from DAC donors, Switzerland (current US$)",266,3753,0.412124060150376,TRUE
+DC.DAC.TOTL.CD,"Net bilateral aid flows from DAC donors, Total (current US$)",266,4538,0.289160401002506,TRUE
+DC.DAC.GBRL.CD,"Net bilateral aid flows from DAC donors, United Kingdom (current US$)",266,4108,0.356516290726817,TRUE
+DC.DAC.USAL.CD,"Net bilateral aid flows from DAC donors, United States (current US$)",266,4368,0.315789473684211,TRUE
+BN.TRF.KOGT.CD,"Net capital account (BoP, current US$)",266,3712,0.418546365914787,TRUE
+FM.AST.DOMS.CN,Net domestic credit (current LCU),266,4059,0.364191729323309,TRUE
+BN.KAC.EOMS.CD,"Net errors and omissions (BoP, current US$)",266,4260,0.332706766917293,TRUE
+BN.FIN.TOTL.CD,"Net financial account (BoP, current US$)",266,4262,0.332393483709273,TRUE
+DT.NFL.BLAT.CD,"Net financial flows, bilateral (NFL, current US$)",266,3084,0.516917293233083,FALSE
+DT.NFL.MIBR.CD,"Net financial flows, IBRD (NFL, current US$)",266,2769,0.566259398496241,FALSE
+DT.NFL.MIDA.CD,"Net financial flows, IDA (NFL, current US$)",266,3389,0.469141604010025,TRUE
+DT.NFL.IMFC.CD,"Net financial flows, IMF concessional (NFL, current US$)",266,541,0.915256892230576,FALSE
+DT.NFL.IMFN.CD,"Net financial flows, IMF nonconcessional (NFL, current US$)",266,1946,0.695175438596491,FALSE
+DT.NFL.MLAT.CD,"Net financial flows, multilateral (NFL, current US$)",266,3129,0.509868421052632,FALSE
+DT.NFL.MOTH.CD,"Net financial flows, others (NFL, current US$)",266,2994,0.531015037593985,FALSE
+DT.NFL.RDBC.CD,"Net financial flows, RDB concessional (NFL, current US$)",266,2378,0.62750626566416,FALSE
+DT.NFL.RDBN.CD,"Net financial flows, RDB nonconcessional (NFL, current US$)",266,2176,0.659147869674185,FALSE
+DT.NFL.DPNG.CD,"Net flows on external debt, private nonguaranteed (PNG) (NFL, current US$)",266,2125,0.667136591478697,FALSE
+FM.AST.NFRG.CN,Net foreign assets (current LCU),266,4095,0.358552631578948,TRUE
+GC.LBL.TOTL.GD.ZS,"Net incurrence of liabilities, total (% of GDP)",266,2212,0.653508771929825,FALSE
+GC.LBL.TOTL.CN,"Net incurrence of liabilities, total (current LCU)",266,1983,0.68937969924812,FALSE
+SE.PRM.NINT.ZS,Net intake rate in grade 1 (% of official school-age population),266,1926,0.698308270676692,FALSE
+SE.PRM.NINT.FE.ZS,"Net intake rate in grade 1, female (% of official school-age population)",266,1863,0.708176691729324,FALSE
+SE.PRM.NINT.MA.ZS,"Net intake rate in grade 1, male (% of official school-age population)",266,1858,0.708959899749374,FALSE
+GC.NFN.TOTL.GD.ZS,Net investment in nonfinancial assets (% of GDP),266,3334,0.477756892230576,TRUE
+GC.NFN.TOTL.CN,Net investment in nonfinancial assets (current LCU),266,2841,0.554981203007519,FALSE
+GC.NLD.TOTL.GD.ZS,Net lending (+) / net borrowing (-) (% of GDP),266,3329,0.478540100250626,TRUE
+GC.NLD.TOTL.CN,Net lending (+) / net borrowing (-) (current LCU),266,2837,0.555607769423559,FALSE
+SM.POP.NETM,Net migration,266,6360,0.0037593984962406,TRUE
+DC.ODA.TLDC.GN.ZS,Net ODA provided to the least developed countries (% of GNI),266,735,0.884868421052632,FALSE
+DC.ODA.TLDC.CD,"Net ODA provided, to the least developed countries (current US$)",266,740,0.884085213032581,FALSE
+DC.ODA.TOTL.GN.ZS,"Net ODA provided, total (% of GNI)",266,556,0.912907268170426,FALSE
+DC.ODA.TOTL.KD,"Net ODA provided, total (constant 2023 US$)",266,757,0.881422305764411,FALSE
+DC.ODA.TOTL.CD,"Net ODA provided, total (current US$)",266,757,0.881422305764411,FALSE
+DT.ODA.ODAT.XP.ZS,Net ODA received (% of central government expense),266,1798,0.718358395989975,FALSE
+DT.ODA.ODAT.GN.ZS,Net ODA received (% of GNI),266,4338,0.320488721804511,TRUE
+DT.ODA.ODAT.GI.ZS,Net ODA received (% of gross capital formation),266,3593,0.43718671679198,TRUE
+DT.ODA.ODAT.MP.ZS,"Net ODA received (% of imports of goods, services and primary income)",266,3972,0.377819548872181,TRUE
+DT.ODA.ODAT.PC.ZS,Net ODA received per capita (current US$),266,4440,0.304511278195489,TRUE
+DT.ODA.OATL.KD,Net official aid received (constant 2023 US$),266,359,0.943765664160401,FALSE
+DT.ODA.OATL.CD,Net official aid received (current US$),266,359,0.943765664160401,FALSE
+DT.ODA.ALLD.KD,Net official development assistance and official aid received (constant 2023 US$),266,4551,0.287124060150376,TRUE
+DT.ODA.ALLD.CD,Net official development assistance and official aid received (current US$),266,4435,0.305294486215539,TRUE
+DT.ODA.ODAT.KD,Net official development assistance received (constant 2023 US$),266,4440,0.304511278195489,TRUE
+DT.ODA.ODAT.CD,Net official development assistance received (current US$),266,4440,0.304511278195489,TRUE
+DT.NFL.CERF.CD,"Net official flows from UN agencies, CERF (current US$)",266,551,0.913690476190476,FALSE
+DT.NFL.FAOG.CD,"Net official flows from UN agencies, FAO (current US$)",266,1281,0.799342105263159,FALSE
+DT.NFL.IAEA.CD,"Net official flows from UN agencies, IAEA (current US$)",266,2612,0.590852130325814,FALSE
+DT.NFL.IFAD.CD,"Net official flows from UN agencies, IFAD (current US$)",266,3521,0.448464912280702,TRUE
+DT.NFL.ILOG.CD,"Net official flows from UN agencies, ILO (current US$)",266,2090,0.672619047619048,FALSE
+DT.NFL.SDGF.CD,"Net official flows from UN agencies, SDGFUND (current US$)",266,286,0.955200501253133,FALSE
+DT.NFL.SPRP.CD,"Net official flows from UN agencies, SPRP (current US$)",266,341,0.946585213032581,FALSE
+DT.NFL.UNAI.CD,"Net official flows from UN agencies, UNAIDS (current US$)",266,2446,0.616854636591479,FALSE
+DT.NFL.UNCD.CD,"Net official flows from UN agencies, UNCDF (current US$)",266,177,0.972274436090226,FALSE
+DT.NFL.UNCV.CD,"Net official flows from UN agencies, UNCOVID (current US$)",266,181,0.971647869674186,FALSE
+DT.NFL.UNCTAD.CD,"Net official flows from UN agencies, UNCTAD (current US$)",266,87,0.986372180451128,FALSE
+DT.NFL.UNDP.CD,"Net official flows from UN agencies, UNDP (current US$)",266,4155,0.349154135338346,TRUE
+DT.NFL.UNEC.CD,"Net official flows from UN agencies, UNECE (current US$)",266,374,0.941416040100251,FALSE
+DT.NFL.UNEP.CD,"Net official flows from UN agencies, UNEP (current US$)",266,198,0.968984962406016,FALSE
+DT.NFL.UNFP.CD,"Net official flows from UN agencies, UNFPA (current US$)",266,3905,0.388314536340852,TRUE
+DT.NFL.UNCR.CD,"Net official flows from UN agencies, UNHCR (current US$)",266,2691,0.578477443609023,FALSE
+DT.NFL.UNCF.CD,"Net official flows from UN agencies, UNICEF (current US$)",266,3961,0.379542606516291,TRUE
+DT.NFL.UNID.CD,"Net official flows from UN agencies, UNIDIR (current US$)",266,95,0.985119047619047,FALSE
+DT.NFL.UNIDO.CD,"Net official flows from UN agencies, UNIDO (current US$)",266,325,0.949091478696742,FALSE
+DT.NFL.UNPB.CD,"Net official flows from UN agencies, UNPBF (current US$)",266,1174,0.816102756892231,FALSE
+DT.NFL.UNRW.CD,"Net official flows from UN agencies, UNRWA (current US$)",266,759,0.881109022556391,FALSE
+DT.NFL.UNTA.CD,"Net official flows from UN agencies, UNTA (current US$)",266,2042,0.680137844611529,FALSE
+DT.NFL.UNWN.CD,"Net official flows from UN agencies, UNWOMEN (current US$)",266,342,0.946428571428571,FALSE
+DT.NFL.UNWT.CD,"Net official flows from UN agencies, UNWTO (current US$)",266,167,0.973840852130326,FALSE
+DT.NFL.WFPG.CD,"Net official flows from UN agencies, WFP (current US$)",266,2860,0.552005012531328,FALSE
+DT.NFL.WHOL.CD,"Net official flows from UN agencies, WHO (current US$)",266,2184,0.657894736842106,FALSE
+DT.NFL.WITC.CD,"Net official flows from UN agencies, WTO-ITC (current US$)",266,253,0.960369674185464,FALSE
+BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",266,4276,0.330200501253133,TRUE
+NY.GSR.NFCY.KN,Net primary income (Net income from abroad) (constant LCU),266,625,0.902098997493734,FALSE
+NY.GSR.NFCY.CN,Net primary income (Net income from abroad) (current LCU),266,4713,0.261748120300752,TRUE
+NY.GSR.NFCY.CD,Net primary income (Net income from abroad) (current US$),266,4712,0.261904761904762,TRUE
+BN.TRF.CURR.CD,"Net secondary income (BoP, current US$)",266,4276,0.330200501253133,TRUE
+NY.TRF.NCTR.KN,Net secondary income (Net current transfers from abroad) (constant LCU),266,1491,0.766447368421052,FALSE
+NY.TRF.NCTR.CN,Net secondary income (Net current transfers from abroad) (current LCU),266,4503,0.294642857142857,TRUE
+NY.TRF.NCTR.CD,Net secondary income (Net current transfers from abroad) (current US$),266,4503,0.294642857142857,TRUE
+BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",266,4276,0.330200501253133,TRUE
+BN.GSR.GNFS.CD,"Net trade in goods and services (BoP, current US$)",266,4276,0.330200501253133,TRUE
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",266,2921,0.542449874686717,FALSE
+IC.BUS.NREG,New businesses registered (number),266,2370,0.62875939849624,FALSE
+SH.VAC.TTNS.ZS,Newborns protected against tetanus (%),266,3191,0.50015664160401,FALSE
+EN.GHG.N2O.ZG.AR5,Nitrous oxide (N2O) emissions (total) excluding LULUCF (% change from 1990),266,6024,0.056390977443609,TRUE
+EN.GHG.N2O.MT.CE.AR5,Nitrous oxide (N2O) emissions (total) excluding LULUCF (Mt CO2e),266,6024,0.056390977443609,TRUE
+EN.GHG.N2O.AG.MT.CE.AR5,Nitrous oxide (N2O) emissions from Agriculture (Mt CO2e),266,5976,0.0639097744360902,TRUE
+EN.GHG.N2O.BU.MT.CE.AR5,Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e),266,5880,0.0789473684210526,TRUE
+EN.GHG.N2O.FE.MT.CE.AR5,Nitrous oxide (N2O) emissions from Fugitive Emissions (Energy) (Mt CO2e),266,5640,0.116541353383459,TRUE
+EN.GHG.N2O.IC.MT.CE.AR5,Nitrous oxide (N2O) emissions from Industrial Combustion (Energy) (Mt CO2e),266,5784,0.093984962406015,TRUE
+EN.GHG.N2O.IP.MT.CE.AR5,Nitrous oxide (N2O) emissions from Industrial Processes (Mt CO2e),266,6024,0.056390977443609,TRUE
+EN.GHG.N2O.PI.MT.CE.AR5,Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e),266,5808,0.0902255639097744,TRUE
+EN.GHG.N2O.TR.MT.CE.AR5,Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e),266,5808,0.0902255639097744,TRUE
+EN.GHG.N2O.WA.MT.CE.AR5,Nitrous oxide (N2O) emissions from Waste (Mt CO2e),266,6024,0.056390977443609,TRUE
+SH.DTH.1014,Number of deaths ages 10-14 years,266,5856,0.0827067669172932,TRUE
+SH.DTH.1519,Number of deaths ages 15-19 years,266,5856,0.0827067669172932,TRUE
+SH.DTH.2024,Number of deaths ages 20-24 years,266,5856,0.0827067669172932,TRUE
+SH.DTH.0509,Number of deaths ages 5-9 years,266,5856,0.0827067669172932,TRUE
+SH.DTH.IMRT,Number of infant deaths,266,5856,0.0827067669172932,TRUE
+SH.MMR.DTHS,Number of maternal deaths,266,5808,0.0902255639097744,TRUE
+SH.DTH.NMRT,Number of neonatal deaths,266,5856,0.0827067669172932,TRUE
+SH.SGR.PROC.P5,"Number of surgical procedures (per 100,000 population)",266,181,0.971647869674186,FALSE
+SH.DTH.MORT,Number of under-five deaths,266,5856,0.0827067669172932,TRUE
+IC.TAX.METG,Number of visits or required meetings with tax officials (average for affected firms),266,357,0.944078947368421,FALSE
+SH.MED.NUMW.P3,"Nurses and midwives (per 1,000 people)",266,2992,0.531328320802005,FALSE
+PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",266,4976,0.220551378446115,TRUE
+NY.GDP.PETR.RT.ZS,Oil rents (% of GDP),266,5327,0.165570175438597,TRUE
+TX.VAL.MMTL.ZS.UN,Ores and metals exports (% of merchandise exports),266,5081,0.204104010025063,TRUE
+TM.VAL.MMTL.ZS.UN,Ores and metals imports (% of merchandise imports),266,5141,0.194705513784461,TRUE
+GC.XPN.OTHR.ZS,Other expense (% of expense),266,3326,0.479010025062657,TRUE
+GC.XPN.OTHR.CN,Other expense (current LCU),266,2654,0.584273182957393,FALSE
+NV.MNF.OTHR.ZS.UN,Other manufacturing (% of value added in manufacturing),266,2591,0.594141604010025,FALSE
+SM.POP.OPIP.EA,Other people in need of international protection by country or territory of asylum,266,245,0.961622807017544,FALSE
+SM.POP.OPIP.EO,Other people in need of international protection by country or territory of origin,266,48,0.992481203007519,FALSE
+GC.TAX.OTHR.RV.ZS,Other taxes (% of revenue),266,3313,0.481046365914787,TRUE
+GC.TAX.OTHR.CN,Other taxes (current LCU),266,2584,0.595238095238095,FALSE
+SH.XPD.OOPC.CH.ZS,Out-of-pocket expenditure (% of current health expenditure),266,5692,0.108395989974937,TRUE
+SH.XPD.OOPC.PC.CD,Out-of-pocket expenditure per capita (current US$),266,5689,0.108865914786967,TRUE
+SH.XPD.OOPC.PP.CD,"Out-of-pocket expenditure per capita, PPP (current international $)",266,5691,0.108552631578947,TRUE
+SE.PRM.OENR.ZS,"Over-age students, primary (% of enrollment)",266,2582,0.595551378446115,FALSE
+SE.PRM.OENR.FE.ZS,"Over-age students, primary, female (% of female enrollment)",266,2535,0.602913533834586,FALSE
+SE.PRM.OENR.MA.ZS,"Over-age students, primary, male (% of male enrollment)",266,2539,0.602286967418546,FALSE
+SL.TLF.PART.FE.ZS,"Part time employment, female (% of total female employment)",266,2381,0.62703634085213,FALSE
+SL.TLF.PART.MA.ZS,"Part time employment, male (% of total male employment)",266,2381,0.62703634085213,FALSE
+SL.TLF.PART.ZS,"Part time employment, total (% of total employment)",266,2381,0.62703634085213,FALSE
+IP.PAT.NRES,"Patent applications, nonresidents",266,2727,0.572838345864662,FALSE
+IP.PAT.RESD,"Patent applications, residents",266,2570,0.597431077694236,FALSE
+SH.STA.ODFC.ZS,People practicing open defecation (% of population),266,6033,0.0549812030075188,TRUE
+SH.STA.ODFC.RU.ZS,"People practicing open defecation, rural (% of rural population)",266,5121,0.197838345864662,TRUE
+SH.STA.ODFC.UR.ZS,"People practicing open defecation, urban (% of urban population)",266,5435,0.148652882205514,TRUE
+SH.H2O.BASW.ZS,People using at least basic drinking water services (% of population),266,6148,0.0369674185463659,TRUE
+SH.H2O.BASW.RU.ZS,"People using at least basic drinking water services, rural (% of rural population)",266,5221,0.182174185463659,TRUE
+SH.H2O.BASW.UR.ZS,"People using at least basic drinking water services, urban (% of urban population)",266,5502,0.138157894736842,TRUE
+SH.STA.BASS.ZS,People using at least basic sanitation services (% of population),266,6122,0.0410401002506266,TRUE
+SH.STA.BASS.RU.ZS,"People using at least basic sanitation services, rural (% of rural population)",266,5154,0.192669172932331,TRUE
+SH.STA.BASS.UR.ZS,"People using at least basic sanitation services, urban (% of urban population)",266,5437,0.148339598997494,TRUE
+SH.H2O.SMDW.ZS,People using safely managed drinking water services (% of population),266,4235,0.336622807017544,TRUE
+SH.H2O.SMDW.RU.ZS,"People using safely managed drinking water services, rural (% of rural population)",266,2622,0.589285714285714,FALSE
+SH.H2O.SMDW.UR.ZS,"People using safely managed drinking water services, urban (% of urban population)",266,3179,0.50203634085213,FALSE
+SH.STA.SMSS.ZS,People using safely managed sanitation services (% of population),266,4148,0.350250626566416,TRUE
+SH.STA.SMSS.RU.ZS,"People using safely managed sanitation services, rural (% of rural population)",266,2991,0.531484962406015,FALSE
+SH.STA.SMSS.UR.ZS,"People using safely managed sanitation services, urban (% of urban population)",266,3665,0.425908521303258,TRUE
+SH.STA.HYGN.ZS,People with basic handwashing facilities including soap and water (% of population),266,2067,0.676221804511278,FALSE
+SH.STA.HYGN.RU.ZS,"People with basic handwashing facilities including soap and water, rural (% of rural population)",266,1986,0.68890977443609,FALSE
+SH.STA.HYGN.UR.ZS,"People with basic handwashing facilities including soap and water, urban (% of urban population)",266,1956,0.693609022556391,FALSE
+AG.LND.CROP.ZS,Permanent cropland (% of land area),266,5856,0.0827067669172932,TRUE
+SE.PRM.PRS5.FE.ZS,"Persistence to grade 5, female (% of cohort)",266,1845,0.710996240601504,FALSE
+SE.PRM.PRS5.MA.ZS,"Persistence to grade 5, male (% of cohort)",266,1845,0.710996240601504,FALSE
+SE.PRM.PRS5.ZS,"Persistence to grade 5, total (% of cohort)",266,2033,0.681547619047619,FALSE
+SE.PRM.PRSL.FE.ZS,"Persistence to last grade of primary, female (% of cohort)",266,3173,0.502976190476191,FALSE
+SE.PRM.PRSL.MA.ZS,"Persistence to last grade of primary, male (% of cohort)",266,3173,0.502976190476191,FALSE
+SE.PRM.PRSL.ZS,"Persistence to last grade of primary, total (% of cohort)",266,3369,0.472274436090225,TRUE
+BM.TRF.PWKR.CD.DT,"Personal remittances, paid (current US$)",266,5751,0.0991541353383458,TRUE
+BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",266,5248,0.177944862155388,TRUE
+BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",266,5288,0.171679197994987,TRUE
+BX.TRF.PWKR.CD,"Personal transfers, receipts (BoP, current US$)",266,3516,0.449248120300752,TRUE
+SH.MED.PHYS.ZS,"Physicians (per 1,000 people)",266,2983,0.532738095238096,FALSE
+EN.HPT.THRD.NO,"Plant species (higher), threatened",266,525,0.917763157894733,FALSE
+EN.ATM.PM25.MC.M3,"PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",266,5208,0.184210526315789,TRUE
+EN.ATM.PM25.MC.ZS,"PM2.5 air pollution, population exposed to levels exceeding WHO guideline value (% of total)",266,2420,0.62092731829574,FALSE
+EN.ATM.PM25.MC.T1.ZS,"PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total)",266,1940,0.696115288220553,FALSE
+EN.ATM.PM25.MC.T2.ZS,"PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total)",266,1940,0.696115288220553,FALSE
+EN.ATM.PM25.MC.T3.ZS,"PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total)",266,1940,0.696115288220553,FALSE
+DT.NFL.PNGB.CD,"PNG, bonds (NFL, current US$)",266,816,0.87218045112782,FALSE
+DT.NFL.PNGC.CD,"PNG, commercial banks and other creditors (NFL, current US$)",266,2108,0.669799498746867,FALSE
+SP.POP.0004.FE.5Y,"Population ages 00-04, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.0004.MA.5Y,"Population ages 00-04, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.0014.TO.ZS,Population ages 0-14 (% of total population),266,6360,0.0037593984962406,TRUE
+SP.POP.0014.FE.IN,"Population ages 0-14, female",266,6360,0.0037593984962406,TRUE
+SP.POP.0014.FE.ZS,"Population ages 0-14, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.0014.MA.IN,"Population ages 0-14, male",266,6360,0.0037593984962406,TRUE
+SP.POP.0014.MA.ZS,"Population ages 0-14, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.0014.TO,"Population ages 0-14, total",266,6360,0.0037593984962406,TRUE
+SP.POP.0509.FE.5Y,"Population ages 05-09, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.0509.MA.5Y,"Population ages 05-09, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.1014.FE.5Y,"Population ages 10-14, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.1014.MA.5Y,"Population ages 10-14, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.1519.FE.5Y,"Population ages 15-19, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.1519.MA.5Y,"Population ages 15-19, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.1564.TO.ZS,Population ages 15-64 (% of total population),266,6360,0.0037593984962406,TRUE
+SP.POP.1564.FE.IN,"Population ages 15-64, female",266,6360,0.0037593984962406,TRUE
+SP.POP.1564.FE.ZS,"Population ages 15-64, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.1564.MA.IN,"Population ages 15-64, male",266,6360,0.0037593984962406,TRUE
+SP.POP.1564.MA.ZS,"Population ages 15-64, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.1564.TO,"Population ages 15-64, total",266,6360,0.0037593984962406,TRUE
+SP.POP.2024.FE.5Y,"Population ages 20-24, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.2024.MA.5Y,"Population ages 20-24, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.2529.FE.5Y,"Population ages 25-29, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.2529.MA.5Y,"Population ages 25-29, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.3034.FE.5Y,"Population ages 30-34, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.3034.MA.5Y,"Population ages 30-34, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.3539.FE.5Y,"Population ages 35-39, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.3539.MA.5Y,"Population ages 35-39, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.4044.FE.5Y,"Population ages 40-44, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.4044.MA.5Y,"Population ages 40-44, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.4549.FE.5Y,"Population ages 45-49, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.4549.MA.5Y,"Population ages 45-49, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.5054.FE.5Y,"Population ages 50-54, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.5054.MA.5Y,"Population ages 50-54, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.5559.FE.5Y,"Population ages 55-59, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.5559.MA.5Y,"Population ages 55-59, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.6064.FE.5Y,"Population ages 60-64, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.6064.MA.5Y,"Population ages 60-64, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.65UP.TO.ZS,Population ages 65 and above (% of total population),266,6360,0.0037593984962406,TRUE
+SP.POP.65UP.FE.IN,"Population ages 65 and above, female",266,6360,0.0037593984962406,TRUE
+SP.POP.65UP.FE.ZS,"Population ages 65 and above, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.65UP.MA.IN,"Population ages 65 and above, male",266,6360,0.0037593984962406,TRUE
+SP.POP.65UP.MA.ZS,"Population ages 65 and above, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.65UP.TO,"Population ages 65 and above, total",266,6360,0.0037593984962406,TRUE
+SP.POP.6569.FE.5Y,"Population ages 65-69, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.6569.MA.5Y,"Population ages 65-69, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.7074.FE.5Y,"Population ages 70-74, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.7074.MA.5Y,"Population ages 70-74, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.7579.FE.5Y,"Population ages 75-79, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.7579.MA.5Y,"Population ages 75-79, male (% of male population)",266,6360,0.0037593984962406,TRUE
+SP.POP.80UP.FE.5Y,"Population ages 80 and above, female (% of female population)",266,6360,0.0037593984962406,TRUE
+SP.POP.80UP.MA.5Y,"Population ages 80 and above, male (% of male population)",266,6360,0.0037593984962406,TRUE
+EN.POP.DNST,Population density (people per sq. km of land area),266,6217,0.0261591478696742,TRUE
+SP.POP.GROW,Population growth (annual %),266,6359,0.00391604010025063,TRUE
+EN.URB.LCTY,Population in largest city,266,3672,0.424812030075188,TRUE
+EN.URB.LCTY.UR.ZS,Population in the largest city (% of urban population),266,4728,0.259398496240602,TRUE
+EN.URB.MCTY,Population in urban agglomerations of more than 1 million,266,2904,0.545112781954887,FALSE
+EN.URB.MCTY.TL.ZS,Population in urban agglomerations of more than 1 million (% of total population),266,3816,0.402255639097744,TRUE
+EN.POP.EL5M.ZS,Population living in areas where elevation is below 5 meters (% of total population),266,526,0.917606516290723,FALSE
+EN.POP.SLUM.UR.ZS,Population living in slums (% of urban population),266,2435,0.618577694235589,FALSE
+SP.POP.TOTL.FE.IN,"Population, female",266,6360,0.0037593984962406,TRUE
+SP.POP.TOTL.FE.ZS,"Population, female (% of total population)",266,6360,0.0037593984962406,TRUE
+SP.POP.TOTL.MA.IN,"Population, male",266,6360,0.0037593984962406,TRUE
+SP.POP.TOTL.MA.ZS,"Population, male (% of total population)",266,6360,0.0037593984962406,TRUE
+SP.POP.TOTL,"Population, total",266,6360,0.0037593984962406,TRUE
+BX.PEF.TOTL.CD.WD,"Portfolio equity, net inflows (BoP, current US$)",266,3995,0.37421679197995,TRUE
+DT.NFL.BOND.CD,"Portfolio investment, bonds (PPG + PNG) (NFL, current US$)",266,1340,0.790100250626567,FALSE
+BN.KLT.PTXL.CD,"Portfolio investment, net (BoP, current US$)",266,3894,0.390037593984962,TRUE
+SI.POV.GAPS,Poverty gap at $3.00 a day (2021 PPP) (%),266,2172,0.659774436090226,FALSE
+SI.POV.LMIC.GP,Poverty gap at $4.20 a day (2021 PPP) (%),266,2172,0.659774436090226,FALSE
+SI.POV.UMIC.GP,Poverty gap at $8.30 a day (2021 PPP) (%),266,2172,0.659774436090226,FALSE
+SI.POV.DDAY,Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population),266,2172,0.659774436090226,FALSE
+SI.POV.LMIC,Poverty headcount ratio at $4.20 a day (2021 PPP) (% of population),266,2172,0.659774436090226,FALSE
+SI.POV.UMIC,Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population),266,2172,0.659774436090226,FALSE
+SI.POV.NAHC,Poverty headcount ratio at national poverty lines (% of population),266,1075,0.831610275689224,FALSE
+SI.POV.SOPO,Poverty headcount ratio at societal poverty line (% of population),266,2172,0.659774436090226,FALSE
+DT.NFL.PBND.CD,"PPG, bonds (NFL, current US$)",266,1368,0.785714285714286,FALSE
+DT.NFL.PCBK.CD,"PPG, commercial banks (NFL, current US$)",266,2281,0.642700501253133,FALSE
+DT.DOD.MIBR.CD,"PPG, IBRD (DOD, current US$)",266,1823,0.714442355889724,FALSE
+DT.DOD.MIDA.CD,"PPG, IDA (DOD, current US$)",266,2647,0.585369674185464,FALSE
+DT.NFL.OFFT.CD,"PPG, official creditors (NFL, US$)",266,3129,0.509868421052632,FALSE
+DT.NFL.PROP.CD,"PPG, other private creditors (NFL, current US$)",266,1851,0.710056390977444,FALSE
+DT.NFL.PRVT.CD,"PPG, private creditors (NFL, US$)",266,2528,0.604010025062657,FALSE
+PA.NUS.PPP,"PPP conversion factor, GDP (LCU per international $)",266,4774,0.25219298245614,TRUE
+PA.NUS.PRVT.PP,"PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",266,4529,0.290570175438597,TRUE
+SH.STA.ANVC.ZS,Pregnant women receiving prenatal care (%),266,836,0.869047619047619,FALSE
+SE.PRE.DURS,"Preprimary education, duration (years)",266,5299,0.169956140350877,TRUE
+DT.DOD.PVLX.EX.ZS,"Present value of external debt (% of exports of goods, services and primary income)",266,0,1,FALSE
+DT.DOD.PVLX.GN.ZS,Present value of external debt (% of GNI),266,0,1,FALSE
+DT.DOD.PVLX.CD,Present value of external debt (current US$),266,0,1,FALSE
+SH.ANM.CHLD.ZS,Prevalence of anemia among children (% of children ages 6-59 months),266,4736,0.258145363408521,TRUE
+SH.ANM.NPRG.ZS,Prevalence of anemia among non-pregnant women (% of women ages 15-49),266,5760,0.0977443609022556,TRUE
+SH.PRG.ANEM,Prevalence of anemia among pregnant women (%),266,5760,0.0977443609022556,TRUE
+SH.ANM.ALLW.ZS,Prevalence of anemia among women of reproductive age (% of women ages 15-49),266,5760,0.0977443609022556,TRUE
+SH.PRV.SMOK,Prevalence of current tobacco use (% of adults),266,1688,0.735588972431076,FALSE
+SH.PRV.SMOK.FE,"Prevalence of current tobacco use, females (% of female adults)",266,1688,0.735588972431076,FALSE
+SH.PRV.SMOK.MA,"Prevalence of current tobacco use, males (% of male adults)",266,1688,0.735588972431076,FALSE
+SH.HIV.1524.FE.ZS,"Prevalence of HIV, female (% ages 15-24)",266,4012,0.371553884711779,TRUE
+SH.HIV.1524.MA.ZS,"Prevalence of HIV, male (% ages 15-24)",266,4012,0.371553884711779,TRUE
+SH.DYN.AIDS.ZS,"Prevalence of HIV, total (% of population ages 15-49)",266,4239,0.335996240601504,TRUE
+SN.ITK.MSFI.ZS,Prevalence of moderate or severe food insecurity in the population (%),266,1141,0.821271929824562,FALSE
+SH.STA.OWGH.ZS,"Prevalence of overweight, weight for height (% of children under 5)",266,808,0.8734335839599,FALSE
+SH.STA.OWGH.ME.ZS,"Prevalence of overweight, weight for height (modeled estimate, % of children under 5)",266,5016,0.214285714285714,TRUE
+SH.STA.OWGH.FE.ZS,"Prevalence of overweight, weight for height, female (% of children under 5)",266,739,0.884241854636592,FALSE
+SH.STA.OWGH.ME.FE.ZS,"Prevalence of overweight, weight for height, female (modeled estimate, % of children under 5)",266,5016,0.214285714285714,TRUE
+SH.STA.OWGH.MA.ZS,"Prevalence of overweight, weight for height, male (% of children under 5)",266,739,0.884241854636592,FALSE
+SH.STA.OWGH.ME.MA.ZS,"Prevalence of overweight, weight for height, male (modeled estimate, % of children under 5)",266,5016,0.214285714285714,TRUE
+SN.ITK.SVFI.ZS,Prevalence of severe food insecurity in the population (%),266,1132,0.822681704260652,FALSE
+SH.SVR.WAST.ZS,"Prevalence of severe wasting, weight for height (% of children under 5)",266,1132,0.822681704260652,FALSE
+SH.SVR.WAST.FE.ZS,"Prevalence of severe wasting, weight for height, female (% of children under 5)",266,764,0.880325814536341,FALSE
+SH.SVR.WAST.MA.ZS,"Prevalence of severe wasting, weight for height, male (% of children under 5)",266,764,0.880325814536341,FALSE
+SH.STA.STNT.ZS,"Prevalence of stunting, height for age (% of children under 5)",266,845,0.867637844611529,FALSE
+SH.STA.STNT.ME.ZS,"Prevalence of stunting, height for age (modeled estimate, % of children under 5)",266,4978,0.220238095238095,TRUE
+SH.STA.STNT.FE.ZS,"Prevalence of stunting, height for age, female (% of children under 5)",266,766,0.880012531328321,FALSE
+SH.STA.STNT.ME.FE.ZS,"Prevalence of stunting, height for age, female (modeled estimate, % of children under 5)",266,4978,0.220238095238095,TRUE
+SH.STA.STNT.MA.ZS,"Prevalence of stunting, height for age, male (% of children under 5)",266,766,0.880012531328321,FALSE
+SH.STA.STNT.ME.MA.ZS,"Prevalence of stunting, height for age, male (modeled estimate, % of children under 5)",266,4978,0.220238095238095,TRUE
+SN.ITK.DEFC.ZS,Prevalence of undernourishment (% of population),266,4935,0.226973684210526,TRUE
+SH.STA.MALN.ZS,"Prevalence of underweight, weight for age (% of children under 5)",266,1156,0.818922305764412,FALSE
+SH.STA.MALN.FE.ZS,"Prevalence of underweight, weight for age, female (% of children under 5)",266,766,0.880012531328321,FALSE
+SH.STA.MALN.MA.ZS,"Prevalence of underweight, weight for age, male (% of children under 5)",266,766,0.880012531328321,FALSE
+SH.STA.WAST.ZS,"Prevalence of wasting, weight for height (% of children under 5)",266,1180,0.815162907268171,FALSE
+SH.STA.WAST.FE.ZS,"Prevalence of wasting, weight for height, female (% of children under 5)",266,770,0.879385964912281,FALSE
+SH.STA.WAST.MA.ZS,"Prevalence of wasting, weight for height, male (% of children under 5)",266,770,0.879385964912281,FALSE
+PA.NUS.GDP.PLI,Price level index (GDP),266,4767,0.253289473684211,TRUE
+PA.NUS.PRVT.PLI,Price level index (Households and NPISHs Final consumption expenditure),266,4508,0.293859649122807,TRUE
+SE.PRM.CMPT.FE.ZS,"Primary completion rate, female (% of relevant age group)",266,4228,0.337719298245614,TRUE
+SE.PRM.CMPT.MA.ZS,"Primary completion rate, male (% of relevant age group)",266,4228,0.337719298245614,TRUE
+SE.PRM.CMPT.ZS,"Primary completion rate, total (% of relevant age group)",266,4290,0.328007518796992,TRUE
+SE.PRM.DURS,"Primary education, duration (years)",266,6086,0.0466791979949875,TRUE
+SE.PRM.ENRL,"Primary education, pupils",266,5200,0.18546365914787,TRUE
+SE.PRM.ENRL.FE.ZS,"Primary education, pupils (% female)",266,3989,0.37515664160401,TRUE
+SE.PRM.TCHR,"Primary education, teachers",266,4564,0.285087719298245,TRUE
+SE.PRM.TCHR.FE.ZS,"Primary education, teachers (% female)",266,4452,0.302631578947368,TRUE
+GF.XPD.BUDG.ZS,Primary government expenditures as a proportion of original approved budget (%),266,2339,0.633615288220552,FALSE
+BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",266,4321,0.323151629072682,TRUE
+BX.GSR.FCTY.CD,"Primary income receipts (BoP, current US$)",266,4315,0.324091478696742,TRUE
+SE.LPV.PRIM.SD,Primary school age children out-of-school (%),266,364,0.942982456140351,FALSE
+SE.PRM.AGES,Primary school starting age (years),266,5006,0.215852130325815,TRUE
+SH.DYN.1014,"Probability of dying among adolescents ages 10-14 years (per 1,000)",266,5856,0.0827067669172932,TRUE
+SH.DYN.1519,"Probability of dying among adolescents ages 15-19 years (per 1,000)",266,5856,0.0827067669172932,TRUE
+SH.DYN.0509,"Probability of dying among children ages 5-9 years (per 1,000)",266,5856,0.0827067669172932,TRUE
+SH.DYN.2024,"Probability of dying among youth ages 20-24 years (per 1,000)",266,5856,0.0827067669172932,TRUE
+SE.SEC.PROG.ZS,Progression to secondary school (%),266,2637,0.586936090225564,FALSE
+SE.SEC.PROG.FE.ZS,"Progression to secondary school, female (%)",266,2505,0.607612781954887,FALSE
+SE.SEC.PROG.MA.ZS,"Progression to secondary school, male (%)",266,2505,0.607612781954887,FALSE
+SI.DST.50MD,Proportion of people living below 50 percent of median income (%),266,1827,0.713815789473684,FALSE
+SH_UHC_FH40,Proportion of population facing financial hardship due to out-of-pocket health expenditure (%),266,1262,0.802318295739348,FALSE
+SH_UHC_FH40_IMPOV,"Proportion of population facing impoverishing out-of-pocket health expenditure, based on the societal poverty line (%)",266,1240,0.805764411027569,FALSE
+SH_UHC_FH40_LARGE,Proportion of population facing large (but non-impoverishing) out-of-pocket health expenditure (%),266,1240,0.805764411027569,FALSE
+SH_UHC_FH40_FURTHER,"Proportion of population further impoverished due to out-of-pocket health expenditure, based on the societal poverty line (%)",266,1167,0.817199248120301,FALSE
+SH_UHC_FH40_PUSHED,Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%),266,1167,0.817199248120301,FALSE
+SG.GEN.PARL.ZS,Proportion of seats held by women in national parliaments (%),266,5541,0.132048872180451,TRUE
+SG.TIM.UWRK.FE,"Proportion of time spent on unpaid domestic and care work, female (% of 24 hour day)",266,200,0.968671679197995,FALSE
+SG.TIM.UWRK.MA,"Proportion of time spent on unpaid domestic and care work, male (% of 24 hour day)",266,200,0.968671679197995,FALSE
+SG.VAW.1549.ZS,Proportion of women subjected to physical and/or sexual violence in the last 12 months (% of ever-partnered women ages 15-49),266,106,0.983395989974939,FALSE
+SI.SPR.PGAP,Prosperity gap (average shortfall from a prosperity standard of $28/day),266,2172,0.659774436090226,FALSE
+DT.TDS.DPPG.XP.ZS,"Public and publicly guaranteed debt service (% of exports of goods, services and primary income)",266,3308,0.481829573934837,TRUE
+DT.TDS.DPPG.GN.ZS,Public and publicly guaranteed debt service (% of GNI),266,3591,0.4375,TRUE
+IE.PPN.ENGY.CD,Public private partnerships investment in energy (current US$),266,1145,0.820645363408522,FALSE
+IE.PPN.ICTI.CD,Public private partnerships investment in ICT (current US$),266,100,0.984335839598997,FALSE
+IE.PPN.TRAN.CD,Public private partnerships investment in transport (current US$),266,721,0.887061403508772,FALSE
+IE.PPN.WATR.CD,Public private partnerships investment in water and sanitation (current US$),266,319,0.950031328320802,FALSE
+SE.LPV.PRIM.LD,Pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,266,364,0.942982456140351,FALSE
+SE.SEC.ENRL.LO.TC.ZS,"Pupil-teacher ratio, lower secondary",266,2452,0.615914786967419,FALSE
+SE.PRE.ENRL.TC.ZS,"Pupil-teacher ratio, preprimary",266,2872,0.550125313283208,FALSE
+SE.PRM.ENRL.TC.ZS,"Pupil-teacher ratio, primary",266,3442,0.460839598997493,TRUE
+SE.SEC.ENRL.TC.ZS,"Pupil-teacher ratio, secondary",266,2823,0.557800751879699,FALSE
+SE.TER.ENRL.TC.ZS,"Pupil-teacher ratio, tertiary",266,1755,0.725093984962406,FALSE
+SE.SEC.ENRL.UP.TC.ZS,"Pupil-teacher ratio, upper secondary",266,2319,0.636748120300752,FALSE
+IS.RRS.TOTL.KM,Rail lines (total route-km),266,1656,0.740601503759399,FALSE
+IS.RRS.GOOD.MT.K6,"Railways, goods transported (million ton-km)",266,2083,0.673715538847118,FALSE
+IS.RRS.PASG.KM,"Railways, passengers carried (million passenger-km)",266,2073,0.675281954887218,FALSE
+SL.TLF.CACT.FM.ZS,Ratio of female to male labor force participation rate (%) (modeled ILO estimate),266,5636,0.117167919799499,TRUE
+SL.TLF.CACT.FM.NE.ZS,Ratio of female to male labor force participation rate (%) (national estimate),266,3266,0.488408521303258,TRUE
+PX.REX.REER,Real effective exchange rate index (2010 = 100),266,2269,0.644580200501253,FALSE
+FR.INR.RINR,Real interest rate (%),266,2980,0.533208020050125,FALSE
+SM.POP.RHCR.EA,Refugees under the mandate of the UNHCR by country or territory of asylum,266,5046,0.209586466165413,TRUE
+SM.POP.RHCR.EO,Refugees under the mandate of the UNHCR by country or territory of origin,266,5640,0.116541353383459,TRUE
+SM.POP.RRWA.EA,Refugees under the mandate of the UNRWA by country or territory of asylum,266,480,0.924812030075188,FALSE
+SM.POP.RRWA.EO,Refugees under the mandate of the UNRWA by country or territory of origin,266,240,0.962406015037594,FALSE
+EG.ELC.RNEW.ZS,Renewable electricity output (% of total electricity output),266,5501,0.138314536340852,TRUE
+EG.FEC.RNEW.ZS,Renewable energy consumption (% of total final energy consumption),266,5710,0.105576441102757,TRUE
+ER.H2O.INTR.PC,Renewable internal freshwater resources per capita (cubic meters),266,5281,0.172775689223057,TRUE
+ER.H2O.INTR.K3,"Renewable internal freshwater resources, total (billion cubic meters)",266,5211,0.183740601503759,TRUE
+SE.PRM.REPT.FE.ZS,"Repeaters, primary, female (% of female enrollment)",266,3281,0.486058897243108,TRUE
+SE.PRM.REPT.MA.ZS,"Repeaters, primary, male (% of male enrollment)",266,3281,0.486058897243108,TRUE
+SE.PRM.REPT.ZS,"Repeaters, primary, total (% of total enrollment)",266,3351,0.475093984962406,TRUE
+GB.XPD.RSDV.GD.ZS,Research and development expenditure (% of GDP),266,2848,0.553884711779448,FALSE
+SP.POP.SCIE.RD.P6,Researchers in R&D (per million people),266,2203,0.654918546365915,FALSE
+BN.RES.INCL.CD,"Reserves and related items (BoP, current US$)",266,4207,0.341008771929825,TRUE
+GC.REV.XGRT.GD.ZS,"Revenue, excluding grants (% of GDP)",266,3593,0.43718671679198,TRUE
+GC.REV.XGRT.CN,"Revenue, excluding grants (current LCU)",266,2924,0.541979949874687,FALSE
+SH.SGR.CRSK.ZS,Risk of catastrophic expenditure for surgical care (% of people at risk),266,3068,0.519423558897243,FALSE
+SH.SGR.IRSK.ZS,Risk of impoverishing expenditure for surgical care (% of people at risk),266,3068,0.519423558897243,FALSE
+FR.INR.RISK,"Risk premium on lending (lending rate minus treasury bill rate, %)",266,1592,0.75062656641604,FALSE
+AG.LND.TOTL.RU.K2,Rural land area (sq. km),266,526,0.917606516290723,FALSE
+AG.LND.EL5M.RU.ZS,Rural land area where elevation is below 5 meters (% of total land area),266,526,0.917606516290723,FALSE
+AG.LND.EL5M.RU.K2,Rural land area where elevation is below 5 meters (sq. km),266,526,0.917606516290723,FALSE
+SP.RUR.TOTL,Rural population,266,6360,0.0037593984962406,TRUE
+SP.RUR.TOTL.ZS,Rural population (% of total population),266,6360,0.0037593984962406,TRUE
+SP.RUR.TOTL.ZG,Rural population growth (annual %),266,6087,0.0465225563909774,TRUE
+EN.POP.EL5M.RU.ZS,Rural population living in areas where elevation is below 5 meters (% of total population),266,526,0.917606516290723,FALSE
+CM.MKT.INDX.ZG,S&P Global Equity Indices (annual % change),266,1811,0.716322055137844,FALSE
+SE.PRE.ENRR,"School enrollment, preprimary (% gross)",266,4012,0.371553884711779,TRUE
+SE.PRE.ENRR.FE,"School enrollment, preprimary, female (% gross)",266,3933,0.383928571428571,TRUE
+SE.PRE.ENRR.MA,"School enrollment, preprimary, male (% gross)",266,3933,0.383928571428571,TRUE
+SE.PRM.ENRR,"School enrollment, primary (% gross)",266,5093,0.202224310776942,TRUE
+SE.PRM.NENR,"School enrollment, primary (% net)",266,3111,0.512687969924812,FALSE
+SE.ENR.PRIM.FM.ZS,"School enrollment, primary (gross), gender parity index (GPI)",266,4471,0.299655388471178,TRUE
+SE.ENR.PRSC.FM.ZS,"School enrollment, primary and secondary (gross), gender parity index (GPI)",266,3837,0.398966165413534,TRUE
+SE.PRM.ENRR.FE,"School enrollment, primary, female (% gross)",266,5072,0.205513784461153,TRUE
+SE.PRM.NENR.FE,"School enrollment, primary, female (% net)",266,2331,0.634868421052631,FALSE
+SE.PRM.ENRR.MA,"School enrollment, primary, male (% gross)",266,5068,0.206140350877193,TRUE
+SE.PRM.NENR.MA,"School enrollment, primary, male (% net)",266,2331,0.634868421052631,FALSE
+SE.PRM.PRIV.ZS,"School enrollment, primary, private (% of total primary)",266,3390,0.468984962406015,TRUE
+SE.SEC.ENRR,"School enrollment, secondary (% gross)",266,4582,0.282268170426065,TRUE
+SE.SEC.NENR,"School enrollment, secondary (% net)",266,2720,0.573934837092732,FALSE
+SE.ENR.SECO.FM.ZS,"School enrollment, secondary (gross), gender parity index (GPI)",266,3897,0.389567669172933,TRUE
+SE.SEC.ENRR.FE,"School enrollment, secondary, female (% gross)",266,4516,0.292606516290727,TRUE
+SE.SEC.NENR.FE,"School enrollment, secondary, female (% net)",266,2685,0.579417293233083,FALSE
+SE.SEC.ENRR.MA,"School enrollment, secondary, male (% gross)",266,4512,0.293233082706767,TRUE
+SE.SEC.NENR.MA,"School enrollment, secondary, male (% net)",266,2685,0.579417293233083,FALSE
+SE.SEC.PRIV.ZS,"School enrollment, secondary, private (% of total secondary)",266,2850,0.553571428571428,FALSE
+SE.TER.ENRR,"School enrollment, tertiary (% gross)",266,4164,0.347744360902256,TRUE
+SE.ENR.TERT.FM.ZS,"School enrollment, tertiary (gross), gender parity index (GPI)",266,4054,0.364974937343359,TRUE
+SE.TER.ENRR.FE,"School enrollment, tertiary, female (% gross)",266,4054,0.364974937343359,TRUE
+SE.TER.ENRR.MA,"School enrollment, tertiary, male (% gross)",266,4054,0.364974937343359,TRUE
+IP.JRN.ARTC.SC,Scientific and technical journal articles,266,5635,0.117324561403509,TRUE
+SE.SEC.DURS,"Secondary education, duration (years)",266,6026,0.056077694235589,TRUE
+SE.SEC.ENRL.GC,"Secondary education, general pupils",266,3825,0.400845864661654,TRUE
+SE.SEC.ENRL.GC.FE.ZS,"Secondary education, general pupils (% female)",266,3793,0.405858395989975,TRUE
+SE.SEC.ENRL,"Secondary education, pupils",266,4698,0.264097744360902,TRUE
+SE.SEC.ENRL.FE.ZS,"Secondary education, pupils (% female)",266,3530,0.447055137844611,TRUE
+SE.SEC.TCHR,"Secondary education, teachers",266,3865,0.394580200501253,TRUE
+SE.SEC.TCHR.FE.ZS,"Secondary education, teachers (% female)",266,3775,0.408677944862156,TRUE
+SE.SEC.TCHR.FE,"Secondary education, teachers, female",266,3769,0.409617794486216,TRUE
+SE.SEC.ENRL.VO,"Secondary education, vocational pupils",266,3201,0.49859022556391,TRUE
+SE.SEC.ENRL.VO.FE.ZS,"Secondary education, vocational pupils (% female)",266,3090,0.515977443609022,FALSE
+BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",266,4226,0.338032581453634,TRUE
+BM.TRF.PRVT.CD,"Secondary income, other sectors, payments (BoP, current US$)",266,4191,0.343515037593985,TRUE
+IT.NET.SECR,Secure Internet servers,266,2987,0.532111528822056,FALSE
+IT.NET.SECR.P6,Secure Internet servers (per 1 million people),266,3650,0.42825814536341,TRUE
+SL.EMP.SELF.FE.ZS,"Self-employed, female (% of female employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.SELF.MA.ZS,"Self-employed, male (% of male employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.SELF.ZS,"Self-employed, total (% of total employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",266,4324,0.322681704260652,TRUE
+BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",266,4324,0.322681704260652,TRUE
+NV.SRV.TOTL.ZS,"Services, value added (% of GDP)",266,5757,0.0982142857142857,TRUE
+NV.SRV.TOTL.KD.ZG,"Services, value added (annual % growth)",266,5407,0.153038847117795,TRUE
+NV.SRV.TOTL.KD,"Services, value added (constant 2015 US$)",266,5431,0.149279448621554,TRUE
+NV.SRV.TOTL.KN,"Services, value added (constant LCU)",266,4422,0.307330827067669,TRUE
+NV.SRV.TOTL.CN,"Services, value added (current LCU)",266,4637,0.273652882205514,TRUE
+NV.SRV.TOTL.CD,"Services, value added (current US$)",266,5753,0.0988408521303258,TRUE
+NV.SRV.EMPL.KD,"Services, value added per worker (constant 2015 US$)",266,5151,0.193139097744361,TRUE
+SP.POP.BRTH.MF,Sex ratio at birth (male births per female births),266,6360,0.0037593984962406,TRUE
+SL.UEM.NEET.FE.ZS,"Share of youth not in education, employment or training, female (% of female youth population)",266,2400,0.62406015037594,FALSE
+SL.UEM.NEET.FE.ME.ZS,"Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate)",266,4461,0.301221804511278,TRUE
+SL.UEM.NEET.MA.ZS,"Share of youth not in education, employment or training, male (% of male youth population)",266,2401,0.62390350877193,FALSE
+SL.UEM.NEET.MA.ME.ZS,"Share of youth not in education, employment or training, male (% of male youth population)  (modeled ILO estimate)",266,4461,0.301221804511278,TRUE
+SL.UEM.NEET.ZS,"Share of youth not in education, employment or training, total (% of youth population)",266,2421,0.62077067669173,FALSE
+SL.UEM.NEET.ME.ZS,"Share of youth not in education, employment or training, total (% of youth population)  (modeled ILO estimate)",266,4461,0.301221804511278,TRUE
+DT.DOD.DSTC.XP.ZS,"Short-term debt (% of exports of goods, services and primary income)",266,3301,0.482926065162907,TRUE
+DT.DOD.DSTC.ZS,Short-term debt (% of total external debt),266,3140,0.508145363408521,FALSE
+DT.DOD.DSTC.IR.ZS,Short-term debt (% of total reserves),266,3251,0.490758145363409,TRUE
+GC.REV.SOCL.ZS,Social contributions (% of revenue),266,2392,0.62531328320802,FALSE
+GC.REV.SOCL.CN,Social contributions (current LCU),266,1934,0.697055137844612,FALSE
+SH.MED.SAOP.P5,"Specialist surgical workforce (per 100,000 population)",266,343,0.946271929824561,FALSE
+IQ.SPI.OVRL,Statistical performance indicators (SPI): Overall score (scale 0-100),266,1457,0.771773182957392,FALSE
+IQ.SPI.PIL1,Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100),266,4372,0.315162907268172,TRUE
+IQ.SPI.PIL2,Statistical performance indicators (SPI): Pillar 2 data services score (scale 0-100),266,1468,0.770050125313281,FALSE
+IQ.SPI.PIL3,Statistical performance indicators (SPI): Pillar 3 data products score  (scale 0-100),266,4117,0.355106516290725,TRUE
+IQ.SPI.PIL4,Statistical performance indicators (SPI): Pillar 4 data sources score (scale 0-100),266,1592,0.75062656641604,FALSE
+IQ.SPI.PIL5,Statistical performance indicators (SPI): Pillar 5 data infrastructure score (scale 0-100),266,1551,0.757048872180449,FALSE
+CM.MKT.TRAD.GD.ZS,"Stocks traded, total value (% of GDP)",266,2540,0.602130325814536,FALSE
+CM.MKT.TRAD.CD,"Stocks traded, total value (current US$)",266,2540,0.602130325814536,FALSE
+CM.MKT.TRNR,"Stocks traded, turnover ratio of domestic shares (%)",266,2720,0.573934837092732,FALSE
+GC.XPN.TRFT.ZS,Subsidies and other transfers (% of expense),266,3510,0.450187969924812,TRUE
+GC.XPN.TRFT.CN,Subsidies and other transfers (current LCU),266,2801,0.56124686716792,FALSE
+SH.STA.SUIC.P5,"Suicide mortality rate (per 100,000 population)",266,5126,0.197055137844612,TRUE
+SH.STA.SUIC.FE.P5,"Suicide mortality rate, female (per 100,000 female population)",266,5126,0.197055137844612,TRUE
+SH.STA.SUIC.MA.P5,"Suicide mortality rate, male (per 100,000 male population)",266,5126,0.197055137844612,TRUE
+AG.SRF.TOTL.K2,Surface area (sq. km),266,6263,0.018953634085213,TRUE
+SI.SPR.PC40,"Survey mean consumption or income per capita, bottom 40% of population (2021 PPP $ per day)",266,224,0.964912280701753,FALSE
+SI.SPR.PCAP,"Survey mean consumption or income per capita, total population (2021 PPP $ per day)",266,224,0.964912280701753,FALSE
+SP.DYN.TO65.FE.ZS,"Survival to age 65, female (% of cohort)",266,6360,0.0037593984962406,TRUE
+SP.DYN.TO65.MA.ZS,"Survival to age 65, male (% of cohort)",266,6360,0.0037593984962406,TRUE
+TM.TAX.MRCH.SM.AR.ZS,"Tariff rate, applied, simple mean, all products (%)",266,3347,0.475720551378446,TRUE
+TM.TAX.MANF.SM.AR.ZS,"Tariff rate, applied, simple mean, manufactured products (%)",266,3347,0.475720551378446,TRUE
+TM.TAX.TCOM.SM.AR.ZS,"Tariff rate, applied, simple mean, primary products (%)",266,3347,0.475720551378446,TRUE
+TM.TAX.MRCH.WM.AR.ZS,"Tariff rate, applied, weighted mean, all products (%)",266,3347,0.475720551378446,TRUE
+TM.TAX.MANF.WM.AR.ZS,"Tariff rate, applied, weighted mean, manufactured products (%)",266,3347,0.475720551378446,TRUE
+TM.TAX.TCOM.WM.AR.ZS,"Tariff rate, applied, weighted mean, primary products (%)",266,3347,0.475720551378446,TRUE
+TM.TAX.MRCH.SM.FN.ZS,"Tariff rate, most favored nation, simple mean, all products (%)",266,3374,0.471491228070176,TRUE
+TM.TAX.MANF.SM.FN.ZS,"Tariff rate, most favored nation, simple mean, manufactured products (%)",266,3374,0.471491228070176,TRUE
+TM.TAX.TCOM.SM.FN.ZS,"Tariff rate, most favored nation, simple mean, primary products (%)",266,3374,0.471491228070176,TRUE
+TM.TAX.MRCH.WM.FN.ZS,"Tariff rate, most favored nation, weighted mean, all products (%)",266,3349,0.475407268170426,TRUE
+TM.TAX.MANF.WM.FN.ZS,"Tariff rate, most favored nation, weighted mean, manufactured products (%)",266,3349,0.475407268170426,TRUE
+TM.TAX.TCOM.WM.FN.ZS,"Tariff rate, most favored nation, weighted mean, primary products (%)",266,3349,0.475407268170426,TRUE
+GC.TAX.TOTL.GD.ZS,Tax revenue (% of GDP),266,3593,0.43718671679198,TRUE
+GC.TAX.TOTL.CN,Tax revenue (current LCU),266,2924,0.541979949874687,FALSE
+NY.TAX.NIND.KN,Taxes less subsidies on products (constant LCU),266,4111,0.356046365914787,TRUE
+NY.TAX.NIND.CN,Taxes less subsidies on products (current LCU),266,4387,0.31281328320802,TRUE
+NY.TAX.NIND.CD,Taxes less subsidies on products (current US$),266,4383,0.31343984962406,TRUE
+GC.TAX.EXPT.ZS,Taxes on exports (% of tax revenue),266,876,0.862781954887218,FALSE
+GC.TAX.EXPT.CN,Taxes on exports (current LCU),266,876,0.862781954887218,FALSE
+GC.TAX.GSRV.RV.ZS,Taxes on goods and services (% of revenue),266,3716,0.417919799498747,TRUE
+GC.TAX.GSRV.VA.ZS,Taxes on goods and services (% value added of industry and services),266,2825,0.557487468671679,FALSE
+GC.TAX.GSRV.CN,Taxes on goods and services (current LCU),266,2900,0.545739348370927,FALSE
+GC.TAX.YPKG.RV.ZS,"Taxes on income, profits and capital gains (% of revenue)",266,3674,0.424498746867168,TRUE
+GC.TAX.YPKG.ZS,"Taxes on income, profits and capital gains (% of total taxes)",266,2857,0.552474937343358,FALSE
+GC.TAX.YPKG.CN,"Taxes on income, profits and capital gains (current LCU)",266,2857,0.552474937343358,FALSE
+GC.TAX.INTT.RV.ZS,Taxes on international trade (% of revenue),266,3102,0.514097744360902,FALSE
+GC.TAX.INTT.CN,Taxes on international trade (current LCU),266,2416,0.62155388471178,FALSE
+BX.GRT.TECH.CD.WD,"Technical cooperation grants (BoP, current US$)",266,3458,0.458333333333334,TRUE
+SP.POP.TECH.RD.P6,Technicians in R&D (per million people),266,1163,0.817825814536341,FALSE
+SP.MTR.1519.ZS,Teenage mothers (% of women ages 15-19 who have had children or are currently pregnant),266,259,0.959429824561404,FALSE
+NY.TTF.GNFS.KN,Terms of trade adjustment (constant LCU),266,3845,0.397713032581454,TRUE
+ER.PTD.TOTL.ZS,Terrestrial and marine protected areas (% of total territorial area),266,2848,0.553884711779449,FALSE
+ER.LND.PTLD.ZS,Terrestrial protected areas (% of total land area),266,2848,0.553884711779449,FALSE
+SE.TER.TCHR.FE.ZS,"Tertiary education, academic staff (% female)",266,3208,0.49749373433584,TRUE
+NV.MNF.TXTL.ZS.UN,Textiles and clothing (% of value added in manufacturing),266,2514,0.606203007518797,FALSE
+IC.FRM.DURS,Time required to obtain an operating license (days),266,375,0.941259398496241,FALSE
+IC.GOV.DURS.ZS,Time spent dealing with the requirements of government regulations (% of senior management time),266,440,0.931077694235589,FALSE
+IC.ELC.DURS,Time to obtain an electrical connection (days),266,434,0.932017543859649,FALSE
+SH.ALC.PCAP.LI,"Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age)",266,4899,0.232612781954887,TRUE
+SH.ALC.PCAP.FE.LI,"Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age)",266,4899,0.232612781954887,TRUE
+SH.ALC.PCAP.MA.LI,"Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age)",266,4899,0.232612781954887,TRUE
+DT.TDS.DECT.EX.ZS,"Total debt service (% of exports of goods, services and primary income)",266,2920,0.542606516290727,FALSE
+DT.TDS.DECT.GN.ZS,Total debt service (% of GNI),266,3588,0.43796992481203,TRUE
+ER.FSH.PROD.MT,Total fisheries production (metric tons),266,6269,0.0180137844611529,TRUE
+EN.GHG.TOT.ZG.AR5,Total greenhouse gas emissions excluding LULUCF (% change from 1990),266,6024,0.056390977443609,TRUE
+EN.GHG.ALL.MT.CE.AR5,Total greenhouse gas emissions excluding LULUCF (Mt CO2e),266,6024,0.056390977443609,TRUE
+EN.GHG.ALL.PC.CE.AR5,Total greenhouse gas emissions excluding LULUCF per capita (t CO2e/capita),266,6024,0.056390977443609,TRUE
+EN.GHG.ALL.LU.MT.CE.AR5,Total greenhouse gas emissions including LULUCF (Mt CO2e),266,5376,0.157894736842105,TRUE
+NY.GDP.TOTL.RT.ZS,Total natural resources rents (% of GDP),266,5591,0.12421679197995,TRUE
+FI.RES.TOTL.DT.ZS,Total reserves (% of total external debt),266,3491,0.453164160401003,TRUE
+FI.RES.TOTL.CD,"Total reserves (includes gold, current US$)",266,4178,0.345551378446115,TRUE
+FI.RES.TOTL.MO,Total reserves in months of imports,266,4976,0.220551378446115,TRUE
+FI.RES.XGLD.CD,Total reserves minus gold (current US$),266,4178,0.345551378446115,TRUE
+NE.TRD.GNFS.ZS,Trade (% of GDP),266,5218,0.182644110275689,TRUE
+BG.GSR.NFSV.GD.ZS,Trade in services (% of GDP),266,5375,0.158051378446115,TRUE
+IP.TMK.NRCT,"Trademark applications, nonresident, by count",266,2120,0.667919799498747,FALSE
+IP.TMK.RSCT,"Trademark applications, resident, by count",266,2104,0.670426065162907,FALSE
+SE.SEC.TCAQ.LO.ZS,Trained teachers in lower secondary education (% of total teachers),266,1394,0.781641604010025,FALSE
+SE.SEC.TCAQ.LO.FE.ZS,"Trained teachers in lower secondary education, female (% of female teachers)",266,1297,0.796835839598997,FALSE
+SE.SEC.TCAQ.LO.MA.ZS,"Trained teachers in lower secondary education, male (% of male teachers)",266,1296,0.796992481203007,FALSE
+SE.PRE.TCAQ.ZS,Trained teachers in preprimary education (% of total teachers),266,1809,0.716635338345865,FALSE
+SE.PRE.TCAQ.FE.ZS,"Trained teachers in preprimary education, female (% of female teachers)",266,1652,0.741228070175438,FALSE
+SE.PRE.TCAQ.MA.ZS,"Trained teachers in preprimary education, male (% of male teachers)",266,1478,0.768483709273183,FALSE
+SE.PRM.TCAQ.ZS,Trained teachers in primary education (% of total teachers),266,2599,0.592888471177945,FALSE
+SE.PRM.TCAQ.FE.ZS,"Trained teachers in primary education, female (% of female teachers)",266,2365,0.629542606516291,FALSE
+SE.PRM.TCAQ.MA.ZS,"Trained teachers in primary education, male (% of male teachers)",266,2365,0.629542606516291,FALSE
+SE.SEC.TCAQ.ZS,Trained teachers in secondary education (% of total teachers),266,1822,0.714598997493735,FALSE
+SE.SEC.TCAQ.FE.ZS,"Trained teachers in secondary education, female (% of female teachers)",266,1658,0.740288220551379,FALSE
+SE.SEC.TCAQ.MA.ZS,"Trained teachers in secondary education, male (% of male teachers)",266,1658,0.740288220551379,FALSE
+SE.SEC.TCAQ.UP.ZS,Trained teachers in upper secondary education (% of total teachers),266,1269,0.801221804511278,FALSE
+SE.SEC.TCAQ.UP.FE.ZS,"Trained teachers in upper secondary education, female (% of female teachers)",266,1162,0.817982456140351,FALSE
+SE.SEC.TCAQ.UP.MA.ZS,"Trained teachers in upper secondary education, male (% of male teachers)",266,1162,0.817982456140351,FALSE
+TX.VAL.TRAN.ZS.WT,Transport services (% of commercial service exports),266,5213,0.183427318295739,TRUE
+TM.VAL.TRAN.ZS.WT,Transport services (% of commercial service imports),266,5271,0.174342105263158,TRUE
+BX.GSR.TRAN.ZS,"Transport services (% of service exports, BoP)",266,5213,0.183427318295739,TRUE
+BM.GSR.TRAN.ZS,"Transport services (% of service imports, BoP)",266,5271,0.174342105263158,TRUE
+TX.VAL.TRVL.ZS.WT,Travel services (% of commercial service exports),266,5218,0.182644110275689,TRUE
+TM.VAL.TRVL.ZS.WT,Travel services (% of commercial service imports),266,5268,0.174812030075188,TRUE
+BX.GSR.TRVL.ZS,"Travel services (% of service exports, BoP)",266,5218,0.182644110275689,TRUE
+BM.GSR.TRVL.ZS,"Travel services (% of service imports, BoP)",266,5268,0.174812030075188,TRUE
+SH.TBS.DTEC.ZS,"Tuberculosis case detection rate (%, all forms)",266,5199,0.18562030075188,TRUE
+SH.TBS.CURE.ZS,Tuberculosis treatment success rate (% of new cases),266,4918,0.229636591478697,TRUE
+SH_UHC_SCI,UHC service coverage index,266,5784,0.093984962406015,TRUE
+SH_UHC_SCI_ID,UHC service coverage sub-index on infectious diseases,266,4920,0.229323308270677,TRUE
+SH_UHC_SCI_NCD,UHC service coverage sub-index on non-communicable diseases,266,4920,0.229323308270677,TRUE
+SH_UHC_SCI_RMNCH,"UHC service coverage sub-index on reproductive, maternal, newborn and child health",266,4920,0.229323308270677,TRUE
+SH_UHC_SCI_CAPACITY,UHC service coverage sub-index on service capacity and access,266,4920,0.229323308270677,TRUE
+SL.UEM.ADVN.ZS,Unemployment with advanced education (% of total labor force with advanced education),266,2443,0.617324561403508,FALSE
+SL.UEM.ADVN.FE.ZS,"Unemployment with advanced education, female (% of female labor force with advanced education)",266,2404,0.6234335839599,FALSE
+SL.UEM.ADVN.MA.ZS,"Unemployment with advanced education, male (% of male labor force with advanced education)",266,2410,0.622493734335839,FALSE
+SL.UEM.BASC.ZS,Unemployment with basic education (% of total labor force with basic education),266,2507,0.607299498746867,FALSE
+SL.UEM.BASC.FE.ZS,"Unemployment with basic education, female (% of female labor force with basic education)",266,2495,0.609179197994987,FALSE
+SL.UEM.BASC.MA.ZS,"Unemployment with basic education, male (% of male labor force with basic education)",266,2499,0.608552631578947,FALSE
+SL.UEM.INTM.ZS,Unemployment with intermediate education (% of total labor force with intermediate education),266,2500,0.608395989974937,FALSE
+SL.UEM.INTM.FE.ZS,"Unemployment with intermediate education, female (% of female labor force with intermediate education)",266,2473,0.612625313283208,FALSE
+SL.UEM.INTM.MA.ZS,"Unemployment with intermediate education, male (% of male labor force with intermediate education)",266,2480,0.611528822055138,FALSE
+SL.UEM.TOTL.FE.ZS,"Unemployment, female (% of female labor force) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.UEM.TOTL.FE.NE.ZS,"Unemployment, female (% of female labor force) (national estimate)",266,3352,0.474937343358396,TRUE
+SL.UEM.TOTL.MA.ZS,"Unemployment, male (% of male labor force) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.UEM.TOTL.MA.NE.ZS,"Unemployment, male (% of male labor force) (national estimate)",266,3352,0.474937343358396,TRUE
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.UEM.TOTL.NE.ZS,"Unemployment, total (% of total labor force) (national estimate)",266,3669,0.425281954887218,TRUE
+SL.UEM.1524.FE.ZS,"Unemployment, youth female (% of female labor force ages 15-24) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.UEM.1524.FE.NE.ZS,"Unemployment, youth female (% of female labor force ages 15-24) (national estimate)",266,2960,0.536340852130325,FALSE
+SL.UEM.1524.MA.ZS,"Unemployment, youth male (% of male labor force ages 15-24) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.UEM.1524.MA.NE.ZS,"Unemployment, youth male (% of male labor force ages 15-24) (national estimate)",266,2960,0.536340852130326,FALSE
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.UEM.1524.NE.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (national estimate)",266,3036,0.524436090225564,FALSE
+SP.UWT.TFRT,Unmet need for contraception (% of married women ages 15-49),266,547,0.914317042606516,FALSE
+AG.LND.TOTL.UR.K2,Urban land area (sq. km),266,526,0.917606516290723,FALSE
+AG.LND.EL5M.UR.ZS,Urban land area where elevation is below 5 meters (% of total land area),266,526,0.917606516290723,FALSE
+AG.LND.EL5M.UR.K2,Urban land area where elevation is below 5 meters (sq. km),266,526,0.917606516290723,FALSE
+SP.URB.TOTL,Urban population,266,6360,0.0037593984962406,TRUE
+SP.URB.TOTL.IN.ZS,Urban population (% of total population),266,6360,0.0037593984962406,TRUE
+SP.URB.GROW,Urban population growth (annual %),266,6359,0.00391604010025063,TRUE
+EN.POP.EL5M.UR.ZS,Urban population living in areas where elevation is below 5 meters (% of total population),266,526,0.917606516290723,FALSE
+DT.DOD.DIMF.CD,"Use of IMF credit (DOD, current US$)",266,3147,0.507048872180451,FALSE
+SH.MLR.NETS.ZS,Use of insecticide-treated bed nets (% of under-5 population),266,301,0.952850877192983,FALSE
+IC.FRM.OUTG.ZS,Value lost due to electrical outages (% of sales for affected firms),266,356,0.944235588972431,FALSE
+SN.ITK.VITA.ZS,Vitamin A supplementation coverage rate (% of children ages 6-59 months),266,1618,0.746553884711779,FALSE
+SL.EMP.VULN.FE.ZS,"Vulnerable employment, female (% of female employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.VULN.MA.ZS,"Vulnerable employment, male (% of male employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.VULN.ZS,"Vulnerable employment, total (% of total employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.WORK.FE.ZS,"Wage and salaried workers, female (% of female employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.WORK.MA.ZS,"Wage and salaried workers, male (% of male employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SL.EMP.WORK.ZS,"Wage and salaried workers, total (% of total employment) (modeled ILO estimate)",266,5636,0.117167919799499,TRUE
+SP.DYN.WFRT,Wanted fertility rate (births per woman),266,216,0.966165413533835,FALSE
+ER.GDP.FWTL.M3.KD,"Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)",266,5062,0.207080200501253,TRUE
+GD_WBL_OVL_ENF,WBL: Enforcement Perceptions Index (scale 0-100),266,0,1,FALSE
+GD_WBL_OVL_LAW,WBL: Legal Framework Index (scale 0-100),266,0,1,FALSE
+GD_WBL_OVL_SFR,WBL: Supportive Framework Index (scale 0-100),266,0,1,FALSE
+FP.WPI.TOTL,Wholesale price index (2010 = 100),266,460,0.927944862155389,FALSE
+SG.DMK.SRCR.FN.ZS,"Women making their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (% of women age 15-49)",266,114,0.982142857142857,FALSE
+SG.DMK.ALLD.FN.ZS,"Women participating in the three decisions (own health care, major household purchases, and visiting family) (% of women age 15-49)",266,186,0.970864661654135,FALSE
+SG.VAW.REAS.ZS,Women who believe a husband is justified in beating his wife (any of five reasons) (%),266,189,0.970394736842106,FALSE
+SG.VAW.ARGU.ZS,Women who believe a husband is justified in beating his wife when she argues with him (%),266,186,0.970864661654136,FALSE
+SG.VAW.BURN.ZS,Women who believe a husband is justified in beating his wife when she burns the food (%),266,184,0.971177944862156,FALSE
+SG.VAW.GOES.ZS,Women who believe a husband is justified in beating his wife when she goes out without telling him (%),266,187,0.970708020050126,FALSE
+SG.VAW.NEGL.ZS,Women who believe a husband is justified in beating his wife when she neglects the children (%),266,189,0.970394736842106,FALSE
+SG.VAW.REFU.ZS,Women who believe a husband is justified in beating his wife when she refuses sex with him (%),266,184,0.971177944862156,FALSE
+SP.M15.2024.FE.ZS,Women who were first married by age 15 (% of women ages 20-24),266,308,0.951754385964913,FALSE
+SP.M18.2024.FE.ZS,Women who were first married by age 18 (% of women ages 20-24),266,311,0.951284461152883,FALSE
+SH.DYN.AIDS.FE.ZS,Women's share of population ages 15+ living with HIV (%),266,4616,0.276942355889724,TRUE
+SH.HIV.INCD.YG,Young people (ages 15-24) newly infected with HIV,266,3309,0.481672932330827,TRUE

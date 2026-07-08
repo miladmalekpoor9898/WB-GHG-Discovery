@@ -1,0 +1,540 @@
+Rank,Indicator Code,Indicator Name,DQS,IPS,Accuracy,Stability,Generalization,CVPerformance
+1,AG.PRD.CREL.MT,Cereal production (metric tons),93.16,80.79,0.8231,0.583771292419089,0.992625,0.81694375
+2,IS.AIR.DPRT,"Air transport, registered carrier departures worldwide",87.39,78.29,0.77115,0.738287185570615,0.951175,0.6828125
+3,IP.JRN.ARTC.SC,Scientific and technical journal articles,94.06,76.25,0.738925,0.673085219630974,0.97565,0.6858375
+4,IS.AIR.GOOD.MT.K1,"Air transport, freight (million ton-km)",85.84,73.33,0.54635,0.929273474745391,0.98975,0.65465625
+5,ER.FSH.CAPT.MT,Capture fisheries production (metric tons),98.33,73.29,0.796375,0.40346822504527,0.978925,0.6893125
+6,AG.LND.CREL.HA,Land under cereal production (hectares),92.9,73.18,0.656925,0.615639695123406,0.985425,0.74414375
+7,IT.CEL.SETS,Mobile cellular subscriptions,96.03,72.92,0.735875,0.590498248956718,0.971625,0.61216875
+8,ER.FSH.PROD.MT,Total fisheries production (metric tons),98.55,72.35,0.7777,0.403507502459707,0.983,0.67574375
+9,SP.URB.TOTL,Urban population,99.75,70.4,0.707675,0.403521722525229,0.9965,0.7047375
+10,NY.GDP.FCST.KD,Gross value added at basic prices (GVA) (constant 2015 US$),91.09,70.19,0.701075,0.403666118317725,0.98845,0.71531875
+11,IT.MLT.MAIN,Fixed telephone subscriptions,95.76,70.08,0.59555,0.588110477748138,0.966175,0.7585
+12,SP.POP.65UP.FE.IN,"Population ages 65 and above, female",99.67,69.86,0.692725,0.403158610349263,0.981125,0.72325625
+13,SP.POP.65UP.MA.IN,"Population ages 65 and above, male",99.66,69.84,0.689,0.403012357861764,0.990425,0.7203625
+14,SP.POP.65UP.TO,"Population ages 65 and above, total",99.71,69.65,0.6886,0.402969334363283,0.97985,0.72265625
+15,AG.LND.AGRI.K2,Agricultural land (sq. km),96.11,69.64,0.6419,0.519778432390643,0.977475,0.70094375
+16,AG.LND.FRST.K2,Forest area (sq. km),96.72,68.57,0.634275,0.495896589463289,0.9801,0.6837125
+17,NV.AGR.TOTL.KD,"Agriculture, forestry, and fishing, value added (constant 2015 US$)",94.06,68.45,0.672075,0.403394532453225,0.975375,0.6995625
+18,NY.GNP.MKTP.PP.KD,"GNI, PPP (constant 2021 international $)",82.93,68.4,0.66905,0.403469368751824,0.953925,0.72469375
+19,SL.TLF.TOTL.IN,"Labor force, total",94.65,68.16,0.671825,0.402957944457344,0.9963,0.66490625
+20,SP.POP.1564.TO,"Population ages 15-64, total",99.76,67.84,0.6708,0.403234321428027,0.9868,0.660225
+21,SP.POP.1564.MA.IN,"Population ages 15-64, male",99.75,67.83,0.6685,0.403512344360942,0.98855,0.66266875
+22,SP.POP.1564.FE.IN,"Population ages 15-64, female",99.75,67.77,0.66575,0.403476740989999,0.993775,0.65990625
+23,AG.SRF.TOTL.K2,Surface area (sq. km),92.76,67.69,0.659825,0.399345323786265,0.98585,0.6797375
+24,NV.IND.TOTL.KD,"Industry (including construction), value added (constant 2015 US$)",93.87,67.69,0.6498,0.40298682524963,0.9885,0.69325
+25,NY.GDP.MKTP.PP.KD,"GDP, PPP (constant 2021 international $)",96.35,67.19,0.648375,0.402579710019039,0.9766,0.68378125
+26,AG.LND.TOTL.K2,Land area (sq. km),92.78,67.12,0.6514,0.399059166367843,0.9791,0.67525
+27,SE.PRM.TCHR,"Primary education, teachers",84.57,67.08,0.645325,0.403176076001727,0.996975,0.66333125
+28,NE.CON.PRVT.PP.KD,"Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $)",87.84,67,0.64755,0.403462227907722,0.988575,0.6626375
+29,NV.IND.MANF.CD,"Manufacturing, value added (current US$)",93.76,66.85,0.64675,0.402954799544948,0.978525,0.6677
+30,SP.RUR.TOTL,Rural population,99.25,66.81,0.55245,0.623581651910174,0.974775,0.63715625
+31,SP.POP.TOTL,"Population, total",99.76,66.57,0.646875,0.403372197183875,0.992125,0.63945
+32,ER.FSH.AQUA.MT,Aquaculture production (metric tons),96.37,66.47,0.635375,0.486936990116095,0.9708,0.5949125
+33,SP.POP.TOTL.FE.IN,"Population, female",99.76,66.37,0.640925,0.403272895527467,0.988625,0.64485
+34,NY.GDP.FCST.CD,Gross value added at basic prices (GVA) (current US$),93.51,66.35,0.69515,0.399623062844088,0.87575,0.65181875
+35,SP.POP.TOTL.MA.IN,"Population, male",99.76,66.24,0.63955,0.403173634298138,0.98745,0.64213125
+36,SE.SEC.ENRL,"Secondary education, pupils",85.65,66.06,0.6351,0.402949145460171,0.982625,0.6474
+37,NV.IND.TOTL.CD,"Industry (including construction), value added (current US$)",95.84,65.98,0.630475,0.402660087355738,0.96385,0.6716
+38,NV.SRV.TOTL.KD,"Services, value added (constant 2015 US$)",93.26,65.3,0.6338,0.401796233364644,0.978225,0.61755625
+39,NE.GDI.FTOT.KD,Gross fixed capital formation (constant 2015 US$),85.62,65.15,0.61305,0.403178763634412,0.918425,0.71
+40,NV.IND.MANF.KD,"Manufacturing, value added (constant 2015 US$)",90.15,63.73,0.582225,0.402819694248692,0.974475,0.64475
+41,IS.AIR.PSGR,"Air transport, passengers carried",87.54,63.11,0.59395,0.459179805973103,0.952225,0.5564125
+42,NE.GDI.TOTL.KD,Gross capital formation (constant 2015 US$),86.61,63.05,0.57405,0.40199647216309,0.935225,0.66693125
+43,SE.PRM.ENRL,"Primary education, pupils",89.52,63.02,0.585825,0.40113912688635,0.9819,0.59649375
+44,NY.GDS.TOTL.CD,Gross domestic savings (current US$),91.02,62.29,0.559625,0.409857580859665,0.93035,0.65515
+45,NY.GNS.ICTR.CD,Gross savings (current US$),80.67,62.23,0.560075,0.403160434486705,0.950975,0.63711875
+46,NV.AGR.TOTL.CD,"Agriculture, forestry, and fishing, value added (current US$)",95.92,62.06,0.565375,0.398006077614261,0.94705,0.627225
+47,SP.POP.0014.TO,"Population ages 0-14, total",99.74,62.02,0.56,0.397105073207497,0.975125,0.60859375
+48,SP.POP.0014.FE.IN,"Population ages 0-14, female",99.72,61.93,0.564375,0.3993406495051,0.972025,0.5965
+49,AG.LND.ARBL.HA,Arable land (hectares),86.24,61.59,0.582125,0.358269560879772,0.992825,0.56391875
+50,SP.POP.0014.MA.IN,"Population ages 0-14, male",99.73,60.84,0.544325,0.399211973741422,0.954025,0.60025
+51,NV.SRV.TOTL.CD,"Services, value added (current US$)",95.54,60.77,0.6209,0.39853679168392,0.880825,0.51713125
+52,BM.KLT.DINV.CD.WD,"Foreign direct investment, net outflows (BoP, current US$)",90.33,60.52,0.43015,0.75938110951356,0.9422,0.46406875
+53,SH.DTH.2024,Number of deaths ages 20-24 years,93.19,60.28,0.48255,0.556192236610975,0.992075,0.5007125
+54,NY.GNP.MKTP.KD,GNI (constant 2015 US$),83.5,59.86,0.511725,0.401300347535448,0.87405,0.69408125
+55,NE.CON.GOVT.CD,General government final consumption expenditure (current US$),90.73,59.69,0.534825,0.389377198123496,0.9729,0.5525125
+56,NE.CON.GOVT.KD,General government final consumption expenditure (constant 2015 US$),86.41,59.65,0.489925,0.400895957685977,0.911825,0.68995
+57,NY.GDP.MKTP.KD,GDP (constant 2015 US$),98.02,59.4,0.51825,0.400696936350608,0.913625,0.61916875
+58,NE.CON.PRVT.KD,Households and NPISHs Final consumption expenditure (constant 2015 US$),88.48,59.05,0.525525,0.400494207945911,0.9388,0.561925
+59,NE.GDI.FTOT.CD,Gross fixed capital formation (current US$),89.83,59.02,0.504875,0.403171449655928,0.87905,0.65904375
+60,NE.GDI.TOTL.CD,Gross capital formation (current US$),90.64,58.39,0.49175,0.403092081579676,0.874275,0.65845
+61,ER.H2O.FWTL.K3,"Annual freshwater withdrawals, total (billion cubic meters)",83.35,58.23,0.5346,0.535247055327115,0.635075,0.6720375
+62,SH.DTH.1014,Number of deaths ages 10-14 years,92.19,57.89,0.360775,0.733972921026359,0.977625,0.4612125
+63,NE.DAB.TOTL.KD,Gross national expenditure (constant 2015 US$),86.84,57.6,0.49,0.397395100388873,0.8935,0.608875
+64,FI.RES.TOTL.CD,"Total reserves (includes gold, current US$)",84.41,57.43,0.553425,0.328069885673751,0.967575,0.46891875
+65,TX.VAL.MRCH.CD.WT,Merchandise exports (current US$),95.75,57.07,0.486475,0.399394279331619,0.917125,0.563925
+66,FI.RES.XGLD.CD,Total reserves minus gold (current US$),84.41,57.04,0.5576,0.3238334382711,0.974075,0.43899375
+67,NE.CON.PRVT.CD,Households and NPISHs Final consumption expenditure (current US$),91.05,56.85,0.485025,0.392391360714226,0.9374,0.5426375
+68,SH.DTH.1519,Number of deaths ages 15-19 years,92.88,56.57,0.45005,0.495342174286038,0.974125,0.45885625
+69,NE.CON.TOTL.KD,Final consumption expenditure (constant 2015 US$),88.68,56.19,0.46615,0.400747549961176,0.9084,0.56821875
+70,TX.VAL.MRCH.WL.CD,Merchandise exports by the reporting economy (current US$),97.34,55.78,0.4638,0.399565509358943,0.898075,0.56389375
+71,NE.EXP.GNFS.KD,Exports of goods and services (constant 2015 US$),87.51,55.77,0.46065,0.392643372733007,0.90255,0.5718125
+72,ER.H2O.INTR.K3,"Renewable internal freshwater resources, total (billion cubic meters)",84.19,55.45,0.36375,0.65328061515041,0.608375,0.7833
+73,NY.GDP.MKTP.PP.CD,"GDP, PPP (current international $)",96.58,55.27,0.43875,0.400799206295848,0.8325,0.65295
+74,NY.GDP.MKTP.CD,GDP (current US$),98.59,55.11,0.455175,0.39646549370091,0.8564,0.59234375
+75,NY.GNP.MKTP.PP.CD,"GNI, PPP (current international $)",95.5,54.9,0.43045,0.401151026565803,0.8341,0.64879375
+76,BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",92.02,54.85,0.429925,0.398722388990788,0.9568,0.52699375
+77,DC.DAC.FRAL.CD,"Net bilateral aid flows from DAC donors, France (current US$)",83.86,54.6,0.467,0.431087715770341,0.969625,0.39546875
+78,IT.NET.BBND,Fixed broadband subscriptions,89.27,54.5,0.324,0.646326950721044,0.8582,0.57268125
+79,BX.KLT.DINV.CD.WD,"Foreign direct investment, net inflows (BoP, current US$)",96.02,54.29,0.43975,0.396256532223121,0.927875,0.510675
+80,NY.GNP.MKTP.CD,GNI (current US$),96.8,53.62,0.427225,0.396099226646142,0.84535,0.58530625
+81,NY.GNP.ATLS.CD,"GNI, Atlas method (current US$)",96.32,53.57,0.42785,0.393958056831903,0.8569,0.57196875
+82,NE.CON.TOTL.CD,Final consumption expenditure (current US$),91.02,53.27,0.417275,0.389494843283232,0.89045,0.54889375
+83,NE.IMP.GNFS.KD,Imports of goods and services (constant 2015 US$),87.83,53.22,0.40705,0.399332259045428,0.881275,0.56613125
+84,DC.DAC.TOTL.CD,"Net bilateral aid flows from DAC donors, Total (current US$)",86.68,53.14,0.486425,0.395023144647757,0.897525,0.3915875
+85,NE.DAB.TOTL.CD,Gross national expenditure (current US$),90.45,52.48,0.405575,0.395934860479312,0.8249,0.59176875
+86,MS.MIL.XPND.CD,Military expenditure (current USD),88.04,52.41,0.41535,0.381394666075658,0.877525,0.53089375
+87,NE.EXP.GNFS.CD,Exports of goods and services (current US$),92.3,52.4,0.406175,0.394519103773154,0.86815,0.5450875
+88,DT.NFL.UNFP.CD,"Net official flows from UN agencies, UNFPA (current US$)",80.01,52.25,0.3503,0.55354451951994,0.97415,0.38401875
+89,DT.ODA.ODAT.KD,Net official development assistance received (constant 2023 US$),86.03,51.9,0.492625,0.392686594064491,0.82445,0.39236875
+90,NE.IMP.GNFS.CD,Imports of goods and services (current US$),92.45,51.11,0.381225,0.400009228625025,0.838975,0.55425625
+91,NE.CON.PRVT.PP.CD,"Households and NPISHs Final consumption expenditure, PPP (current international $)",88.67,50.94,0.376175,0.398780582113177,0.792825,0.60326875
+92,TM.VAL.MRCH.CD.WT,Merchandise imports (current US$),96.2,50.87,0.37615,0.400449131159393,0.82185,0.56889375
+93,SH.DTH.0509,Number of deaths ages 5-9 years,92.34,50.65,0.238775,0.735766807170146,0.957675,0.36161875
+94,DT.ODA.ODAT.CD,Net official development assistance received (current US$),86.02,50.62,0.46535,0.391359884193115,0.84945,0.359725
+95,BX.GSR.TOTL.CD,"Exports of goods, services and primary income (BoP, current US$)",92.46,50.09,0.361225,0.393072267005192,0.849425,0.53955625
+96,TM.VAL.MRCH.WL.CD,Merchandise imports by the reporting economy (current US$),97.33,50.02,0.36445,0.397738786389294,0.813175,0.56094375
+97,DC.DAC.USAL.CD,"Net bilateral aid flows from DAC donors, United States (current US$)",84.67,49.25,0.39435,0.388765804721099,0.94035,0.3446375
+98,SH.DTH.NMRT,Number of neonatal deaths,93.85,48.38,0.275525,0.539595033875614,0.93695,0.39165
+99,DC.DAC.GBRL.CD,"Net bilateral aid flows from DAC donors, United Kingdom (current US$)",81.7,48.29,0.360175,0.427591199891035,0.972025,0.294625
+100,NE.GDI.STKB.CD,Changes in inventories (current US$),81.44,48.24,0.339075,0.334889919712734,0.88155,0.5172375
+101,DC.DAC.DEUL.CD,"Net bilateral aid flows from DAC donors, Germany (current US$)",84.24,47.95,0.389225,0.374010084116658,0.817925,0.4270625
+102,BM.GSR.TOTL.CD,"Imports of goods, services and primary income (BoP, current US$)",92.87,47.87,0.330975,0.396864766449124,0.796975,0.5375625
+103,TM.VAL.SERV.CD.WT,Commercial service imports (current US$),92.83,46.92,0.3144,0.395995049439317,0.8568,0.464175
+104,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",85.42,46.33,0.28745,0.381858255758784,0.8976,0.46210625
+105,DT.NFL.UNCF.CD,"Net official flows from UN agencies, UNICEF (current US$)",80.64,45.39,0.340125,0.403847892510701,0.861475,0.324
+106,DC.DAC.JPNL.CD,"Net bilateral aid flows from DAC donors, Japan (current US$)",85.13,45.18,0.354675,0.356670117394991,0.918625,0.27455
+107,BM.TRF.PWKR.CD.DT,"Personal remittances, paid (current US$)",94.37,44.5,0.266,0.403275621153808,0.86895,0.42070625
+108,SH.DTH.IMRT,Number of infant deaths,94.21,43.39,0.188475,0.519736746148689,0.908525,0.3641375
+109,BX.GSR.MRCH.CD,"Goods exports (BoP, current US$)",85.42,43.21,0.26445,0.340292760485706,0.89055,0.40065625
+110,TX.VAL.SERV.CD.WT,Commercial service exports (current US$),92.58,43.18,0.243,0.391847474237578,0.852075,0.42931875
+111,SH.DTH.MORT,Number of under-five deaths,94.38,42.11,0.167125,0.45696241246962,0.979775,0.3344
+112,SM.POP.RHCR.EA,Refugees under the mandate of the UNHCR by country or territory of asylum,88.81,41,0.1674,0.548144493839996,0.692425,0.47481875
+113,DC.DAC.CANL.CD,"Net bilateral aid flows from DAC donors, Canada (current US$)",82.58,40.51,0.25635,0.285195506720654,0.964825,0.26268125
+114,FM.AST.PRVT.ZG.M3,Claims on private sector (annual growth as % of broad money),80.18,40.11,0.002675,1,0.99995,0
+115,FM.LBL.BMNY.CN,Broad money (current LCU),81.01,40.02,0.001025,1,0.99915,0
+116,TX.QTY.MRCH.XD.WD,Export volume index (2015 = 100),85.08,40.01,0.000275,1,0.99995,0
+117,FP.CPI.TOTL,Consumer price index (2010 = 100),85.44,40,0,1,1,0
+118,NE.DAB.DEFL.ZS,Gross national expenditure deflator (base year varies by country),80.02,40,0,1,1,0
+119,NY.GDP.DEFL.ZS,GDP deflator (base year varies by country),89.79,40,0,1,1,0
+120,SH.DYN.NMRT,"Mortality rate, neonatal (per 1,000 live births)",85.18,40,0,1,1,0
+121,SP.DYN.IMRT.IN,"Mortality rate, infant (per 1,000 live births)",86.23,39.99,0,1,0.9994,0
+122,SP.DYN.IMRT.FE.IN,"Mortality rate, infant, female (per 1,000 live births)",86.18,39.98,0,1,0.99915,0
+123,SH.MMR.DTHS,Number of maternal deaths,88.58,39.95,0.181925,0.454887506182721,0.86435,0.314475
+124,NY.TAX.NIND.CD,Taxes less subsidies on products (current US$),85.83,38.25,0.200725,0.322024484644043,0.806175,0.3828
+125,BM.GSR.GNFS.CD,"Imports of goods and services (BoP, current US$)",85.42,38.19,0.16865,0.37709256982754,0.746875,0.44848125
+126,BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",85.08,38.01,0.31485,0,0.9828,0.287825
+127,EG.ELC.COAL.ZS,Electricity production from coal sources (% of total),88.76,35.16,0.1018,0.477380759208239,0.93915,0.13788125
+128,BX.GSR.GNFS.CD,"Exports of goods and services (BoP, current US$)",85.42,35.04,0.110325,0.371437459882493,0.746325,0.4134625
+129,DC.DAC.KORL.CD,"Net bilateral aid flows from DAC donors, Korea, Rep. (current US$)",80.36,34.95,0.317375,0,0.9396,0.17318125
+130,DC.DAC.CECL.CD,"Net bilateral aid flows from DAC donors, European Union institutions (current US$)",85.53,34.54,0.1039,0.387256489337705,0.68905,0.44275
+131,SM.POP.ASYS.EA,Asylum-seekers by country or territory of asylum,86.88,34.32,0.11005,0.276527733303677,0.8483,0.3708875
+132,DT.NFL.UNDP.CD,"Net official flows from UN agencies, UNDP (current US$)",81.6,33.92,0.09895,0.353899444116903,0.84575,0.29858125
+133,TM.VAL.MMTL.ZS.UN,Ores and metals imports (% of merchandise imports),86.01,33.81,0.12135,0.350662197878842,0.9947,0.10220625
+134,BX.GSR.CCIS.CD,"ICT service exports (BoP, current US$)",89.54,33.39,0.0167,0.388112396257665,0.872075,0.3759375
+135,BX.PEF.TOTL.CD.WD,"Portfolio equity, net inflows (BoP, current US$)",82.48,32.78,0.156975,0.165209809718663,0.9559,0.20386875
+136,BM.TRF.PRVT.CD,"Secondary income, other sectors, payments (BoP, current US$)",84.39,32.36,0.037525,0.304462624163848,0.9488,0.28954375
+137,SM.POP.NETM,Net migration,99.15,31.66,0.019775,0.26797111091718,0.985875,0.28950625
+138,BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",85.42,31.46,0.088925,0.334792232520743,0.80045,0.25974375
+139,DT.ODA.ODAT.GN.ZS,Net ODA received (% of GNI),84.18,30.79,0.05225,0.375187775347553,0.960275,0.09974375
+140,NE.RSB.GNFS.CD,External balance on goods and services (current US$),84.91,30.68,0.178525,0,0.92535,0.25148125
+141,SM.POP.RHCR.EO,Refugees under the mandate of the UNHCR by country or territory of origin,91.83,30.52,0.12675,0.106467251595196,0.94525,0.22078125
+142,DT.ODA.ALLD.KD,Net official development assistance and official aid received (constant 2023 US$),86.97,29.86,0,0.39695381663009,0.701225,0.3949125
+143,BN.CAB.XOKA.CD,"Current account balance (BoP, current US$)",85.08,29.55,0.174925,0,0.997125,0.13043125
+144,DT.ODA.ALLD.CD,Net official development assistance and official aid received (current US$),86.17,29.09,0,0.393154574102109,0.6937,0.3675375
+145,TX.VAL.MRCH.R3.ZS,Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports),94.87,28.35,0.14785,0,0.945375,0.17666875
+146,BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",84.69,28.33,0.009725,0.172793381235711,0.96695,0.25738125
+147,AG.LND.ARBL.ZS,Arable land (% of land area),90.85,28.11,0.15,0,0.985825,0.11955625
+148,BN.KAC.EOMS.CD,"Net errors and omissions (BoP, current US$)",84.96,28.01,0.157475,0,0.8913,0.19408125
+149,DT.ODA.ODAT.MP.ZS,"Net ODA received (% of imports of goods, services and primary income)",80.81,27.97,0.0733,0.2017852468025,0.988025,0.062125
+150,NE.RSB.GNFS.ZS,External balance on goods and services (% of GDP),92.34,27.56,0.0768,0.132919897602684,0.99525,0.096275
+151,EN.URB.LCTY.UR.ZS,Population in the largest city (% of urban population),82.52,27.42,0.109175,0.0791749851236409,0.954225,0.11913125
+152,BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",85.4,27.06,0.06355,0.123748892227498,0.945825,0.1561875
+153,BN.FIN.TOTL.CD,"Net financial account (BoP, current US$)",84.98,26.73,0.1153,0,0.9808,0.12489375
+154,FI.RES.TOTL.MO,Total reserves in months of imports,85.67,26.64,0.040325,0.122831662315188,0.9768,0.15153125
+155,SL.IND.EMPL.FE.ZS,"Employment in industry, female (% of female employment) (modeled ILO estimate)",88.86,26.59,0.030625,0.227027945034445,0.9876,0.05380625
+156,TX.VAL.MANF.ZS.UN,Manufactures exports (% of merchandise exports),84.81,26.54,0.10245,0.0575732744885001,0.993325,0.07119375
+157,SP.POP.BRTH.MF,Sex ratio at birth (male births per female births),85.56,26.34,0.08735,0.031916647807005,0.967475,0.1427125
+158,TM.VAL.MRCH.R3.ZS,Merchandise imports from low- and middle-income economies in Latin America & the Caribbean (% of total merchandise imports),94.67,26.25,0.10285,0,0.936525,0.1702
+159,SP.POP.4044.FE.5Y,"Population ages 40-44, female (% of female population)",92.69,25.85,0.006475,0.262448254064328,0.998425,0.0186375
+160,NY.GDS.TOTL.ZS,Gross domestic savings (% of GDP),86.46,25.72,0.056325,0.148803437975189,0.98385,0.04066875
+161,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",88.01,25.64,0.061425,0.10197957602322,0.985525,0.07145625
+162,FM.AST.NFRG.CN,Net foreign assets (current LCU),83.76,25.63,0.1309,0,0.96465,0.0548875
+163,EG.IMP.CONS.ZS,"Energy imports, net (% of energy use)",84.58,25.59,0.074675,0.0624761573637194,0.970875,0.09685625
+164,BN.GSR.GNFS.CD,"Net trade in goods and services (BoP, current US$)",85.08,25.53,0.066625,0,0.904075,0.23894375
+165,FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),84.77,25.43,0.132675,0,0.954,0.0522875
+166,SH.IMM.IDPT,"Immunization, DPT (% of children ages 12-23 months)",81.93,25.17,0.10035,0,0.98015,0.07788125
+167,SH.XPD.EHEX.CH.ZS,External health expenditure (% of current health expenditure),86.74,25.08,0.0215,0.165016959619748,0.99835,0.04775
+168,TM.VAL.MRCH.R6.ZS,Merchandise imports from low- and middle-income economies in Sub-Saharan Africa (% of total merchandise imports),96.21,24.77,0.08845,0.00125208589004766,0.985075,0.07550625
+169,BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",85.41,24.69,0.013925,0.0996219248277212,0.974425,0.1323875
+170,AG.LND.AGRI.ZS,Agricultural land (% of land area),90.5,24.68,0.06085,0.0351536282193359,0.94675,0.13064375
+171,FS.AST.CGOV.GD.ZS,"Claims on central government, etc. (% GDP)",91.55,24.59,0.0421,0.106267161784091,0.99725,0.0418375
+172,SH.IMM.MEAS,"Immunization, measles (% of children ages 12-23 months)",81.96,24.55,0.06775,0,0.9856,0.10638125
+173,EG.ELC.ACCS.ZS,Access to electricity (% of population),87.17,24.4,0.024825,0.163156360654433,0.98615,0.0210875
+174,BN.RES.INCL.CD,"Reserves and related items (BoP, current US$)",84.6,24.31,0.048575,0,0.903675,0.21453125
+175,TX.VAL.OTHR.ZS.WT,"Computer, communications and other services (% of commercial service exports)",86.37,24.03,0.012625,0.111304130475016,0.9962,0.06885625
+176,FM.AST.PRVT.GD.ZS,Monetary Sector credit to private sector (% GDP),86.7,23.91,0.0733,0,0.99345,0.055675
+177,BN.KLT.DINV.CD,"Foreign direct investment, net (BoP, current US$)",84.76,23.67,0.059875,0,0.946575,0.11728125
+178,TX.VAL.MRCH.R4.ZS,Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports),93.62,23.63,0.062625,0,0.979225,0.0768625
+179,NY.GNS.ICTR.ZS,Gross savings (% of GDP),81.3,23.57,0.044125,0.0571875409895682,0.9967,0.0362
+180,SP.DYN.LE00.FE.IN,"Life expectancy at birth, female (years)",90.67,23.43,0.001925,0.160917786024586,0.997125,0.009475
+181,DT.ODA.ODAT.GI.ZS,Net ODA received (% of gross capital formation),80.22,23.35,0.073475,0.00172393951299288,0.923575,0.09501875
+182,NY.GNS.ICTR.GN.ZS,Gross savings (% of GNI),81.2,23.16,0.046125,0.0320905103711195,0.9957,0.03798125
+183,EG.ELC.HYRO.ZS,Electricity production from hydroelectric sources (% of total),91.01,23.11,0.044475,0,0.89715,0.169375
+184,TX.VAL.FOOD.ZS.UN,Food exports (% of merchandise exports),86.56,23.02,0.036425,0.00879363616412909,0.997925,0.071225
+185,TX.VAL.MRCH.AL.ZS,Merchandise exports to economies in the Arab World (% of total merchandise exports),95.13,22.94,0.07035,0,0.966425,0.0398625
+186,EG.ELC.ACCS.UR.ZS,"Access to electricity, urban (% of urban population)",85.96,22.93,0.04865,0,0.95785,0.09114375
+187,TX.VAL.FUEL.ZS.UN,Fuel exports (% of merchandise exports),86.18,22.92,0.0388,0,0.9992,0.06933125
+188,NE.GDI.FTOT.ZS,Gross fixed capital formation (% of GDP),83.12,22.79,0.0636,0,0.987625,0.02460625
+189,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),87.02,22.78,0.040775,0,0.997875,0.05934375
+190,NE.GDI.TOTL.ZS,Gross capital formation (% of GDP),83.96,22.75,0.05995,0,0.991275,0.026225
+191,BN.KLT.PTXL.CD,"Portfolio investment, net (BoP, current US$)",82.25,22.7,0.050325,0,0.97865,0.055825
+192,FM.LBL.BMNY.GD.ZS,Broad money (% of GDP),87.97,22.65,0.040175,0,0.995125,0.0570625
+193,SH.DYN.2024,"Probability of dying among youth ages 20-24 years (per 1,000)",86.24,22.64,0.058,0,0.997575,0.0181875
+194,PA.NUS.PPP,"PPP conversion factor, GDP (LCU per international $)",88.61,22.58,0.043,0,0.991225,0.0515625
+195,NE.CON.GOVT.ZS,General government final consumption expenditure (% of GDP),84.81,22.57,0.055475,0,0.99095,0.02668125
+196,NV.IND.TOTL.ZS,"Industry (including construction), value added (% of GDP)",89.63,22.56,0.05485,0,0.983775,0.0346125
+197,SL.EMP.MPYR.MA.ZS,"Employers, male (% of male employment) (modeled ILO estimate)",89.48,22.5,0.0352,0,0.99025,0.06451875
+198,SL.TLF.TOTL.FE.ZS,"Labor force, female (% of total labor force)",87.54,22.49,0.064875,0,0.9673,0.0276125
+199,NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),98.09,22.42,0.009075,0.101336311000886,0.991225,0.01029375
+200,BG.GSR.NFSV.GD.ZS,Trade in services (% of GDP),89.19,22.39,0.016775,0.0588135119193984,0.9873,0.0399125
+201,TM.VAL.MRCH.RS.ZS,"Merchandise imports by the reporting economy, residual (% of total merchandise imports)",94.57,22.38,0,0,1,0.1188125
+202,EG.ELC.NUCL.ZS,Electricity production from nuclear sources (% of total),86.88,22.35,0.0451,0.0318089212306421,0.86885,0.1268625
+203,TX.VAL.MRCH.R6.ZS,Merchandise exports to low- and middle-income economies in Sub-Saharan Africa (% of total merchandise exports),95.63,22.34,0.0459,0,0.99025,0.0347625
+204,NV.AGR.TOTL.KD.ZG,"Agriculture, forestry, and fishing, value added (annual % growth)",94.02,22.32,0.04325,0,0.991975,0.03759375
+205,BM.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net outflows (% of GDP)",89.72,22.3,0.039175,0,0.99385,0.0428625
+206,TX.VAL.MMTL.ZS.UN,Ores and metals exports (% of merchandise exports),88.41,22.3,0.0364,0,0.990375,0.05168125
+207,FD.AST.PRVT.GD.ZS,Domestic credit to private sector by banks (% of GDP),87.49,22.29,0.037925,0,0.9871,0.05174375
+208,ER.H2O.INTR.PC,Renewable internal freshwater resources per capita (cubic meters),92.1,22.28,0.0287,0,0.992375,0.064
+209,PA.NUS.PRVT.PLI,Price level index (Households and NPISHs Final consumption expenditure),80.65,22.26,0.0412,0,0.982625,0.0480625
+210,SH.ANM.ALLW.ZS,Prevalence of anemia among women of reproductive age (% of women ages 15-49),83.64,22.26,0.040275,0,0.979425,0.05314375
+211,AG.LND.FRST.ZS,Forest area (% of land area),91.65,22.25,0.025675,0,0.99,0.071225
+212,SL.IND.EMPL.ZS,Employment in industry (% of total employment) (modeled ILO estimate),88.21,22.23,0.041,0,0.99785,0.03148125
+213,NE.TRD.GNFS.ZS,Trade (% of GDP),86.32,22.22,0.033875,0,0.9973,0.04578125
+214,EG.CFT.ACCS.UR.ZS,"Access to clean fuels and technologies for cooking, urban (% of urban population)",83.63,22.21,0.02845,0,0.995925,0.05761875
+215,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),87.32,22.21,0.0365,0,0.99445,0.04318125
+216,BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",85.08,22.06,0.012875,0,0.972175,0.10510625
+217,BN.TRF.CURR.CD,"Net secondary income (BoP, current US$)",85.08,22.01,0,0,0.996075,0.10460625
+218,MS.MIL.XPND.ZS,Military expenditure (% of general government expenditure),80.72,21.99,0.0375,0,0.9718,0.05285
+219,TX.VAL.MRCH.RS.ZS,"Merchandise exports by the reporting economy, residual (% of total merchandise exports)",93.72,21.97,0.001175,0,0.998825,0.0973
+220,TM.VAL.MRCH.R4.ZS,Merchandise imports from low- and middle-income economies in Middle East & North Africa (% of total merchandise imports),93.22,21.95,0.034375,0,0.982875,0.0460125
+221,BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",89.69,21.89,0.036575,0,0.994575,0.02696875
+222,DT.ODA.ODAT.PC.ZS,Net ODA received per capita (current US$),86.23,21.88,0.01545,0.0535542759143339,0.96235,0.0473125
+223,MS.MIL.XPND.GD.ZS,Military expenditure (% of GDP),82.78,21.87,0.031975,0,0.99755,0.03179375
+224,PA.NUS.GDP.PLI,Price level index (GDP),82.52,21.87,0.027225,0,0.997675,0.04154375
+225,TX.VAL.MRCH.R2.ZS,Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports),93.72,21.86,0.030175,0,0.9986,0.03405
+226,SL.UEM.1524.FE.ZS,"Unemployment, youth female (% of female labor force ages 15-24) (modeled ILO estimate)",89.25,21.85,0.064325,0,0.9359,0.0280125
+227,BX.GSR.FCTY.CD,"Primary income receipts (BoP, current US$)",85.33,21.82,0.0214,0,0.91285,0.1351
+228,EG.ELC.ACCS.RU.ZS,"Access to electricity, rural (% of rural population)",85.1,21.81,0.040725,0,0.99305,0.0158125
+229,TM.VAL.MRCH.AL.ZS,Merchandise imports from economies in the Arab World (% of total merchandise imports),92.96,21.81,0.02955,0,0.998775,0.03275625
+230,NE.GDI.FTOT.KN,Gross fixed capital formation (constant LCU),80.59,21.76,0.0265,0,0.975875,0.0593625
+231,SL.UEM.1524.MA.ZS,"Unemployment, youth male (% of male labor force ages 15-24) (modeled ILO estimate)",89.02,21.76,0.0389,0,0.986325,0.0241
+232,TM.VAL.AGRI.ZS.UN,Agricultural raw materials imports (% of merchandise imports),85.71,21.73,0.003475,0.0474049408283474,0.99655,0.03579375
+233,NY.TAX.NIND.KN,Taxes less subsidies on products (constant LCU),83.89,21.7,0.021775,0,0.957975,0.08333125
+234,SH.ANM.NPRG.ZS,Prevalence of anemia among non-pregnant women (% of women ages 15-49),83.65,21.7,0.030725,0,0.96905,0.05458125
+235,SH.XPD.PVTD.CH.ZS,Domestic private health expenditure (% of current health expenditure),88.86,21.68,0.039925,0,0.98935,0.0147
+236,NE.CON.PRVT.ZS,Households and NPISHs final consumption expenditure (% of GDP),84.13,21.67,0.03965,0,0.98185,0.02259375
+237,SL.EMP.MPYR.ZS,"Employers, total (% of total employment) (modeled ILO estimate)",89.61,21.63,0.01395,0,0.984675,0.0691
+238,NE.GDI.TOTL.KD.ZG,Gross capital formation (annual % growth),86.56,21.6,0.038875,0,0.989875,0.01233125
+239,SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",89.01,21.6,0.032525,0,0.9901,0.0247
+240,EG.USE.COMM.CL.ZS,Alternative and nuclear energy (% of total energy use),82.38,21.59,0.030775,0,0.98355,0.03424375
+241,NY.GSR.NFCY.CD,Net primary income (Net income from abroad) (current US$),88.19,21.58,0.01275,0,0.95785,0.095675
+242,SH.PRG.ANEM,Prevalence of anemia among pregnant women (%),83.28,21.57,0.045225,0,0.97965,0.00844375
+243,TM.VAL.MRCH.R5.ZS,Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports),96.63,21.57,0.024875,0,0.997325,0.03161875
+244,NY.TRF.NCTR.CD,Net secondary income (Net current transfers from abroad) (current US$),86.68,21.56,0,0,0.99945,0.07845
+245,TX.VAL.MRCH.R1.ZS,Merchandise exports to low- and middle-income economies in East Asia & Pacific (% of total merchandise exports),94.18,21.56,0.01865,0,0.996575,0.04403125
+246,BX.GSR.CMCP.ZS,"Communications, computer, etc. (% of service exports, BoP)",86.24,21.55,0.01475,0,0.998325,0.049425
+247,TG.VAL.TOTL.GD.ZS,Merchandise trade (% of GDP),91.21,21.54,0.034125,0,0.9885,0.02005
+248,BX.GSR.CCIS.ZS,"ICT service exports (% of service exports, BoP)",86.13,21.5,0.0283,0,0.99765,0.02089375
+249,SL.TLF.ACTI.MA.ZS,"Labor force participation rate, male (% of male population ages 15-64) (modeled ILO estimate)",86.64,21.49,0.028625,0,0.987625,0.02940625
+250,TX.VAL.MRCH.R5.ZS,Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports),94.97,21.49,0.02285,0,0.988425,0.04024375
+251,BX.GSR.INSF.ZS,"Insurance and financial services (% of service exports, BoP)",87.42,21.47,0.03325,0,0.9901,0.017
+252,EG.USE.CRNW.ZS,Combustible renewables and waste (% of total energy),84.04,21.44,0.02575,0,0.986975,0.03331875
+253,SH.XPD.GHED.CH.ZS,Domestic general government health expenditure (% of current health expenditure),88.77,21.4,0.037,0,0.97635,0.01963125
+254,SL.EMP.VULN.ZS,"Vulnerable employment, total (% of total employment) (modeled ILO estimate)",89.35,21.4,0.026825,0,0.999375,0.0167375
+255,SL.EMP.VULN.FE.ZS,"Vulnerable employment, female (% of female employment) (modeled ILO estimate)",89.58,21.39,0.033525,0,0.9971,0.0053125
+256,SE.SEC.DURS,"Secondary education, duration (years)",82,21.35,0.021925,0,0.997625,0.02584375
+257,SP.POP.1564.TO.ZS,Population ages 15-64 (% of total population),92.21,21.3,0.03115,0,0.99395,0.00853125
+258,SL.EMP.SELF.ZS,"Self-employed, total (% of total employment) (modeled ILO estimate)",89.1,21.26,0.03825,0,0.9785,0.00780625
+259,SL.EMP.WORK.ZS,"Wage and salaried workers, total (% of total employment) (modeled ILO estimate)",88.49,21.26,0.038275,0,0.978475,0.00785
+260,SL.EMP.WORK.FE.ZS,"Wage and salaried workers, female (% of female employment) (modeled ILO estimate)",88.85,21.21,0.02755,0,0.992825,0.01258125
+261,TM.VAL.FOOD.ZS.UN,Food imports (% of merchandise imports),84.63,21.21,0.012025,0,0.9933,0.0431875
+262,TM.VAL.MRCH.R2.ZS,Merchandise imports from low- and middle-income economies in Europe & Central Asia (% of total merchandise imports),94.89,21.18,0.0209,0,0.9932,0.02385625
+263,TX.VAL.TRVL.ZS.WT,Travel services (% of commercial service exports),85.86,21.18,0.0096,0,0.998175,0.04166875
+264,EG.ELC.FOSL.ZS,"Electricity production from oil, gas and coal sources (% of total)",89.54,21.17,0.0027,0,0.972425,0.0806625
+265,SP.RUR.TOTL.ZG,Rural population growth (annual %),97.84,21.16,0.0263,0,0.991,0.01434375
+266,SL.EMP.SELF.FE.ZS,"Self-employed, female (% of female employment) (modeled ILO estimate)",89.45,21.14,0.02585,0,0.994525,0.01101875
+267,SL.TLF.ACTI.1524.MA.ZS,"Labor force participation rate for ages 15-24, male (%) (modeled ILO estimate)",87.47,21.14,0.02475,0,0.992575,0.0146875
+268,BX.GSR.TRAN.ZS,"Transport services (% of service exports, BoP)",86.26,21.13,0.0164,0,0.995375,0.02818125
+269,AG.CON.FERT.ZS,Fertilizer consumption (kilograms per hectare of arable land),94.69,21.1,0.018375,0,0.9869,0.03143125
+270,TM.VAL.TRAN.ZS.WT,Transport services (% of commercial service imports),85.67,21.09,0.0199,0,0.993925,0.02076875
+271,EG.ELC.LOSS.ZS,Electric power transmission and distribution losses (% of output),82.3,21.08,0.0202,0,0.99515,0.01841875
+272,SL.EMP.1524.SP.MA.ZS,"Employment to population ratio, ages 15-24, male (%) (modeled ILO estimate)",87.74,21.08,0.022625,0,0.99505,0.01364375
+273,BN.TRF.KOGT.CD,"Net capital account (BoP, current US$)",80.69,21.07,0.016725,0,0.9955,0.0244375
+274,NY.GDP.FCST.KN,Gross value added at basic prices (GVA) (constant LCU),85.52,21.07,0.046275,0,0.927,0.0341375
+275,BM.GSR.CMCP.ZS,"Communications, computer, etc. (% of service imports, BoP)",85.94,21.06,0.01895,0,0.995825,0.0192875
+276,NY.TRF.NCTR.CN,Net secondary income (Net current transfers from abroad) (current LCU),86.67,21.06,0,0,1,0.05321875
+277,SH_UHC_SCI,UHC service coverage index,82.25,21.06,0.0287,0,0.98075,0.0150375
+278,SP.DYN.TO65.MA.ZS,"Survival to age 65, male (% of cohort)",92.64,21.06,0.0192,0,0.997625,0.01706875
+279,SH.DYN.AIDS.FE.ZS,Women's share of population ages 15+ living with HIV (%),81.26,21.04,7.5e-05,0,0.9999,0.0519
+280,SM.POP.ASYS.EO,Asylum-seekers by country or territory of origin,91.37,21.04,0,0.0145049533230558,0.839275,0.19811875
+281,AG.YLD.CREL.KG,Cereal yield (kg per hectare),88.3,21.03,0.017375,0,0.9982,0.0187375
+282,EG.GDP.PUSE.KO.PP.KD,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),81.79,21.03,0.012925,0,0.9985,0.02728125
+283,PA.NUS.PRVT.PP,"PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",86.87,21.03,0.0017,0,0.946625,0.10154375
+284,BX.GSR.TRVL.ZS,"Travel services (% of service exports, BoP)",85.89,21.02,0.00735,0,0.9988,0.0373375
+285,EG.USE.COMM.GD.PP.KD,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",81.45,21.02,0.011675,0,0.9999,0.027575
+286,NE.GDI.STKB.CN,Changes in inventories (current LCU),81.35,21.02,0.01095,0,0.9897,0.03915
+287,SL.FAM.WORK.MA.ZS,"Contributing family workers, male (% of male employment) (modeled ILO estimate)",91.23,21.02,0.017275,0,0.99695,0.0194625
+288,SP.POP.7579.MA.5Y,"Population ages 75-79, male (% of male population)",94.84,21.01,0.0157,0,0.995375,0.023525
+289,TX.VAL.TRAN.ZS.WT,Transport services (% of commercial service exports),86.27,20.99,0.0091,0,0.990825,0.0402875
+290,SP.DYN.CDRT.IN,"Death rate, crude (per 1,000 people)",90.97,20.97,0.015125,0,0.99725,0.020975
+291,SP.DYN.LE00.MA.IN,"Life expectancy at birth, male (years)",90.73,20.97,0.0116,0.0162831851238331,0.99715,0.01194375
+292,SL.AGR.EMPL.FE.ZS,"Employment in agriculture, female (% of female employment) (modeled ILO estimate)",90.39,20.95,0.013575,0,0.998525,0.02186875
+293,SL.EMP.VULN.MA.ZS,"Vulnerable employment, male (% of male employment) (modeled ILO estimate)",89.16,20.94,0.016475,0,0.9961,0.0178375
+294,TM.VAL.INSF.ZS.WT,Insurance and financial services (% of commercial service imports),86.9,20.93,0.011475,0,0.998425,0.025
+295,SL.EMP.SELF.MA.ZS,"Self-employed, male (% of male employment) (modeled ILO estimate)",88.85,20.91,0.01865,0,0.992375,0.01568125
+296,SP.POP.0014.TO.ZS,Population ages 0-14 (% of total population),93.25,20.91,0.016725,0,0.998,0.0139125
+297,NY.GNP.MKTP.KD.ZG,GNI growth (annual %),82.78,20.9,0.027725,0,0.972275,0.01709375
+298,TX.VAL.AGRI.ZS.UN,Agricultural raw materials exports (% of merchandise exports),89.86,20.9,0.002125,0,0.959025,0.08168125
+299,SL.EMP.WORK.MA.ZS,"Wage and salaried workers, male (% of male employment) (modeled ILO estimate)",88.26,20.89,0.01865,0,0.992625,0.0146375
+300,SL.EMP.MPYR.FE.ZS,"Employers, female (% of female employment) (modeled ILO estimate)",90.51,20.87,0,0,1,0.04345
+301,TX.VAL.MRCH.WR.ZS,Merchandise exports to low- and middle-income economies within region (% of total merchandise exports),92.71,20.87,0.00045,0,0.999525,0.0432
+302,EG.CFT.ACCS.ZS,Access to clean fuels and technologies for cooking (% of population),84.23,20.86,0.000675,0,0.99515,0.04641875
+303,NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing, value added (% of GDP)",91.7,20.86,0.013825,0,0.998175,0.0171875
+304,SP.DYN.AMRT.MA,"Mortality rate, adult, male (per 1,000 male adults)",93.58,20.86,0.014475,0,0.99915,0.014775
+305,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),84.88,20.85,0.017475,0,0.995975,0.0114625
+306,EG.CFT.ACCS.RU.ZS,"Access to clean fuels and technologies for cooking, rural (% of rural population)",84.84,20.85,0,0,1,0.042625
+307,TM.VAL.OTHR.ZS.WT,"Computer, communications and other services (% of commercial service imports)",85.96,20.85,0.0177,0,0.990875,0.016275
+308,EG.ELC.PETR.ZS,Electricity production from oil sources (% of total),93.18,20.84,0.002775,0,0.993625,0.0426875
+309,SL.IND.EMPL.MA.ZS,"Employment in industry, male (% of male employment) (modeled ILO estimate)",88.19,20.84,0.014625,0,0.9987,0.014075
+310,SP.POP.GROW,Population growth (annual %),96.35,20.83,0.001025,0,0.9909,0.0486375
+311,SL.SRV.EMPL.MA.ZS,"Employment in services, male (% of male employment) (modeled ILO estimate)",87.93,20.82,0.013975,0,0.99915,0.01376875
+312,SP.POP.7579.FE.5Y,"Population ages 75-79, female (% of female population)",94.81,20.82,0.01155,0,0.997525,0.0203875
+313,SP.POP.DPND.YG,"Age dependency ratio, young (% of working-age population)",93.66,20.82,0.01215,0,0.99855,0.01820625
+314,SE.PRM.ENRR.MA,"School enrollment, primary, male (% gross)",81.19,20.81,0.012925,0,0.995325,0.0195375
+315,SL.TLF.CACT.FM.ZS,Ratio of female to male labor force participation rate (%) (modeled ILO estimate),87.77,20.81,0.006,0,0.996825,0.03189375
+316,SH.TBS.INCD,"Incidence of tuberculosis (per 100,000 people)",84.04,20.8,0.015925,0,0.9979,0.01011875
+317,SP.DYN.AMRT.FE,"Mortality rate, adult, female (per 1,000 female adults)",94.31,20.8,0.0122,0,0.99915,0.0165125
+318,TX.VAL.INSF.ZS.WT,Insurance and financial services (% of commercial service exports),87.61,20.8,0.013075,0,0.992375,0.02163125
+319,SL.EMP.TOTL.SP.MA.ZS,"Employment to population ratio, 15+, male (%) (modeled ILO estimate)",86.94,20.79,0.015925,0,0.984125,0.0236625
+320,AG.LND.ARBL.HA.PC,Arable land (hectares per person),93.92,20.77,0.0084,0,0.99735,0.02454375
+321,NV.SRV.TOTL.KN,"Services, value added (constant LCU)",86.17,20.77,0.003325,0,0.999675,0.03231875
+322,SL.SRV.EMPL.FE.ZS,"Employment in services, female (% of female employment) (modeled ILO estimate)",88.29,20.76,0.0145,0,0.99745,0.01179375
+323,SP.POP.0014.MA.ZS,"Population ages 0-14, male (% of male population)",93.23,20.76,0.012075,0,0.99965,0.01415
+324,SP.POP.DPND,Age dependency ratio (% of working-age population),92.97,20.76,0.0187,0,0.989475,0.0109625
+325,SP.POP.0014.FE.ZS,"Population ages 0-14, female (% of female population)",93.28,20.73,0.011725,0,0.998575,0.0144625
+326,SP.POP.1014.FE.5Y,"Population ages 10-14, female (% of female population)",93.04,20.73,0.012625,0,0.99745,0.01390625
+327,SP.POP.6064.MA.5Y,"Population ages 60-64, male (% of male population)",93.87,20.73,0.0129,0,0.9991,0.01168125
+328,BM.GSR.INSF.ZS,"Insurance and financial services (% of service imports, BoP)",86.98,20.72,0.010275,0,0.9927,0.02266875
+329,SH.DYN.0509,"Probability of dying among children ages 5-9 years (per 1,000)",87.37,20.72,0.012025,0,0.99865,0.01330625
+330,SH.H2O.BASW.UR.ZS,"People using at least basic drinking water services, urban (% of urban population)",84.77,20.72,0.017325,0,0.98865,0.01288125
+331,SP.POP.1014.MA.5Y,"Population ages 10-14, male (% of male population)",92.99,20.72,0.010925,0,0.999275,0.01475625
+332,NE.CON.GOVT.KN,General government final consumption expenditure (constant LCU),81.32,20.71,0.00425,0,0.99855,0.0283125
+333,SP.POP.65UP.FE.ZS,"Population ages 65 and above, female (% of female population)",94.64,20.71,0.00875,0,0.999575,0.01838125
+334,NE.GDI.FTOT.KD.ZG,Gross fixed capital formation (annual % growth),85.63,20.7,0.0149,0,0.992675,0.01235
+335,NV.IND.TOTL.KN,"Industry (including construction), value added (constant LCU)",86.53,20.7,0.00055,0,0.999975,0.03414375
+336,NY.GDS.TOTL.CN,Gross domestic savings (current LCU),83.95,20.7,0.016125,0,0.997825,0.0050125
+337,NV.IND.TOTL.KD.ZG,"Industry (including construction), value added (annual % growth)",93.8,20.69,0.01535,0,0.987175,0.01645625
+338,SP.POP.1564.FE.ZS,"Population ages 15-64, female (% of female population)",92.17,20.68,0.01165,0,0.9955,0.01500625
+339,SP.POP.80UP.FE.5Y,"Population ages 80 and above, female (% of female population)",95.83,20.67,0.0081,0,0.9984,0.0190875
+340,SP.URB.GROW,Urban population growth (annual %),95.77,20.67,0.0053,0,0.9978,0.02485
+341,NY.GNP.PCAP.KD.ZG,GNI per capita growth (annual %),83.18,20.63,0.0223,0,0.9777,0.009075
+342,SL.SRV.EMPL.ZS,Employment in services (% of total employment) (modeled ILO estimate),88.04,20.63,0.010325,0,0.997125,0.013525
+343,EG.USE.ELEC.KH.PC,Electric power consumption (kWh per capita),85.1,20.62,0.01335,0,0.997025,0.00746875
+344,NE.GDI.TOTL.CN,Gross capital formation (current LCU),83.58,20.62,0.00555,0,0.993425,0.02625625
+345,NY.GDP.MKTP.CN,GDP (current LCU),90.51,20.62,0.014025,0,0.99745,0.0052875
+346,SP.POP.0509.MA.5Y,"Population ages 05-09, male (% of male population)",93.22,20.62,0.007525,0,0.9969,0.01914375
+347,SP.POP.4044.MA.5Y,"Population ages 40-44, male (% of male population)",92.83,20.62,0.0088,0,0.999625,0.013725
+348,NY.GDP.MKTP.CN.AD,GDP: linked series (current LCU),90.05,20.61,0.014075,0,0.997475,0.0046625
+349,SL.TLF.ACTI.1524.ZS,"Labor force participation rate for ages 15-24, total (%) (modeled ILO estimate)",87.58,20.61,0.01035,0,0.99235,0.01768125
+350,NY.GNP.MKTP.CN.AD,GNI: linked series (current LCU),88.37,20.6,0.01365,0,0.997275,0.00561875
+351,NE.RSB.GNFS.CN,External balance on goods and services (current LCU),84.92,20.59,0.001975,0,0.999975,0.02570625
+352,SL.EMP.1524.SP.ZS,"Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate)",87.93,20.59,0.01355,0,0.989925,0.01225625
+353,NE.EXP.GNFS.CN,Exports of goods and services (current LCU),84.92,20.58,0.007575,0,0.992425,0.0212375
+354,NY.GNP.MKTP.CN,GNI (current LCU),88.93,20.58,0.013625,0,0.99725,0.00429375
+355,SL.EMP.TOTL.SP.ZS,"Employment to population ratio, 15+, total (%) (modeled ILO estimate)",87.13,20.58,0.012225,0,0.997625,0.006925
+356,SP.POP.3034.FE.5Y,"Population ages 30-34, female (% of female population)",92.43,20.58,0.015425,0,0.986025,0.01195
+357,SP.POP.DPND.OL,"Age dependency ratio, old (% of working-age population)",94.51,20.58,0.004075,0,0.995025,0.02561875
+358,TM.VAL.TRVL.ZS.WT,Travel services (% of commercial service imports),86.08,20.58,0,0,1,0.02905625
+359,NE.CON.PRVT.PC.KD.ZG,Households and NPISHs Final consumption expenditure per capita growth (annual %),88.07,20.57,0.0177,0,0.982325,0.0109
+360,SL.FAM.WORK.ZS,"Contributing family workers, total (% of total employment) (modeled ILO estimate)",90.94,20.56,0.005725,0,0.9982,0.0185625
+361,SH.STA.BASS.UR.ZS,"People using at least basic sanitation services, urban (% of urban population)",85.28,20.55,0.007775,0,0.998675,0.0130625
+362,SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),89.91,20.55,0.010625,0,0.997625,0.00866875
+363,SP.POP.6064.FE.5Y,"Population ages 60-64, female (% of female population)",93.78,20.54,0.007725,0,0.99865,0.01288125
+364,TX.VAL.MRCH.OR.ZS,Merchandise exports to low- and middle-income economies outside region (% of total merchandise exports),92.88,20.54,0.01345,0,0.965275,0.03495625
+365,SL.UEM.TOTL.FE.ZS,"Unemployment, female (% of female labor force) (modeled ILO estimate)",89.03,20.53,0.00255,0,0.991,0.03039375
+366,TM.VAL.MRCH.R1.ZS,Merchandise imports from low- and middle-income economies in East Asia & Pacific (% of total merchandise imports),92.29,20.53,0.007025,0,0.99975,0.01256875
+367,SP.POP.5054.FE.5Y,"Population ages 50-54, female (% of female population)",93.2,20.52,0.007125,0,0.99575,0.01603125
+368,FB.CBK.BRCH.P5,"Commercial bank branches (per 100,000 adults)",81.81,20.51,0.008925,0,0.99935,0.0084375
+369,SE.PRM.ENRR,"School enrollment, primary (% gross)",81.39,20.51,0.0017,0,0.9983,0.02368125
+370,SH.XPD.GHED.GE.ZS,Domestic general government health expenditure (% of general government expenditure),83.63,20.51,0.012625,0,0.989625,0.01058125
+371,NE.IMP.GNFS.KD.ZG,Imports of goods and services (annual % growth),87.83,20.5,0.02195,0,0.97805,0.00308125
+372,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),86.65,20.49,0.01035,0,0.9977,0.0061875
+373,SH.XPD.OOPC.PP.CD,"Out-of-pocket expenditure per capita, PPP (current international $)",91.26,20.49,0.0064,0,0.996475,0.015425
+374,TM.VAL.MRCH.HI.ZS,Merchandise imports from high-income economies (% of total merchandise imports),90.54,20.47,0.00765,0,0.9854,0.02265625
+375,BX.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net inflows (% of GDP)",95.7,20.46,0,0,0.9929,0.0300375
+376,NE.CON.PRVT.PC.KD,Households and NPISHs Final consumption expenditure per capita (constant 2015 US$),85.4,20.46,0.011275,0,0.997725,0.00296875
+377,PA.NUS.ATLS,DEC alternative conversion factor (LCU per US$),87.95,20.46,0.02105,0,0.979075,0.0018375
+378,SE.PRM.DURS,"Primary education, duration (years)",82.48,20.46,0.0081,0,0.996475,0.01028125
+379,SL.FAM.WORK.FE.ZS,"Contributing family workers, female (% of female employment) (modeled ILO estimate)",90.92,20.46,0.005325,0,0.98545,0.0267625
+380,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",88.58,20.46,0.001375,0,0.9771,0.0430375
+381,SP.DYN.TO65.FE.ZS,"Survival to age 65, female (% of cohort)",92.51,20.46,0.0071,0,0.997375,0.01119375
+382,SP.POP.65UP.TO.ZS,Population ages 65 and above (% of total population),94.62,20.46,0.004,0,0.990675,0.0244625
+383,SP.POP.7074.MA.5Y,"Population ages 70-74, male (% of male population)",94.46,20.46,0.005725,0,0.987075,0.024675
+384,SL.TLF.ACTI.ZS,"Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)",87,20.45,0.013625,0,0.99145,0.00379375
+385,SL.TLF.CACT.ZS,"Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)",86.96,20.44,0.014625,0,0.987,0.0058625
+386,SP.POP.3034.MA.5Y,"Population ages 30-34, male (% of male population)",92.6,20.44,0.007525,0,0.992675,0.01421875
+387,BM.GSR.TRVL.ZS,"Travel services (% of service imports, BoP)",86.11,20.43,0,0,1,0.02138125
+388,SP.POP.1519.MA.5Y,"Population ages 15-19, male (% of male population)",92.76,20.43,0.008525,0,0.999125,0.00519375
+389,SP.POP.4549.FE.5Y,"Population ages 45-49, female (% of female population)",92.92,20.43,0.00495,0.0131567654013937,0.984325,0.01411875
+390,SP.DYN.CBRT.IN,"Birth rate, crude (per 1,000 people)",92,20.42,0.003425,0,0.99835,0.01564375
+391,NV.IND.MANF.CN,"Manufacturing, value added (current LCU)",86.41,20.41,0,0,1,0.02055
+392,SP.POP.6569.FE.5Y,"Population ages 65-69, female (% of female population)",94.07,20.41,0.00255,0,0.999575,0.01565625
+393,IT.MLT.MAIN.P2,Fixed telephone subscriptions (per 100 people),92.71,20.4,0.005825,0,0.9968,0.01141875
+394,SG.GEN.PARL.ZS,Proportion of seats held by women in national parliaments (%),82.78,20.4,0.004275,0,0.99355,0.018075
+395,SL.EMP.TOTL.SP.FE.ZS,"Employment to population ratio, 15+, female (%) (modeled ILO estimate)",87.72,20.4,0.01625,0,0.9849,0.00259375
+396,SP.POP.7074.FE.5Y,"Population ages 70-74, female (% of female population)",94.41,20.4,0.001525,0,0.998275,0.01881875
+397,ER.GDP.FWTL.M3.KD,"Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)",90.6,20.39,0.008375,0,0.9957,0.0068125
+398,SH.XPD.OOPC.PC.CD,Out-of-pocket expenditure per capita (current US$),92.97,20.39,0.005225,0,0.999375,0.00975
+399,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",91.81,20.39,0.008725,0,0.996675,0.00561875
+400,NY.GDP.DEFL.KD.ZG,"Inflation, GDP deflator (annual %)",97.28,20.38,0.007125,0,0.9933,0.01145
+401,SL.TLF.CACT.MA.ZS,"Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)",86.76,20.38,0,0,0.99935,0.01989375
+402,NV.SRV.TOTL.KD.ZG,"Services, value added (annual % growth)",90.86,20.37,0.008575,0,0.9917,0.00958125
+403,NV.SRV.TOTL.ZS,"Services, value added (% of GDP)",88.45,20.37,0.007275,0,0.9993,0.00479375
+404,SL.EMP.1524.SP.FE.ZS,"Employment to population ratio, ages 15-24, female (%) (modeled ILO estimate)",88.42,20.37,0.0094,0,0.99475,0.00489375
+405,SP.POP.0509.FE.5Y,"Population ages 05-09, female (% of female population)",93.27,20.37,0.005275,0,0.990875,0.0170375
+406,SP.POP.1519.FE.5Y,"Population ages 15-19, female (% of female population)",92.82,20.37,0.007075,0,0.99935,0.00505
+407,SP.POP.4549.MA.5Y,"Population ages 45-49, male (% of male population)",93.03,20.37,0.00745,0,0.987675,0.01604375
+408,SH.DYN.1519,"Probability of dying among adolescents ages 15-19 years (per 1,000)",85.56,20.36,0.009875,0,0.982525,0.0158125
+409,SH.XPD.PVTD.PC.CD,Domestic private health expenditure per capita (current US$),95.06,20.36,0.003875,0,0.99565,0.0145625
+410,SP.POP.2024.FE.5Y,"Population ages 20-24, female (% of female population)",92.58,20.36,0.00485,0,0.99865,0.00949375
+411,SE.PRM.ENRR.FE,"School enrollment, primary, female (% gross)",81.27,20.35,0,0,1,0.0173
+412,SH.XPD.EHEX.PP.CD,"External health expenditure per capita, PPP (current international $)",88.59,20.35,0.001925,0,0.985125,0.02830625
+413,SL.TLF.ACTI.FE.ZS,"Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate)",87.65,20.35,0.008375,0,0.99185,0.0090375
+414,SP.DYN.TFRT.IN,"Fertility rate, total (births per woman)",90.81,20.35,0.003375,0,0.999975,0.0107875
+415,SP.POP.0004.MA.5Y,"Population ages 00-04, male (% of male population)",93.52,20.35,0.006175,0,0.991775,0.01350625
+416,NE.GDI.TOTL.KN,Gross capital formation (constant LCU),80.46,20.34,0.00035,0,0.999975,0.0163875
+417,SP.POP.5054.MA.5Y,"Population ages 50-54, male (% of male population)",93.29,20.34,0.005175,0,0.99245,0.0141
+418,SP.POP.5559.MA.5Y,"Population ages 55-59, male (% of male population)",93.6,20.33,0.003875,0,0.994375,0.01414375
+419,SP.POP.65UP.MA.ZS,"Population ages 65 and above, male (% of male population)",94.59,20.33,0.00365,0,0.986,0.022975
+420,SL.UEM.TOTL.MA.ZS,"Unemployment, male (% of male labor force) (modeled ILO estimate)",88.57,20.32,5e-04,0,0.966625,0.0482875
+421,SP.POP.80UP.MA.5Y,"Population ages 80 and above, male (% of male population)",95.96,20.32,0.00245,0,0.99755,0.0136875
+422,SP.RUR.TOTL.ZS,Rural population (% of total population),93.45,20.32,0.00495,0,0.992225,0.01365
+423,SP.POP.0004.FE.5Y,"Population ages 00-04, female (% of female population)",93.57,20.31,0.005525,0,0.99115,0.0130625
+424,SP.POP.2024.MA.5Y,"Population ages 20-24, male (% of male population)",92.51,20.31,0.00415,0,0.9989,0.00835
+425,SP.URB.TOTL.IN.ZS,Urban population (% of total population),93.02,20.31,0.00665,0,0.993725,0.00845
+426,BM.GSR.TRAN.ZS,"Transport services (% of service imports, BoP)",85.69,20.3,0.0033,0.00748153355349046,0.986625,0.014175
+427,NY.GDY.TOTL.KN,Gross domestic income (constant LCU),82.06,20.3,0.0105,0,0.992175,0.00180625
+428,SH.XPD.EHEX.PC.CD,External health expenditure per capita (current US$),88.57,20.3,0.006225,0,0.9769,0.0258
+429,SP.POP.6569.MA.5Y,"Population ages 65-69, male (% of male population)",94.14,20.3,0.002125,0,0.997,0.01378125
+430,NE.CON.PRVT.KD.ZG,Households and NPISHs Final consumption expenditure (annual % growth),88.52,20.29,0.00965,0,0.99035,0.00509375
+431,EG.FEC.RNEW.ZS,Renewable energy consumption (% of total final energy consumption),85.48,20.28,0,0,0.93895,0.07495625
+432,SH.XPD.OOPC.CH.ZS,Out-of-pocket expenditure (% of current health expenditure),89.29,20.28,0.002525,0,0.997475,0.011675
+433,SP.POP.5559.FE.5Y,"Population ages 55-59, female (% of female population)",93.49,20.28,0.005025,0,0.9917,0.012375
+434,NY.TTF.GNFS.KN,Terms of trade adjustment (constant LCU),81.6,20.27,0,0,1,0.01365625
+435,SH.XPD.GHED.PP.CD,"Domestic general government health expenditure per capita, PPP (current international $)",93.24,20.27,0.00375,0,0.999125,0.00681875
+436,SL.TLF.CACT.FE.ZS,"Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",87.58,20.27,0.011775,0,0.988225,0.00163125
+437,EG.USE.PCAP.KG.OE,Energy use (kg of oil equivalent per capita),85.31,20.26,0,0,0.98915,0.02401875
+438,SP.POP.2529.FE.5Y,"Population ages 25-29, female (% of female population)",92.43,20.26,0,0,1,0.01305625
+439,NE.CON.TOTL.KD.ZG,Final consumption expenditure (annual % growth),88.66,20.25,0.00925,0,0.99075,0.003225
+440,SH.H2O.BASW.ZS,People using at least basic drinking water services (% of population),90.32,20.25,0.001975,0,0.9961,0.0122875
+441,SP.ADO.TFRT,"Adolescent fertility rate (births per 1,000 women ages 15-19)",94.86,20.25,0.0028,0,0.99685,0.01029375
+442,TM.VAL.MRCH.WR.ZS,Merchandise imports from low- and middle-income economies within region (% of total merchandise imports),92.45,20.25,0,0,0.996175,0.0163
+443,NE.EXP.GNFS.KD.ZG,Exports of goods and services (annual % growth),87.49,20.24,0.002875,0,0.997125,0.0088875
+444,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),96.56,20.24,0.00745,0,0.99255,0.0044875
+445,NY.GNP.PCAP.KD,GNI per capita (constant 2015 US$),80.73,20.24,0.00045,0,0.9995,0.01180625
+446,PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",87.04,20.23,0.009475,0,0.990775,0.00169375
+447,SH.XPD.GHED.PC.CD,Domestic general government health expenditure per capita (current US$),94.75,20.23,0.003525,0,0.999625,0.0047125
+448,NE.CON.PCAP.PP.KD,"Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $)",83.23,20.22,0.004375,0,0.9958,0.00664375
+449,SH.H2O.BASW.RU.ZS,"People using at least basic drinking water services, rural (% of rural population)",83.77,20.22,0.00085,0,0.999925,0.009225
+450,EG.ELC.NGAS.ZS,Electricity production from natural gas sources (% of total),89.69,20.21,0,0,0.964825,0.0457125
+451,SH.MMR.RISK,Lifetime risk of maternal death (1 in: rate varies by country),91.43,20.21,0.000125,0,0.9929,0.0172125
+452,SP.POP.3539.MA.5Y,"Population ages 35-39, male (% of male population)",92.67,20.21,0.0065,0,0.992025,0.00534375
+453,SH.XPD.CHEX.GD.ZS,Current health expenditure (% of GDP),88.92,20.2,0,0,0.99695,0.013025
+454,SH.XPD.CHEX.PP.CD,"Current health expenditure per capita, PPP (current international $)",92.62,20.2,0.003275,0,0.9994,0.00381875
+455,NV.IND.MANF.KD.ZG,"Manufacturing, value added (annual % growth)",90.04,20.19,0.008625,0,0.991375,0.0006875
+456,SL.AGR.EMPL.MA.ZS,"Employment in agriculture, male (% of male employment) (modeled ILO estimate)",89.68,20.19,0.005825,0,0.993075,0.0045625
+457,NY.GDP.PCAP.CD,GDP per capita (current US$),96.92,20.18,0.005775,0,0.99445,0.002975
+458,NY.GDP.PCAP.KD,GDP per capita (constant 2015 US$),95.97,20.18,0.004225,0,0.9986,0.00199375
+459,SH.XPD.CHEX.PC.CD,Current health expenditure per capita (current US$),94.34,20.18,0.0025,0,0.999475,0.00428125
+460,NY.GNS.ICTR.CN,Gross savings (current LCU),80.67,20.17,0.000275,0,0.9983,0.009725
+461,TM.VAL.MRCH.OR.ZS,Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports),92.12,20.17,0.00595,0,0.969975,0.026525
+462,SH.STA.BASS.ZS,People using at least basic sanitation services (% of population),91.21,20.15,0.00225,0,0.9993,0.0037875
+463,AG.LND.CROP.ZS,Permanent cropland (% of land area),92.69,20.14,0,0,0.990825,0.01605625
+464,NY.GNP.PCAP.CD,"GNI per capita, Atlas method (current US$)",90.64,20.14,0.0021,0,0.9994,0.00334375
+465,SL.TLF.ACTI.1524.FE.ZS,"Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)",88.06,20.14,0.004675,0,0.995325,0.00215625
+466,EG.GDP.PUSE.KO.PP,GDP per unit of energy use (PPP $ per kg of oil equivalent),82.03,20.13,0,0,1,0.00655625
+467,NE.GDI.FTOT.CN,Gross fixed capital formation (current LCU),82.79,20.13,0.006275,0,0.993725,0.000225
+468,SH.MMR.RISK.ZS,Lifetime risk of maternal death (%),94.71,20.13,0.001125,0,0.99535,0.0089125
+469,SL.UEM.NEET.FE.ME.ZS,"Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate)",80.16,20.13,0.000475,0,0.9989,0.00645
+470,NY.GDP.PCAP.PP.CD,"GDP per capita, PPP (current international $)",93.13,20.12,0,0,0.9991,0.006675
+471,SH.STA.ODFC.UR.ZS,"People practicing open defecation, urban (% of urban population)",89.52,20.12,0.004975,0,0.9958,8.125e-05
+472,SP.POP.1564.MA.ZS,"Population ages 15-64, male (% of male population)",92.26,20.12,0.0018,0,0.9943,0.007975
+473,NE.CON.TOTL.KN,Final consumption expenditure (constant LCU),81.93,20.11,0.004225,0,0.996675,0.000375
+474,NE.DAB.TOTL.CN,Gross national expenditure (current LCU),83.37,20.11,0,0,1,0.00535
+475,NY.GDP.PCAP.CN,GDP per capita (current LCU),90.53,20.11,0,0,1,0.00545625
+476,SH.STA.ODFC.ZS,People practicing open defecation (% of population),92.79,20.11,0,0,1,0.0054125
+477,SP.POP.3539.FE.5Y,"Population ages 35-39, female (% of female population)",92.55,20.11,0.00095,0,0.996725,0.00696875
+478,NE.IMP.GNFS.KN,Imports of goods and services (constant LCU),82.1,20.1,0.00195,0,0.999625,0.00145625
+479,SH.XPD.PVTD.PP.CD,"Domestic private health expenditure per capita, PPP (current international $)",92.88,20.1,0,0,0.99965,0.0052625
+480,TM.VAL.FUEL.ZS.UN,Fuel imports (% of merchandise imports),84.59,20.1,0.004425,0,0.987825,0.008575
+481,NE.CON.GOVT.CN,General government final consumption expenditure (current LCU),83.72,20.09,0,0,1,0.00445
+482,NE.CON.GOVT.KD.ZG,General government final consumption expenditure (annual % growth),86.45,20.08,0.002825,0,0.9934,0.0051625
+483,NV.SRV.TOTL.CN,"Services, value added (current LCU)",87.68,20.08,0,0,1,0.0042375
+484,SH.DYN.MORT,"Mortality rate, under-5 (per 1,000 live births)",87.25,20.08,0.00305,0,0.997625,0.00024375
+485,SL.GDP.PCAP.EM.KD,GDP per person employed (constant 2021 PPP $),88.56,20.08,0,0,0.9942,0.0096
+486,NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",92.64,20.07,0.00065,0,0.996325,0.00583125
+487,SH.STA.BASS.RU.ZS,"People using at least basic sanitation services, rural (% of rural population)",84.4,20.07,0.001225,0,0.999025,0.00216875
+488,SH.XPD.GHED.GD.ZS,Domestic general government health expenditure (% of GDP),89.95,20.07,4e-04,0,0.996375,0.00629375
+489,EN.POP.DNST,Population density (people per sq. km of land area),98.76,20.06,0.000975,0,0.9888,0.01244375
+490,NV.IND.TOTL.CN,"Industry (including construction), value added (current LCU)",87.99,20.06,0,0,1,0.00279375
+491,NY.GNP.PCAP.PP.CD,"GNI per capita, PPP (current international $)",89.31,20.06,0,0,0.998575,0.00465
+492,SP.POP.TOTL.FE.ZS,"Population, female (% of total population)",92,20.06,0.007075,0,0.9723,0.0163125
+493,FM.AST.CGOV.ZG.M3,Claims on central government (annual growth as % of broad money),80.54,20.05,0.000175,0,0.99865,0.00360625
+494,IT.NET.USER.ZS,Individuals using the Internet (% of population),86,20.05,0,0,1,0.00265
+495,NE.CON.PRVT.CN,Households and NPISHs Final consumption expenditure (current LCU),84.04,20.05,0,0,1,0.00269375
+496,NE.CON.PRVT.CN.AD,Households and NPISHs final consumption expenditure: linked series (current LCU),83.74,20.05,0,0,1,0.00258125
+497,NV.AGR.TOTL.CN,"Agriculture, forestry, and fishing, value added (current LCU)",87.89,20.05,0,0,1,0.00246875
+498,NV.AGR.TOTL.KN,"Agriculture, forestry, and fishing, value added (constant LCU)",86.4,20.05,6e-04,0,1,0.001225
+499,NY.GNP.PCAP.CN,GNI per capita (current LCU),88.93,20.05,0,0,1,0.00244375
+500,SP.POP.2529.MA.5Y,"Population ages 25-29, male (% of male population)",92.53,20.05,0,0,0.999175,0.00315
+501,SP.POP.TOTL.MA.ZS,"Population, male (% of total population)",92,20.05,0.007075,0,0.9723,0.01614375
+502,NY.GSR.NFCY.CN,Net primary income (Net income from abroad) (current LCU),88.17,20.04,0.00065,0,0.99845,0.00216875
+503,FM.AST.DOMS.CN,Net domestic credit (current LCU),83.5,20.03,0.001,0,0.9994,1.25e-05
+504,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",85.93,20.03,0.000575,0,0.999425,8e-04
+505,IT.NET.SECR.P6,Secure Internet servers (per 1 million people),80.44,20.03,0.00085,0,0.999775,0
+506,NE.CON.PCAP.PP.CD,"Households and NPISHs Final consumption expenditure per capita, PPP (current international $)",84.32,20.03,0,0,0.997575,0.0040125
+507,NV.AGR.EMPL.KD,"Agriculture, forestry, and fishing, value added per worker (constant 2015 US$)",89.74,20.03,0.00045,0,0.999225,0.0012125
+508,SH.STA.ODFC.RU.ZS,"People practicing open defecation, rural (% of rural population)",85.34,20.03,0,0,1,0.00159375
+509,SP.DYN.IMRT.MA.IN,"Mortality rate, infant, male (per 1,000 live births)",86.28,20.03,7e-04,0,0.999825,5e-05
+510,NV.SRV.EMPL.KD,"Services, value added per worker (constant 2015 US$)",88.07,20.02,0,0,1,0.00105
+511,NY.GDP.MKTP.KN,GDP (constant LCU),90.1,20.02,0.001175,0,0.992125,0.00640625
+512,SH.DYN.MORT.MA,"Mortality rate, under-5, male (per 1,000 live births)",87.27,20.02,0.00045,0,0.999425,0.00043125
+513,NY.GDP.DEFL.KD.ZG.AD,"Inflation, GDP deflator: linked series (annual %)",89.96,20.01,0.000175,0,0.999825,0.00015625
+514,SH.DYN.MORT.FE,"Mortality rate, under-5, female (per 1,000 live births)",87.28,20.01,0.00065,0,0.998625,0.00033125
+515,MS.MIL.XPND.CN,Military expenditure (current LCU),80.37,20,0,0,0.99995,0.000125
+516,NE.CON.TOTL.CN,Final consumption expenditure (current LCU),83.96,20,0,0,1,0.0001375
+517,NY.GDP.DEFL.ZS.AD,GDP deflator: linked series (base year varies by country),89.77,20,0,0,1,0.00011875
+518,NY.TAX.NIND.CN,Taxes less subsidies on products (current LCU),85.85,20,5e-05,0,0.9976,0.002075
+519,TX.VAL.MRCH.XD.WD,Export value index (2015 = 100),85.47,20,5e-05,0,0.999925,6.25e-05
+520,NY.GDP.PCAP.KN,GDP per capita (constant LCU),90.12,19.98,0.000225,0,0.9962,0.00251875
+521,FM.LBL.BMNY.ZG,Broad money growth (annual %),80.92,19.97,0,0,0.99815,3e-04
+522,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),90.8,19.96,0,0,0.99725,0.00059375
+523,SH.STA.MMRT,"Maternal mortality ratio (modeled estimate, per 100,000 live births)",86.53,19.95,0.0019,0,0.98975,0.00413125
+524,TM.VAL.MANF.ZS.UN,Manufactures imports (% of merchandise imports),83.2,19.95,0,0,0.990075,0.007275
+525,NV.IND.EMPL.KD,"Industry (including construction), value added per worker (constant 2015 US$)",89,19.9,0,0,0.991375,0.00353125
+526,NY.GDP.FCST.CN,Gross value added at basic prices (GVA) (current LCU),87.04,19.89,0,0,0.9893,0.0051
+527,TX.VAL.MRCH.HI.ZS,Merchandise exports to high-income economies (% of total merchandise exports),90.7,19.89,0.00045,0,0.973125,0.02045625
+528,NY.EXP.CAPM.KN,Exports as a capacity to import (constant LCU),82.06,19.86,0.00375,0,0.980575,0.00474375
+529,NE.DAB.TOTL.KN,Gross national expenditure (constant LCU),80.41,19.83,0.000425,0,0.98835,0.002375
+530,NE.CON.PRVT.KN,Households and NPISHs Final consumption expenditure (constant LCU),81.87,19.82,0.000725,0,0.987575,0.0019375
+531,NE.IMP.GNFS.CN,Imports of goods and services (current LCU),84.93,19.69,0,0,0.9775,0.00713125
+532,SH.DYN.1014,"Probability of dying among adolescents ages 10-14 years (per 1,000)",86.15,19.66,0.0011,0,0.974075,0.006725
+533,EG.EGY.PRIM.PP.KD,Energy intensity level of primary energy (MJ/$2021 PPP GDP),83.77,19.53,0,0,0.9577,0.01895625
+534,NV.IND.MANF.KN,"Manufacturing, value added (constant LCU)",84.71,19.38,0.010225,0,0.89775,0.0509
+535,AG.PRD.FOOD.XD,Food production index (2014-2016 = 100),83.33,19.05,0,0,0.91215,0.04021875
+536,AG.PRD.CROP.XD,Crop production index (2014-2016 = 100),83.63,18.43,0,0,0.8836,0.03805625
+537,NE.EXP.GNFS.KN,Exports of goods and services (constant LCU),82.1,18.36,0.004225,0,0.907375,0.00205
+538,AG.PRD.LVSK.XD,Livestock production index (2014-2016 = 100),83.15,18.08,0,0,0.874175,0.0300625
+539,ER.H2O.FWTL.ZS,"Annual freshwater withdrawals, total (% of internal resources)",82.83,17.89,0,0,0.889125,0.00541875

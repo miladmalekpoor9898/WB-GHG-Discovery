@@ -1,0 +1,101 @@
+Rank,Indicator Code,Indicator Name,DQS,IPS,RS,GDS,Tier
+1,IP.JRN.ARTC.SC,Scientific and technical journal articles,94.06,76.25,91.64,87.22,B
+2,ER.FSH.CAPT.MT,Capture fisheries production (metric tons),98.33,73.29,85.49,86.36,B
+3,AG.PRD.CREL.MT,Cereal production (metric tons),93.16,80.79,82.59,86.19,B
+4,IS.AIR.DPRT,"Air transport, registered carrier departures worldwide",87.39,78.29,93.23,85.67,B
+5,ER.FSH.PROD.MT,Total fisheries production (metric tons),98.55,72.35,83.43,85.6,B
+6,IT.CEL.SETS,Mobile cellular subscriptions,96.03,72.92,83.27,84.75,B
+7,ER.FSH.AQUA.MT,Aquaculture production (metric tons),96.37,66.47,74.38,80.41,B
+8,IS.AIR.GOOD.MT.K1,"Air transport, freight (million ton-km)",85.84,73.33,69.99,77.5,C
+9,AG.LND.FRST.K2,Forest area (sq. km),96.72,68.57,59.14,77.47,C
+10,SP.RUR.TOTL,Rural population,99.25,66.81,55.73,77.02,C
+11,SH.DTH.1519,Number of deaths ages 15-19 years,92.88,56.57,78.93,76.68,C
+12,BM.KLT.DINV.CD.WD,"Foreign direct investment, net outflows (BoP, current US$)",90.33,60.52,74.98,76.06,C
+13,SP.URB.TOTL,Urban population,99.75,70.4,38.83,74.25,C
+14,SH.DTH.NMRT,Number of neonatal deaths,93.85,48.38,79.08,74.24,C
+15,SP.POP.65UP.FE.IN,"Population ages 65 and above, female",99.67,69.86,39.13,74.1,C
+16,SP.POP.65UP.MA.IN,"Population ages 65 and above, male",99.66,69.84,39.16,74.1,C
+17,SP.POP.65UP.TO,"Population ages 65 and above, total",99.71,69.65,39.25,74.07,C
+18,SP.POP.1564.FE.IN,"Population ages 15-64, female",99.75,67.77,40.18,73.66,C
+19,SP.POP.1564.MA.IN,"Population ages 15-64, male",99.75,67.83,39.98,73.64,C
+20,SP.POP.1564.TO,"Population ages 15-64, total",99.76,67.84,39.95,73.64,C
+21,NY.GDS.TOTL.CD,Gross domestic savings (current US$),91.02,62.29,61.15,73.5,C
+22,NY.GDP.FCST.KD,Gross value added at basic prices (GVA) (constant 2015 US$),91.09,70.19,49.77,73.44,C
+23,SP.POP.TOTL,"Population, total",99.76,66.57,40.74,73.39,C
+24,SP.POP.TOTL.FE.IN,"Population, female",99.76,66.37,40.81,73.34,C
+25,SP.POP.TOTL.MA.IN,"Population, male",99.76,66.24,40.89,73.31,C
+26,NV.IND.TOTL.CD,"Industry (including construction), value added (current US$)",95.84,65.98,47.2,73.23,C
+27,NV.SRV.TOTL.CD,"Services, value added (current US$)",95.54,60.77,52.54,72.62,C
+28,NV.AGR.TOTL.KD,"Agriculture, forestry, and fishing, value added (constant 2015 US$)",94.06,68.45,43.36,72.42,C
+29,NY.GDP.FCST.CD,Gross value added at basic prices (GVA) (current US$),93.51,66.35,46.92,72.36,C
+30,SP.POP.0014.TO,"Population ages 0-14, total",99.74,62.02,43.03,72.36,C
+31,SP.POP.0014.FE.IN,"Population ages 0-14, female",99.72,61.93,43.05,72.33,C
+32,BX.KLT.DINV.CD.WD,"Foreign direct investment, net inflows (BoP, current US$)",96.02,54.29,59.49,72.28,C
+33,SP.POP.0014.MA.IN,"Population ages 0-14, male",99.73,60.84,43.47,72.05,C
+34,NV.AGR.TOTL.CD,"Agriculture, forestry, and fishing, value added (current US$)",95.92,62.06,47.8,72.04,C
+35,NY.GDP.MKTP.PP.KD,"GDP, PPP (constant 2021 international $)",96.35,67.19,35.36,70.9,C
+36,NE.GDI.FTOT.KD,Gross fixed capital formation (constant 2015 US$),85.62,65.15,54.74,70.74,C
+37,NY.GNP.MKTP.PP.KD,"GNI, PPP (constant 2021 international $)",82.93,68.4,54.48,70.73,C
+38,NE.CON.PRVT.PP.KD,"Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $)",87.84,67,48.29,70.66,C
+39,NV.IND.MANF.KD,"Manufacturing, value added (constant 2015 US$)",90.15,63.73,49.02,70.62,C
+40,AG.LND.CREL.HA,Land under cereal production (hectares),92.9,73.18,31.3,70.6,C
+41,TX.VAL.MRCH.CD.WT,Merchandise exports (current US$),95.75,57.07,49,70.52,C
+42,NV.IND.TOTL.KD,"Industry (including construction), value added (constant 2015 US$)",93.87,67.69,36.42,70.34,C
+43,NV.IND.MANF.CD,"Manufacturing, value added (current US$)",93.76,66.85,36.41,70,C
+44,NE.CON.PRVT.KD,Households and NPISHs Final consumption expenditure (constant 2015 US$),88.48,59.05,55.64,69.97,D
+45,IT.MLT.MAIN,Fixed telephone subscriptions,95.76,70.08,27.14,69.62,D
+46,NE.CON.GOVT.CD,General government final consumption expenditure (current US$),90.73,59.69,48.75,69.37,D
+47,BM.TRF.PWKR.CD.DT,"Personal remittances, paid (current US$)",94.37,44.5,63.42,69.18,D
+48,NE.CON.PRVT.CD,Households and NPISHs Final consumption expenditure (current US$),91.05,56.85,51.16,69.11,D
+49,NE.EXP.GNFS.KD,Exports of goods and services (constant 2015 US$),87.51,55.77,58.1,69.05,D
+50,NE.GDI.TOTL.KD,Gross capital formation (constant 2015 US$),86.61,63.05,47.96,68.7,D
+51,TM.VAL.MRCH.CD.WT,Merchandise imports (current US$),96.2,50.87,49.56,68.67,D
+52,TX.VAL.MRCH.WL.CD,Merchandise exports by the reporting economy (current US$),97.34,55.78,40.85,68.67,D
+53,IS.AIR.PSGR,"Air transport, passengers carried",87.54,63.11,45.73,68.54,D
+54,NY.GDP.MKTP.KD,GDP (constant 2015 US$),98.02,59.4,33.87,68.47,D
+55,SH.MMR.DTHS,Number of maternal deaths,88.58,39.95,76.18,68.46,D
+56,SL.TLF.TOTL.IN,"Labor force, total",94.65,68.16,26.95,68.45,D
+57,IT.NET.BBND,Fixed broadband subscriptions,89.27,54.5,54.4,68.38,D
+58,NE.IMP.GNFS.KD,Imports of goods and services (constant 2015 US$),87.83,53.22,58.43,68.37,D
+59,NY.GNS.ICTR.CD,Gross savings (current US$),80.67,62.23,57.06,68.31,D
+60,NY.GNP.ATLS.CD,"GNI, Atlas method (current US$)",96.32,53.57,44.1,68.3,D
+61,AG.LND.AGRI.K2,Agricultural land (sq. km),96.11,69.64,21.52,68.2,D
+62,NV.SRV.TOTL.KD,"Services, value added (constant 2015 US$)",93.26,65.3,31.93,68.14,D
+63,NY.GNP.MKTP.KD,GNI (constant 2015 US$),83.5,59.86,54.99,68.1,D
+64,DT.ODA.ODAT.KD,Net official development assistance received (constant 2023 US$),86.03,51.9,61.28,67.9,D
+65,NY.GNP.MKTP.PP.CD,"GNI, PPP (current international $)",95.5,54.9,41.68,67.84,D
+66,SH.DTH.2024,Number of deaths ages 20-24 years,93.19,60.28,36.82,67.58,D
+67,AG.LND.ARBL.HA,Arable land (hectares),86.24,61.59,46.04,67.56,D
+68,DT.ODA.ODAT.CD,Net official development assistance received (current US$),86.02,50.62,61.65,67.54,D
+69,NY.GDP.MKTP.PP.CD,"GDP, PPP (current international $)",96.58,55.27,38.22,67.53,D
+70,NE.GDI.TOTL.CD,Gross capital formation (current US$),90.64,58.39,43.19,67.49,D
+71,NE.CON.TOTL.KD,Final consumption expenditure (constant 2015 US$),88.68,56.19,48.91,67.37,D
+72,NE.DAB.TOTL.KD,Gross national expenditure (constant 2015 US$),86.84,57.6,48.36,66.99,D
+73,SH.DTH.1014,Number of deaths ages 10-14 years,92.19,57.89,39.3,66.96,D
+74,DC.DAC.TOTL.CD,"Net bilateral aid flows from DAC donors, Total (current US$)",86.68,53.14,54.62,66.93,D
+75,TM.VAL.MRCH.WL.CD,Merchandise imports by the reporting economy (current US$),97.33,50.02,41.49,66.81,D
+76,NY.GNP.MKTP.CD,GNI (current US$),96.8,53.62,36.76,66.68,D
+77,FI.RES.XGLD.CD,Total reserves minus gold (current US$),84.41,57.04,50.13,66.26,D
+78,MS.MIL.XPND.CD,Military expenditure (current USD),88.04,52.41,50.65,66.22,D
+79,FI.RES.TOTL.CD,"Total reserves (includes gold, current US$)",84.41,57.43,49.28,66.18,D
+80,SE.PRM.TCHR,"Primary education, teachers",84.57,67.08,35.36,66.15,D
+81,AG.SRF.TOTL.K2,Surface area (sq. km),92.76,67.69,21.26,66.11,D
+82,NY.GDP.MKTP.CD,GDP (current US$),98.59,55.11,29.41,66.08,D
+83,AG.LND.TOTL.K2,Land area (sq. km),92.78,67.12,21.13,65.89,D
+84,DC.DAC.USAL.CD,"Net bilateral aid flows from DAC donors, United States (current US$)",84.67,49.25,56.87,65.32,D
+85,ER.H2O.FWTL.K3,"Annual freshwater withdrawals, total (billion cubic meters)",83.35,58.23,45.71,65.15,D
+86,DT.NFL.UNFP.CD,"Net official flows from UN agencies, UNFPA (current US$)",80.01,52.25,59.32,65.12,D
+87,DC.DAC.FRAL.CD,"Net bilateral aid flows from DAC donors, France (current US$)",83.86,54.6,49.16,64.94,D
+88,SH.DTH.0509,Number of deaths ages 5-9 years,92.34,50.65,39.25,64.48,D
+89,BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",85.42,46.33,55.5,64.26,D
+90,NE.EXP.GNFS.CD,Exports of goods and services (current US$),92.3,52.4,35.74,64.2,D
+91,SE.PRM.ENRL,"Primary education, pupils",89.52,63.02,25.28,64.18,D
+92,NE.IMP.GNFS.CD,Imports of goods and services (current US$),92.45,51.11,36.14,63.9,D
+93,DC.DAC.DEUL.CD,"Net bilateral aid flows from DAC donors, Germany (current US$)",84.24,47.95,53.65,63.89,D
+94,NE.CON.GOVT.KD,General government final consumption expenditure (constant 2015 US$),86.41,59.65,33.14,63.73,D
+95,NE.CON.TOTL.CD,Final consumption expenditure (current US$),91.02,53.27,34.64,63.71,D
+96,DC.DAC.GBRL.CD,"Net bilateral aid flows from DAC donors, United Kingdom (current US$)",81.7,48.29,56.31,63.66,D
+97,NE.GDI.FTOT.CD,Gross fixed capital formation (current US$),89.83,59.02,28.25,63.65,D
+98,NY.TAX.NIND.CD,Taxes less subsidies on products (current US$),85.83,38.25,63.07,63.49,D
+99,BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",92.02,54.85,29.26,63.32,D
+100,SE.SEC.ENRL,"Secondary education, pupils",85.65,66.06,23.4,63.23,D

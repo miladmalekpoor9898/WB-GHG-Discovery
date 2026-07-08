@@ -1,0 +1,586 @@
+Indicator Code,Indicator Name,DQS,IPS,RS,GDS,Tier
+AG.CON.FERT.ZS,Fertilizer consumption (kilograms per hectare of arable land),94.69,21.1,18.42,49.87,F
+AG.LND.AGRI.K2,Agricultural land (sq. km),96.11,69.64,21.52,68.2,D
+AG.LND.AGRI.ZS,Agricultural land (% of land area),90.5,24.68,19.36,49.68,F
+AG.LND.ARBL.HA,Arable land (hectares),86.24,61.59,46.04,67.56,D
+AG.LND.ARBL.HA.PC,Arable land (hectares per person),93.92,20.77,37.82,54.29,E
+AG.LND.ARBL.ZS,Arable land (% of land area),90.85,28.11,9.57,48.57,F
+AG.LND.CREL.HA,Land under cereal production (hectares),92.9,73.18,31.3,70.6,C
+AG.LND.CROP.ZS,Permanent cropland (% of land area),92.69,20.14,35.32,52.95,E
+AG.LND.FRST.K2,Forest area (sq. km),96.72,68.57,59.14,77.47,C
+AG.LND.FRST.ZS,Forest area (% of land area),91.65,22.25,19.95,49.44,F
+AG.LND.TOTL.K2,Land area (sq. km),92.78,67.12,21.13,65.89,D
+AG.PRD.CREL.MT,Cereal production (metric tons),93.16,80.79,82.59,86.19,B
+AG.PRD.CROP.XD,Crop production index (2014-2016 = 100),83.63,18.43,49.6,52.3,E
+AG.PRD.FOOD.XD,Food production index (2014-2016 = 100),83.33,19.05,49.91,52.48,E
+AG.PRD.LVSK.XD,Livestock production index (2014-2016 = 100),83.15,18.08,49.53,51.97,E
+AG.SRF.TOTL.K2,Surface area (sq. km),92.76,67.69,21.26,66.11,D
+AG.YLD.CREL.KG,Cereal yield (kg per hectare),88.3,21.03,31.76,50.62,E
+BG.GSR.NFSV.GD.ZS,Trade in services (% of GDP),89.19,22.39,35.05,52.28,E
+BM.GSR.CMCP.ZS,"Communications, computer, etc. (% of service imports, BoP)",85.94,21.06,23.63,47.65,F
+BM.GSR.FCTY.CD,"Primary income payments (BoP, current US$)",85.4,27.06,23.01,49.38,F
+BM.GSR.GNFS.CD,"Imports of goods and services (BoP, current US$)",85.42,38.19,42.92,58.26,E
+BM.GSR.INSF.ZS,"Insurance and financial services (% of service imports, BoP)",86.98,20.72,20.82,47.25,F
+BM.GSR.MRCH.CD,"Goods imports (BoP, current US$)",85.42,46.33,55.5,64.26,D
+BM.GSR.NFSV.CD,"Service imports (BoP, current US$)",85.42,31.46,40.69,55.35,E
+BM.GSR.TOTL.CD,"Imports of goods, services and primary income (BoP, current US$)",92.87,47.87,30.05,61.42,D
+BM.GSR.TRAN.ZS,"Transport services (% of service imports, BoP)",85.69,20.3,24.8,47.58,F
+BM.GSR.TRVL.ZS,"Travel services (% of service imports, BoP)",86.11,20.43,34.3,50.17,E
+BM.KLT.DINV.CD.WD,"Foreign direct investment, net outflows (BoP, current US$)",90.33,60.52,74.98,76.06,C
+BM.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net outflows (% of GDP)",89.72,22.3,23.48,49.56,F
+BM.TRF.PRVT.CD,"Secondary income, other sectors, payments (BoP, current US$)",84.39,32.36,55.36,58.92,E
+BM.TRF.PWKR.CD.DT,"Personal remittances, paid (current US$)",94.37,44.5,63.42,69.18,D
+BN.CAB.XOKA.CD,"Current account balance (BoP, current US$)",85.08,29.55,14.6,48.02,F
+BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),84.88,20.85,24.91,47.48,F
+BN.FIN.TOTL.CD,"Net financial account (BoP, current US$)",84.98,26.73,14.94,47.08,F
+BN.GSR.FCTY.CD,"Net primary income (BoP, current US$)",85.08,22.06,25.74,48.19,F
+BN.GSR.GNFS.CD,"Net trade in goods and services (BoP, current US$)",85.08,25.53,16.13,47,F
+BN.GSR.MRCH.CD,"Net trade in goods (BoP, current US$)",85.08,38.01,11.21,50.14,E
+BN.KAC.EOMS.CD,"Net errors and omissions (BoP, current US$)",84.96,28.01,48.04,55.8,E
+BN.KLT.DINV.CD,"Foreign direct investment, net (BoP, current US$)",84.76,23.67,17.56,46.58,F
+BN.KLT.PTXL.CD,"Portfolio investment, net (BoP, current US$)",82.25,22.7,13.05,44.11,F
+BN.RES.INCL.CD,"Reserves and related items (BoP, current US$)",84.6,24.31,61.54,57.73,E
+BN.TRF.CURR.CD,"Net secondary income (BoP, current US$)",85.08,22.01,45.7,53.16,E
+BN.TRF.KOGT.CD,"Net capital account (BoP, current US$)",80.69,21.07,14.94,43.39,F
+BX.GSR.CCIS.CD,"ICT service exports (BoP, current US$)",89.54,33.39,17.92,51.98,E
+BX.GSR.CCIS.ZS,"ICT service exports (% of service exports, BoP)",86.13,21.5,34.48,50.6,E
+BX.GSR.CMCP.ZS,"Communications, computer, etc. (% of service exports, BoP)",86.24,21.55,17.19,46.34,F
+BX.GSR.FCTY.CD,"Primary income receipts (BoP, current US$)",85.33,21.82,20.73,46.95,F
+BX.GSR.GNFS.CD,"Exports of goods and services (BoP, current US$)",85.42,35.04,16.41,50.53,E
+BX.GSR.INSF.ZS,"Insurance and financial services (% of service exports, BoP)",87.42,21.47,16.87,46.7,F
+BX.GSR.MRCH.CD,"Goods exports (BoP, current US$)",85.42,43.21,46.34,60.88,D
+BX.GSR.NFSV.CD,"Service exports (BoP, current US$)",85.41,24.69,29.05,50.07,E
+BX.GSR.TOTL.CD,"Exports of goods, services and primary income (BoP, current US$)",92.46,50.09,31.98,62.51,D
+BX.GSR.TRAN.ZS,"Transport services (% of service exports, BoP)",86.26,21.13,29.02,49.15,F
+BX.GSR.TRVL.ZS,"Travel services (% of service exports, BoP)",85.89,21.02,17.38,46.06,F
+BX.KLT.DINV.CD.WD,"Foreign direct investment, net inflows (BoP, current US$)",96.02,54.29,59.49,72.28,C
+BX.KLT.DINV.WD.GD.ZS,"Foreign direct investment, net inflows (% of GDP)",95.7,20.46,38.01,54.94,E
+BX.PEF.TOTL.CD.WD,"Portfolio equity, net inflows (BoP, current US$)",82.48,32.78,53.5,57.84,E
+BX.TRF.CURR.CD,"Secondary income receipts (BoP, current US$)",84.69,28.33,14.12,47.32,F
+BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",92.02,54.85,29.26,63.32,D
+BX.TRF.PWKR.DT.GD.ZS,"Personal remittances, received (% of GDP)",89.69,21.89,31.95,51.52,E
+DC.DAC.CANL.CD,"Net bilateral aid flows from DAC donors, Canada (current US$)",82.58,40.51,61.44,62.57,D
+DC.DAC.CECL.CD,"Net bilateral aid flows from DAC donors, European Union institutions (current US$)",85.53,34.54,13.58,49.7,F
+DC.DAC.DEUL.CD,"Net bilateral aid flows from DAC donors, Germany (current US$)",84.24,47.95,53.65,63.89,D
+DC.DAC.FRAL.CD,"Net bilateral aid flows from DAC donors, France (current US$)",83.86,54.6,49.16,64.94,D
+DC.DAC.GBRL.CD,"Net bilateral aid flows from DAC donors, United Kingdom (current US$)",81.7,48.29,56.31,63.66,D
+DC.DAC.JPNL.CD,"Net bilateral aid flows from DAC donors, Japan (current US$)",85.13,45.18,52.24,62.92,D
+DC.DAC.KORL.CD,"Net bilateral aid flows from DAC donors, Korea, Rep. (current US$)",80.36,34.95,58.03,58.88,E
+DC.DAC.TOTL.CD,"Net bilateral aid flows from DAC donors, Total (current US$)",86.68,53.14,54.62,66.93,D
+DC.DAC.USAL.CD,"Net bilateral aid flows from DAC donors, United States (current US$)",84.67,49.25,56.87,65.32,D
+DT.NFL.UNCF.CD,"Net official flows from UN agencies, UNICEF (current US$)",80.64,45.39,59.29,62.96,D
+DT.NFL.UNDP.CD,"Net official flows from UN agencies, UNDP (current US$)",81.6,33.92,61.91,59.99,E
+DT.NFL.UNFP.CD,"Net official flows from UN agencies, UNFPA (current US$)",80.01,52.25,59.32,65.12,D
+DT.ODA.ALLD.CD,Net official development assistance and official aid received (current US$),86.17,29.09,49.25,56.96,E
+DT.ODA.ALLD.KD,Net official development assistance and official aid received (constant 2023 US$),86.97,29.86,49.18,57.53,E
+DT.ODA.ODAT.CD,Net official development assistance received (current US$),86.02,50.62,61.65,67.54,D
+DT.ODA.ODAT.GI.ZS,Net ODA received (% of gross capital formation),80.22,23.35,34.89,48.98,F
+DT.ODA.ODAT.GN.ZS,Net ODA received (% of GNI),84.18,30.79,27.2,51.25,E
+DT.ODA.ODAT.KD,Net official development assistance received (constant 2023 US$),86.03,51.9,61.28,67.9,D
+DT.ODA.ODAT.MP.ZS,"Net ODA received (% of imports of goods, services and primary income)",80.81,27.97,34.4,50.71,E
+DT.ODA.ODAT.PC.ZS,Net ODA received per capita (current US$),86.23,21.88,17.9,46.63,F
+EG.CFT.ACCS.RU.ZS,"Access to clean fuels and technologies for cooking, rural (% of rural population)",84.84,20.85,38.24,50.79,E
+EG.CFT.ACCS.UR.ZS,"Access to clean fuels and technologies for cooking, urban (% of urban population)",83.63,22.21,36.68,50.4,E
+EG.CFT.ACCS.ZS,Access to clean fuels and technologies for cooking (% of population),84.23,20.86,36.83,50.2,E
+EG.EGY.PRIM.PP.KD,Energy intensity level of primary energy (MJ/$2021 PPP GDP),83.77,19.53,28.99,47.59,F
+EG.ELC.ACCS.RU.ZS,"Access to electricity, rural (% of rural population)",85.1,21.81,40.11,51.7,E
+EG.ELC.ACCS.UR.ZS,"Access to electricity, urban (% of urban population)",85.96,22.93,33.5,50.78,E
+EG.ELC.ACCS.ZS,Access to electricity (% of population),87.17,24.4,38.83,53.12,E
+EG.ELC.COAL.ZS,Electricity production from coal sources (% of total),88.76,35.16,51.83,60.77,D
+EG.ELC.FOSL.ZS,"Electricity production from oil, gas and coal sources (% of total)",89.54,21.17,27.62,50.13,E
+EG.ELC.HYRO.ZS,Electricity production from hydroelectric sources (% of total),91.01,23.11,20.61,49.65,F
+EG.ELC.LOSS.ZS,Electric power transmission and distribution losses (% of output),82.3,21.08,28.18,47.34,F
+EG.ELC.NGAS.ZS,Electricity production from natural gas sources (% of total),89.69,20.21,26.59,49.6,F
+EG.ELC.NUCL.ZS,Electricity production from nuclear sources (% of total),86.88,22.35,12.27,45.64,F
+EG.ELC.PETR.ZS,Electricity production from oil sources (% of total),93.18,20.84,21.33,49.9,F
+EG.ELC.RNEW.ZS,Renewable electricity output (% of total electricity output),88.59,0,0,35.44,F
+EG.ELC.RNWX.KH,"Electricity production from renewable sources, excluding hydroelectric (kWh)",92.34,0,0,36.94,F
+EG.ELC.RNWX.ZS,"Electricity production from renewable sources, excluding hydroelectric (% of total)",93.19,0,0,37.28,F
+EG.FEC.RNEW.ZS,Renewable energy consumption (% of total final energy consumption),85.48,20.28,50,53.79,E
+EG.GDP.PUSE.KO.PP,GDP per unit of energy use (PPP $ per kg of oil equivalent),82.03,20.13,32.18,47.9,F
+EG.GDP.PUSE.KO.PP.KD,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),81.79,21.03,23.99,46.07,F
+EG.IMP.CONS.ZS,"Energy imports, net (% of energy use)",84.58,25.59,13.24,46.1,F
+EG.USE.COMM.CL.ZS,Alternative and nuclear energy (% of total energy use),82.38,21.59,10.64,43.17,F
+EG.USE.COMM.GD.PP.KD,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",81.45,21.02,21.9,45.41,F
+EG.USE.CRNW.ZS,Combustible renewables and waste (% of total energy),84.04,21.44,13.4,44.47,F
+EG.USE.ELEC.KH.PC,Electric power consumption (kWh per capita),85.1,20.62,19.46,46.12,F
+EG.USE.PCAP.KG.OE,Energy use (kg of oil equivalent per capita),85.31,20.26,44.31,52.29,E
+EN.ATM.PM25.MC.M3,"PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",86.06,0,0,34.42,F
+EN.POP.DNST,Population density (people per sq. km of land area),98.76,20.06,38.37,56.12,E
+EN.URB.LCTY.UR.ZS,Population in the largest city (% of urban population),82.52,27.42,18.51,47.23,F
+ER.FSH.AQUA.MT,Aquaculture production (metric tons),96.37,66.47,74.38,80.41,B
+ER.FSH.CAPT.MT,Capture fisheries production (metric tons),98.33,73.29,85.49,86.36,B
+ER.FSH.PROD.MT,Total fisheries production (metric tons),98.55,72.35,83.43,85.6,B
+ER.GDP.FWTL.M3.KD,"Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)",90.6,20.39,30.14,50.91,E
+ER.H2O.FWTL.K3,"Annual freshwater withdrawals, total (billion cubic meters)",83.35,58.23,45.71,65.15,D
+ER.H2O.FWTL.ZS,"Annual freshwater withdrawals, total (% of internal resources)",82.83,17.89,47.76,51.33,E
+ER.H2O.INTR.K3,"Renewable internal freshwater resources, total (billion cubic meters)",84.19,55.45,6.66,54.75,E
+ER.H2O.INTR.PC,Renewable internal freshwater resources per capita (cubic meters),92.1,22.28,34.83,53.35,E
+FB.CBK.BRCH.P5,"Commercial bank branches (per 100,000 adults)",81.81,20.51,30.62,47.56,F
+FD.AST.PRVT.GD.ZS,Domestic credit to private sector by banks (% of GDP),87.49,22.29,20.33,47.88,F
+FI.RES.TOTL.CD,"Total reserves (includes gold, current US$)",84.41,57.43,49.28,66.18,D
+FI.RES.TOTL.MO,Total reserves in months of imports,85.67,26.64,20.94,48.83,F
+FI.RES.XGLD.CD,Total reserves minus gold (current US$),84.41,57.04,50.13,66.26,D
+FM.AST.CGOV.ZG.M3,Claims on central government (annual growth as % of broad money),80.54,20.05,19.93,44.22,F
+FM.AST.DOMS.CN,Net domestic credit (current LCU),83.5,20.03,21.93,45.89,F
+FM.AST.NFRG.CN,Net foreign assets (current LCU),83.76,25.63,36.29,51.55,E
+FM.AST.PRVT.GD.ZS,Monetary Sector credit to private sector (% GDP),86.7,23.91,20.76,48.24,F
+FM.AST.PRVT.ZG.M3,Claims on private sector (annual growth as % of broad money),80.18,40.11,22.85,51.82,E
+FM.LBL.BMNY.CN,Broad money (current LCU),81.01,40.02,16.34,50.5,E
+FM.LBL.BMNY.GD.ZS,Broad money (% of GDP),87.97,22.65,15.83,47.07,F
+FM.LBL.BMNY.ZG,Broad money growth (annual %),80.92,19.97,29.61,46.76,F
+FP.CPI.TOTL,Consumer price index (2010 = 100),85.44,40,21.94,53.66,E
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",85.93,20.03,26.72,48.06,F
+FS.AST.CGOV.GD.ZS,"Claims on central government, etc. (% GDP)",91.55,24.59,30.06,52.74,E
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),84.77,25.43,69.26,60.12,D
+IP.JRN.ARTC.SC,Scientific and technical journal articles,94.06,76.25,91.64,87.22,B
+IS.AIR.DPRT,"Air transport, registered carrier departures worldwide",87.39,78.29,93.23,85.67,B
+IS.AIR.GOOD.MT.K1,"Air transport, freight (million ton-km)",85.84,73.33,69.99,77.5,C
+IS.AIR.PSGR,"Air transport, passengers carried",87.54,63.11,45.73,68.54,D
+IT.CEL.SETS,Mobile cellular subscriptions,96.03,72.92,83.27,84.75,B
+IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),90.8,19.96,40.55,53.44,E
+IT.MLT.MAIN,Fixed telephone subscriptions,95.76,70.08,27.14,69.62,D
+IT.MLT.MAIN.P2,Fixed telephone subscriptions (per 100 people),92.71,20.4,31.63,52.13,E
+IT.NET.BBND,Fixed broadband subscriptions,89.27,54.5,54.4,68.38,D
+IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),86.65,20.49,33.55,50.22,E
+IT.NET.SECR.P6,Secure Internet servers (per 1 million people),80.44,20.03,18.01,43.69,F
+IT.NET.USER.ZS,Individuals using the Internet (% of population),86,20.05,32.62,49.57,F
+MS.MIL.TOTL.P1,"Armed forces personnel, total",80.94,0,0,32.38,F
+MS.MIL.TOTL.TF.ZS,Armed forces personnel (% of total labor force),81.84,0,0,32.74,F
+MS.MIL.XPND.CD,Military expenditure (current USD),88.04,52.41,50.65,66.22,D
+MS.MIL.XPND.CN,Military expenditure (current LCU),80.37,20,16.14,43.18,F
+MS.MIL.XPND.GD.ZS,Military expenditure (% of GDP),82.78,21.87,20.88,45.99,F
+MS.MIL.XPND.ZS,Military expenditure (% of general government expenditure),80.72,21.99,23.3,45.81,F
+NE.CON.GOVT.CD,General government final consumption expenditure (current US$),90.73,59.69,48.75,69.37,D
+NE.CON.GOVT.CN,General government final consumption expenditure (current LCU),83.72,20.09,18.66,45.18,F
+NE.CON.GOVT.KD,General government final consumption expenditure (constant 2015 US$),86.41,59.65,33.14,63.73,D
+NE.CON.GOVT.KD.ZG,General government final consumption expenditure (annual % growth),86.45,20.08,26.53,48.24,F
+NE.CON.GOVT.KN,General government final consumption expenditure (constant LCU),81.32,20.71,10.65,42.44,F
+NE.CON.GOVT.ZS,General government final consumption expenditure (% of GDP),84.81,22.57,28.13,48.86,F
+NE.CON.PCAP.PP.CD,"Households and NPISHs Final consumption expenditure per capita, PPP (current international $)",84.32,20.03,45.69,52.16,E
+NE.CON.PCAP.PP.KD,"Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $)",83.23,20.22,29.19,47.67,F
+NE.CON.PRVT.CD,Households and NPISHs Final consumption expenditure (current US$),91.05,56.85,51.16,69.11,D
+NE.CON.PRVT.CN,Households and NPISHs Final consumption expenditure (current LCU),84.04,20.05,18.71,45.31,F
+NE.CON.PRVT.CN.AD,Households and NPISHs final consumption expenditure: linked series (current LCU),83.74,20.05,21.34,45.85,F
+NE.CON.PRVT.KD,Households and NPISHs Final consumption expenditure (constant 2015 US$),88.48,59.05,55.64,69.97,D
+NE.CON.PRVT.KD.ZG,Households and NPISHs Final consumption expenditure (annual % growth),88.52,20.29,17.15,46.8,F
+NE.CON.PRVT.KN,Households and NPISHs Final consumption expenditure (constant LCU),81.87,19.82,17.95,44.17,F
+NE.CON.PRVT.PC.KD,Households and NPISHs Final consumption expenditure per capita (constant 2015 US$),85.4,20.46,33.14,49.61,F
+NE.CON.PRVT.PC.KD.ZG,Households and NPISHs Final consumption expenditure per capita growth (annual %),88.07,20.57,31.22,50.23,E
+NE.CON.PRVT.PP.CD,"Households and NPISHs Final consumption expenditure, PPP (current international $)",88.67,50.94,28.63,60.45,D
+NE.CON.PRVT.PP.KD,"Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $)",87.84,67,48.29,70.66,C
+NE.CON.PRVT.ZS,Households and NPISHs final consumption expenditure (% of GDP),84.13,21.67,40.83,51.44,E
+NE.CON.TOTL.CD,Final consumption expenditure (current US$),91.02,53.27,34.64,63.71,D
+NE.CON.TOTL.CN,Final consumption expenditure (current LCU),83.96,20,23.9,46.56,F
+NE.CON.TOTL.KD,Final consumption expenditure (constant 2015 US$),88.68,56.19,48.91,67.37,D
+NE.CON.TOTL.KD.ZG,Final consumption expenditure (annual % growth),88.66,20.25,20.32,47.63,F
+NE.CON.TOTL.KN,Final consumption expenditure (constant LCU),81.93,20.11,36.53,48.94,F
+NE.DAB.DEFL.ZS,Gross national expenditure deflator (base year varies by country),80.02,40,23.42,51.86,E
+NE.DAB.TOTL.CD,Gross national expenditure (current US$),90.45,52.48,34.18,63.09,D
+NE.DAB.TOTL.CN,Gross national expenditure (current LCU),83.37,20.11,21.83,45.84,F
+NE.DAB.TOTL.KD,Gross national expenditure (constant 2015 US$),86.84,57.6,48.36,66.99,D
+NE.DAB.TOTL.KN,Gross national expenditure (constant LCU),80.41,19.83,27.74,46.04,F
+NE.EXP.GNFS.CD,Exports of goods and services (current US$),92.3,52.4,35.74,64.2,D
+NE.EXP.GNFS.CN,Exports of goods and services (current LCU),84.92,20.58,24.44,47.28,F
+NE.EXP.GNFS.KD,Exports of goods and services (constant 2015 US$),87.51,55.77,58.1,69.05,D
+NE.EXP.GNFS.KD.ZG,Exports of goods and services (annual % growth),87.49,20.24,17,46.33,F
+NE.EXP.GNFS.KN,Exports of goods and services (constant LCU),82.1,18.36,14.93,43,F
+NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),87.32,22.21,42.8,53.4,E
+NE.GDI.FTOT.CD,Gross fixed capital formation (current US$),89.83,59.02,28.25,63.65,D
+NE.GDI.FTOT.CN,Gross fixed capital formation (current LCU),82.79,20.13,24.91,46.39,F
+NE.GDI.FTOT.KD,Gross fixed capital formation (constant 2015 US$),85.62,65.15,54.74,70.74,C
+NE.GDI.FTOT.KD.ZG,Gross fixed capital formation (annual % growth),85.63,20.7,16.62,45.65,F
+NE.GDI.FTOT.KN,Gross fixed capital formation (constant LCU),80.59,21.76,42.14,50.39,E
+NE.GDI.FTOT.ZS,Gross fixed capital formation (% of GDP),83.12,22.79,53.34,54.56,E
+NE.GDI.STKB.CD,Changes in inventories (current US$),81.44,48.24,51.8,62.41,D
+NE.GDI.STKB.CN,Changes in inventories (current LCU),81.35,21.02,16.76,44.09,F
+NE.GDI.TOTL.CD,Gross capital formation (current US$),90.64,58.39,43.19,67.49,D
+NE.GDI.TOTL.CN,Gross capital formation (current LCU),83.58,20.62,23.59,46.55,F
+NE.GDI.TOTL.KD,Gross capital formation (constant 2015 US$),86.61,63.05,47.96,68.7,D
+NE.GDI.TOTL.KD.ZG,Gross capital formation (annual % growth),86.56,21.6,15.12,45.96,F
+NE.GDI.TOTL.KN,Gross capital formation (constant LCU),80.46,20.34,31.35,47.14,F
+NE.GDI.TOTL.ZS,Gross capital formation (% of GDP),83.96,22.75,34.81,50.25,E
+NE.IMP.GNFS.CD,Imports of goods and services (current US$),92.45,51.11,36.14,63.9,D
+NE.IMP.GNFS.CN,Imports of goods and services (current LCU),84.93,19.69,20.39,45.96,F
+NE.IMP.GNFS.KD,Imports of goods and services (constant 2015 US$),87.83,53.22,58.43,68.37,D
+NE.IMP.GNFS.KD.ZG,Imports of goods and services (annual % growth),87.83,20.5,14.28,45.88,F
+NE.IMP.GNFS.KN,Imports of goods and services (constant LCU),82.1,20.1,14.57,43.52,F
+NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),87.02,22.78,27.43,49.64,F
+NE.RSB.GNFS.CD,External balance on goods and services (current US$),84.91,30.68,13.16,47.99,F
+NE.RSB.GNFS.CN,External balance on goods and services (current LCU),84.92,20.59,16.45,45.29,F
+NE.RSB.GNFS.ZS,External balance on goods and services (% of GDP),92.34,27.56,32.62,54.74,E
+NE.TRD.GNFS.ZS,Trade (% of GDP),86.32,22.22,28.12,49.34,F
+NV.AGR.EMPL.KD,"Agriculture, forestry, and fishing, value added per worker (constant 2015 US$)",89.74,20.03,32.09,50.93,E
+NV.AGR.TOTL.CD,"Agriculture, forestry, and fishing, value added (current US$)",95.92,62.06,47.8,72.04,C
+NV.AGR.TOTL.CN,"Agriculture, forestry, and fishing, value added (current LCU)",87.89,20.05,16.64,46.33,F
+NV.AGR.TOTL.KD,"Agriculture, forestry, and fishing, value added (constant 2015 US$)",94.06,68.45,43.36,72.42,C
+NV.AGR.TOTL.KD.ZG,"Agriculture, forestry, and fishing, value added (annual % growth)",94.02,22.32,22.31,51,E
+NV.AGR.TOTL.KN,"Agriculture, forestry, and fishing, value added (constant LCU)",86.4,20.05,25.48,47.95,F
+NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing, value added (% of GDP)",91.7,20.86,32.5,52.11,E
+NV.IND.EMPL.KD,"Industry (including construction), value added per worker (constant 2015 US$)",89,19.9,41.37,52.91,E
+NV.IND.MANF.CD,"Manufacturing, value added (current US$)",93.76,66.85,36.41,70,C
+NV.IND.MANF.CN,"Manufacturing, value added (current LCU)",86.41,20.41,18.05,46.22,F
+NV.IND.MANF.KD,"Manufacturing, value added (constant 2015 US$)",90.15,63.73,49.02,70.62,C
+NV.IND.MANF.KD.ZG,"Manufacturing, value added (annual % growth)",90.04,20.19,13.7,46.51,F
+NV.IND.MANF.KN,"Manufacturing, value added (constant LCU)",84.71,19.38,30.68,48.34,F
+NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",88.01,25.64,34.87,52.9,E
+NV.IND.TOTL.CD,"Industry (including construction), value added (current US$)",95.84,65.98,47.2,73.23,C
+NV.IND.TOTL.CN,"Industry (including construction), value added (current LCU)",87.99,20.06,15.6,46.12,F
+NV.IND.TOTL.KD,"Industry (including construction), value added (constant 2015 US$)",93.87,67.69,36.42,70.34,C
+NV.IND.TOTL.KD.ZG,"Industry (including construction), value added (annual % growth)",93.8,20.69,21.91,50.24,E
+NV.IND.TOTL.KN,"Industry (including construction), value added (constant LCU)",86.53,20.7,27.78,48.8,F
+NV.IND.TOTL.ZS,"Industry (including construction), value added (% of GDP)",89.63,22.56,34.68,52.42,E
+NV.SRV.EMPL.KD,"Services, value added per worker (constant 2015 US$)",88.07,20.02,43.57,53.13,E
+NV.SRV.TOTL.CD,"Services, value added (current US$)",95.54,60.77,52.54,72.62,C
+NV.SRV.TOTL.CN,"Services, value added (current LCU)",87.68,20.08,19.1,46.88,F
+NV.SRV.TOTL.KD,"Services, value added (constant 2015 US$)",93.26,65.3,31.93,68.14,D
+NV.SRV.TOTL.KD.ZG,"Services, value added (annual % growth)",90.86,20.37,14.76,47.16,F
+NV.SRV.TOTL.KN,"Services, value added (constant LCU)",86.17,20.77,33.84,50.2,E
+NV.SRV.TOTL.ZS,"Services, value added (% of GDP)",88.45,20.37,26.44,49.12,F
+NY.ADJ.AEDU.CD,Adjusted savings: education expenditure (current US$),84,0,0,33.6,F
+NY.ADJ.AEDU.GN.ZS,Adjusted savings: education expenditure (% of GNI),84.4,0,0,33.76,F
+NY.ADJ.DCO2.CD,Adjusted savings: carbon dioxide damage (current US$),86.99,0,0,34.8,F
+NY.ADJ.DCO2.GN.ZS,Adjusted savings: carbon dioxide damage (% of GNI),88.42,0,0,35.37,F
+NY.ADJ.DFOR.GN.ZS,Adjusted savings: net forest depletion (% of GNI),85.76,0,0,34.3,F
+NY.ADJ.DKAP.CD,Adjusted savings: consumption of fixed capital (current US$),86.18,0,0,34.47,F
+NY.ADJ.DKAP.GN.ZS,Adjusted savings: consumption of fixed capital (% of GNI),86.03,0,0,34.41,F
+NY.ADJ.DMIN.CD,Adjusted savings: mineral depletion (current US$),82.93,0,0,33.17,F
+NY.ADJ.DMIN.GN.ZS,Adjusted savings: mineral depletion (% of GNI),88.59,0,0,35.44,F
+NY.ADJ.DNGY.CD,Adjusted savings: energy depletion (current US$),82.72,0,0,33.09,F
+NY.ADJ.DNGY.GN.ZS,Adjusted savings: energy depletion (% of GNI),88.73,0,0,35.49,F
+NY.ADJ.DPEM.CD,Adjusted savings: particulate emission damage (current US$),82.17,0,0,32.87,F
+NY.ADJ.DPEM.GN.ZS,Adjusted savings: particulate emission damage (% of GNI),85.64,0,0,34.26,F
+NY.ADJ.DRES.GN.ZS,Adjusted savings: natural resources depletion (% of GNI),87.65,0,0,35.06,F
+NY.ADJ.NNAT.GN.ZS,Adjusted savings: net national savings (% of GNI),81.62,0,0,32.65,F
+NY.ADJ.NNTY.CD,Adjusted net national income (current US$),89.4,0,0,35.76,F
+NY.ADJ.NNTY.KD,Adjusted net national income (constant 2015 US$),81.37,0,0,32.55,F
+NY.ADJ.NNTY.KD.ZG,Adjusted net national income (annual % growth),81.16,0,0,32.46,F
+NY.ADJ.NNTY.PC.CD,Adjusted net national income per capita (current US$),87.28,0,0,34.91,F
+NY.ADJ.NNTY.PC.KD.ZG,Adjusted net national income per capita (annual % growth),81.2,0,0,32.48,F
+NY.ADJ.SVNX.GN.ZS,"Adjusted net savings, excluding particulate emission damage (% of GNI)",80.33,0,0,32.13,F
+NY.EXP.CAPM.KN,Exports as a capacity to import (constant LCU),82.06,19.86,19.14,44.56,F
+NY.GDP.COAL.RT.ZS,Coal rents (% of GDP),86.12,0,0,34.45,F
+NY.GDP.DEFL.KD.ZG,"Inflation, GDP deflator (annual %)",97.28,20.38,33.36,54.39,E
+NY.GDP.DEFL.KD.ZG.AD,"Inflation, GDP deflator: linked series (annual %)",89.96,20.01,26.32,49.57,F
+NY.GDP.DEFL.ZS,GDP deflator (base year varies by country),89.79,40,21.42,55.27,E
+NY.GDP.DEFL.ZS.AD,GDP deflator: linked series (base year varies by country),89.77,20,27.32,49.74,F
+NY.GDP.FCST.CD,Gross value added at basic prices (GVA) (current US$),93.51,66.35,46.92,72.36,C
+NY.GDP.FCST.CN,Gross value added at basic prices (GVA) (current LCU),87.04,19.89,20.57,46.92,F
+NY.GDP.FCST.KD,Gross value added at basic prices (GVA) (constant 2015 US$),91.09,70.19,49.77,73.44,C
+NY.GDP.FCST.KN,Gross value added at basic prices (GVA) (constant LCU),85.52,21.07,31.28,49.4,F
+NY.GDP.FRST.RT.ZS,Forest rents (% of GDP),93.33,0,0,37.33,F
+NY.GDP.MINR.RT.ZS,Mineral rents (% of GDP),90.06,0,0,36.02,F
+NY.GDP.MKTP.CD,GDP (current US$),98.59,55.11,29.41,66.08,D
+NY.GDP.MKTP.CN,GDP (current LCU),90.51,20.62,23.87,49.39,F
+NY.GDP.MKTP.CN.AD,GDP: linked series (current LCU),90.05,20.61,23.87,49.2,F
+NY.GDP.MKTP.KD,GDP (constant 2015 US$),98.02,59.4,33.87,68.47,D
+NY.GDP.MKTP.KD.ZG,GDP growth (annual %),96.56,20.24,19.04,50.47,E
+NY.GDP.MKTP.KN,GDP (constant LCU),90.1,20.02,31.34,50.88,E
+NY.GDP.MKTP.PP.CD,"GDP, PPP (current international $)",96.58,55.27,38.22,67.53,D
+NY.GDP.MKTP.PP.KD,"GDP, PPP (constant 2021 international $)",96.35,67.19,35.36,70.9,C
+NY.GDP.NGAS.RT.ZS,Natural gas rents (% of GDP),87.57,0,0,35.03,F
+NY.GDP.PCAP.CD,GDP per capita (current US$),96.92,20.18,39.16,55.62,E
+NY.GDP.PCAP.CN,GDP per capita (current LCU),90.53,20.11,23.7,49.18,F
+NY.GDP.PCAP.KD,GDP per capita (constant 2015 US$),95.97,20.18,44.83,56.66,E
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),98.09,22.42,17.01,51.34,E
+NY.GDP.PCAP.KN,GDP per capita (constant LCU),90.12,19.98,24.07,49.06,F
+NY.GDP.PCAP.PP.CD,"GDP per capita, PPP (current international $)",93.13,20.12,44.57,55.44,E
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (constant 2021 international $)",92.64,20.07,40.69,54.25,E
+NY.GDP.PETR.RT.ZS,Oil rents (% of GDP),88.55,0,0,35.42,F
+NY.GDP.TOTL.RT.ZS,Total natural resources rents (% of GDP),91.42,0,0,36.57,F
+NY.GDS.TOTL.CD,Gross domestic savings (current US$),91.02,62.29,61.15,73.5,C
+NY.GDS.TOTL.CN,Gross domestic savings (current LCU),83.95,20.7,7.96,42.82,F
+NY.GDS.TOTL.ZS,Gross domestic savings (% of GDP),86.46,25.72,59.24,58.4,E
+NY.GDY.TOTL.KN,Gross domestic income (constant LCU),82.06,20.3,34.81,48.63,F
+NY.GNP.ATLS.CD,"GNI, Atlas method (current US$)",96.32,53.57,44.1,68.3,D
+NY.GNP.MKTP.CD,GNI (current US$),96.8,53.62,36.76,66.68,D
+NY.GNP.MKTP.CN,GNI (current LCU),88.93,20.58,22.9,48.5,F
+NY.GNP.MKTP.CN.AD,GNI: linked series (current LCU),88.37,20.6,21.9,48.03,F
+NY.GNP.MKTP.KD,GNI (constant 2015 US$),83.5,59.86,54.99,68.1,D
+NY.GNP.MKTP.KD.ZG,GNI growth (annual %),82.78,20.9,15.31,44.25,F
+NY.GNP.MKTP.PP.CD,"GNI, PPP (current international $)",95.5,54.9,41.68,67.84,D
+NY.GNP.MKTP.PP.KD,"GNI, PPP (constant 2021 international $)",82.93,68.4,54.48,70.73,C
+NY.GNP.PCAP.CD,"GNI per capita, Atlas method (current US$)",90.64,20.14,40.96,53.55,E
+NY.GNP.PCAP.CN,GNI per capita (current LCU),88.93,20.05,24.19,48.64,F
+NY.GNP.PCAP.KD,GNI per capita (constant 2015 US$),80.73,20.24,15.93,43.36,F
+NY.GNP.PCAP.KD.ZG,GNI per capita growth (annual %),83.18,20.63,14.66,44.16,F
+NY.GNP.PCAP.PP.CD,"GNI per capita, PPP (current international $)",89.31,20.06,41.71,53.17,E
+NY.GNS.ICTR.CD,Gross savings (current US$),80.67,62.23,57.06,68.31,D
+NY.GNS.ICTR.CN,Gross savings (current LCU),80.67,20.17,18.86,44.04,F
+NY.GNS.ICTR.GN.ZS,Gross savings (% of GNI),81.2,23.16,36.11,49.61,F
+NY.GNS.ICTR.ZS,Gross savings (% of GDP),81.3,23.57,38.61,50.42,E
+NY.GSR.NFCY.CD,Net primary income (Net income from abroad) (current US$),88.19,21.58,20.72,48.01,F
+NY.GSR.NFCY.CN,Net primary income (Net income from abroad) (current LCU),88.17,20.04,25.18,48.58,F
+NY.TAX.NIND.CD,Taxes less subsidies on products (current US$),85.83,38.25,63.07,63.49,D
+NY.TAX.NIND.CN,Taxes less subsidies on products (current LCU),85.85,20,13.53,44.72,F
+NY.TAX.NIND.KN,Taxes less subsidies on products (constant LCU),83.89,21.7,37.54,50.54,E
+NY.TRF.NCTR.CD,Net secondary income (Net current transfers from abroad) (current US$),86.68,21.56,40.12,52.25,E
+NY.TRF.NCTR.CN,Net secondary income (Net current transfers from abroad) (current LCU),86.67,21.06,35.27,50.86,E
+NY.TTF.GNFS.KN,Terms of trade adjustment (constant LCU),81.6,20.27,34.53,48.37,F
+PA.NUS.ATLS,DEC alternative conversion factor (LCU per US$),87.95,20.46,41.84,52.8,E
+PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",87.04,20.23,34.08,50.42,E
+PA.NUS.GDP.PLI,Price level index (GDP),82.52,21.87,34.48,49.28,F
+PA.NUS.PPP,"PPP conversion factor, GDP (LCU per international $)",88.61,22.58,38.41,52.95,E
+PA.NUS.PRVT.PLI,Price level index (Households and NPISHs Final consumption expenditure),80.65,22.26,30.27,47.62,F
+PA.NUS.PRVT.PP,"PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",86.87,21.03,33.66,50.52,E
+SE.PRM.DURS,"Primary education, duration (years)",82.48,20.46,32.95,48.39,F
+SE.PRM.ENRL,"Primary education, pupils",89.52,63.02,25.28,64.18,D
+SE.PRM.ENRR,"School enrollment, primary (% gross)",81.39,20.51,37.7,49.16,F
+SE.PRM.ENRR.FE,"School enrollment, primary, female (% gross)",81.27,20.35,43.69,50.55,E
+SE.PRM.ENRR.MA,"School enrollment, primary, male (% gross)",81.19,20.81,21.75,45.2,F
+SE.PRM.TCHR,"Primary education, teachers",84.57,67.08,35.36,66.15,D
+SE.SEC.DURS,"Secondary education, duration (years)",82,21.35,39.7,50.2,E
+SE.SEC.ENRL,"Secondary education, pupils",85.65,66.06,23.4,63.23,D
+SG.GEN.PARL.ZS,Proportion of seats held by women in national parliaments (%),82.78,20.4,18.83,44.96,F
+SH.ALC.PCAP.LI,"Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age)",80.09,0,0,32.04,F
+SH.ALC.PCAP.MA.LI,"Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age)",80.78,0,0,32.31,F
+SH.ANM.ALLW.ZS,Prevalence of anemia among women of reproductive age (% of women ages 15-49),83.64,22.26,25.8,47.7,F
+SH.ANM.NPRG.ZS,Prevalence of anemia among non-pregnant women (% of women ages 15-49),83.65,21.7,29.78,48.5,F
+SH.DTH.0509,Number of deaths ages 5-9 years,92.34,50.65,39.25,64.48,D
+SH.DTH.1014,Number of deaths ages 10-14 years,92.19,57.89,39.3,66.96,D
+SH.DTH.1519,Number of deaths ages 15-19 years,92.88,56.57,78.93,76.68,C
+SH.DTH.2024,Number of deaths ages 20-24 years,93.19,60.28,36.82,67.58,D
+SH.DTH.IMRT,Number of infant deaths,94.21,43.39,38.63,62.53,D
+SH.DTH.MORT,Number of under-five deaths,94.38,42.11,37.03,61.75,D
+SH.DTH.NMRT,Number of neonatal deaths,93.85,48.38,79.08,74.24,C
+SH.DYN.0509,"Probability of dying among children ages 5-9 years (per 1,000)",87.37,20.72,31.6,50.1,E
+SH.DYN.1014,"Probability of dying among adolescents ages 10-14 years (per 1,000)",86.15,19.66,32.11,49.37,F
+SH.DYN.1519,"Probability of dying among adolescents ages 15-19 years (per 1,000)",85.56,20.36,29.75,48.79,F
+SH.DYN.2024,"Probability of dying among youth ages 20-24 years (per 1,000)",86.24,22.64,21.09,47.69,F
+SH.DYN.AIDS.FE.ZS,Women's share of population ages 15+ living with HIV (%),81.26,21.04,24.88,46.09,F
+SH.DYN.MORT,"Mortality rate, under-5 (per 1,000 live births)",87.25,20.08,30.84,49.64,F
+SH.DYN.MORT.FE,"Mortality rate, under-5, female (per 1,000 live births)",87.28,20.01,46.15,53.45,E
+SH.DYN.MORT.MA,"Mortality rate, under-5, male (per 1,000 live births)",87.27,20.02,35.68,50.84,E
+SH.DYN.NMRT,"Mortality rate, neonatal (per 1,000 live births)",85.18,40,28.92,55.3,E
+SH.H2O.BASW.RU.ZS,"People using at least basic drinking water services, rural (% of rural population)",83.77,20.22,28.9,47.81,F
+SH.H2O.BASW.UR.ZS,"People using at least basic drinking water services, urban (% of urban population)",84.77,20.72,27.15,47.95,F
+SH.H2O.BASW.ZS,People using at least basic drinking water services (% of population),90.32,20.25,34.15,51.75,E
+SH.IMM.IDPT,"Immunization, DPT (% of children ages 12-23 months)",81.93,25.17,28.49,48.7,F
+SH.IMM.MEAS,"Immunization, measles (% of children ages 12-23 months)",81.96,24.55,27.04,48.14,F
+SH.MMR.DTHS,Number of maternal deaths,88.58,39.95,76.18,68.46,D
+SH.MMR.RISK,Lifetime risk of maternal death (1 in: rate varies by country),91.43,20.21,31.86,51.61,E
+SH.MMR.RISK.ZS,Lifetime risk of maternal death (%),94.71,20.13,36.9,54.15,E
+SH.PRG.ANEM,Prevalence of anemia among pregnant women (%),83.28,21.57,29.04,48.12,F
+SH.STA.BASS.RU.ZS,"People using at least basic sanitation services, rural (% of rural population)",84.4,20.07,15.77,44.73,F
+SH.STA.BASS.UR.ZS,"People using at least basic sanitation services, urban (% of urban population)",85.28,20.55,16.44,45.41,F
+SH.STA.BASS.ZS,People using at least basic sanitation services (% of population),91.21,20.15,17.7,47.96,F
+SH.STA.MMRT,"Maternal mortality ratio (modeled estimate, per 100,000 live births)",86.53,19.95,22.09,47.12,F
+SH.STA.ODFC.RU.ZS,"People practicing open defecation, rural (% of rural population)",85.34,20.03,40.84,51.36,E
+SH.STA.ODFC.UR.ZS,"People practicing open defecation, urban (% of urban population)",89.52,20.12,31.49,50.72,E
+SH.STA.ODFC.ZS,People practicing open defecation (% of population),92.79,20.11,45.82,55.61,E
+SH.STA.POIS.P5,"Mortality rate attributed to unintentional poisoning (per 100,000 population)",81.85,0,0,32.74,F
+SH.STA.POIS.P5.FE,"Mortality rate attributed to unintentional poisoning, female (per 100,000 female population)",81.4,0,0,32.56,F
+SH.STA.POIS.P5.MA,"Mortality rate attributed to unintentional poisoning, male (per 100,000 male population)",82.55,0,0,33.02,F
+SH.STA.SUIC.FE.P5,"Suicide mortality rate, female (per 100,000 female population)",81.3,0,0,32.52,F
+SH.STA.SUIC.MA.P5,"Suicide mortality rate, male (per 100,000 male population)",83.36,0,0,33.34,F
+SH.STA.SUIC.P5,"Suicide mortality rate (per 100,000 population)",82.45,0,0,32.98,F
+SH.TBS.INCD,"Incidence of tuberculosis (per 100,000 people)",84.04,20.8,34.06,49.41,F
+SH.XPD.CHEX.GD.ZS,Current health expenditure (% of GDP),88.92,20.2,35.89,51.61,E
+SH.XPD.CHEX.PC.CD,Current health expenditure per capita (current US$),94.34,20.18,39.78,54.74,E
+SH.XPD.CHEX.PP.CD,"Current health expenditure per capita, PPP (current international $)",92.62,20.2,40.8,54.32,E
+SH.XPD.EHEX.CH.ZS,External health expenditure (% of current health expenditure),86.74,25.08,27.23,50.28,E
+SH.XPD.EHEX.PC.CD,External health expenditure per capita (current US$),88.57,20.3,31,50.28,E
+SH.XPD.EHEX.PP.CD,"External health expenditure per capita, PPP (current international $)",88.59,20.35,21.08,47.83,F
+SH.XPD.GHED.CH.ZS,Domestic general government health expenditure (% of current health expenditure),88.77,21.4,23.3,48.82,F
+SH.XPD.GHED.GD.ZS,Domestic general government health expenditure (% of GDP),89.95,20.07,31.37,50.85,E
+SH.XPD.GHED.GE.ZS,Domestic general government health expenditure (% of general government expenditure),83.63,20.51,14.87,44.35,F
+SH.XPD.GHED.PC.CD,Domestic general government health expenditure per capita (current US$),94.75,20.23,41.95,55.47,E
+SH.XPD.GHED.PP.CD,"Domestic general government health expenditure per capita, PPP (current international $)",93.24,20.27,39.97,54.38,E
+SH.XPD.OOPC.CH.ZS,Out-of-pocket expenditure (% of current health expenditure),89.29,20.28,38.37,52.41,E
+SH.XPD.OOPC.PC.CD,Out-of-pocket expenditure per capita (current US$),92.97,20.39,38.92,54.05,E
+SH.XPD.OOPC.PP.CD,"Out-of-pocket expenditure per capita, PPP (current international $)",91.26,20.49,15.82,47.63,F
+SH.XPD.PVTD.CH.ZS,Domestic private health expenditure (% of current health expenditure),88.86,21.68,24.65,49.29,F
+SH.XPD.PVTD.PC.CD,Domestic private health expenditure per capita (current US$),95.06,20.36,40.9,55.38,E
+SH.XPD.PVTD.PP.CD,"Domestic private health expenditure per capita, PPP (current international $)",92.88,20.1,32.93,52.42,E
+SH_UHC_SCI,UHC service coverage index,82.25,21.06,24.46,46.39,F
+SL.AGR.EMPL.FE.ZS,"Employment in agriculture, female (% of female employment) (modeled ILO estimate)",90.39,20.95,20.94,48.72,F
+SL.AGR.EMPL.MA.ZS,"Employment in agriculture, male (% of male employment) (modeled ILO estimate)",89.68,20.19,19.52,47.82,F
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),89.91,20.55,33.29,51.48,E
+SL.EMP.1524.SP.FE.ZS,"Employment to population ratio, ages 15-24, female (%) (modeled ILO estimate)",88.42,20.37,35.6,51.4,E
+SL.EMP.1524.SP.MA.ZS,"Employment to population ratio, ages 15-24, male (%) (modeled ILO estimate)",87.74,21.08,26.77,49.17,F
+SL.EMP.1524.SP.ZS,"Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate)",87.93,20.59,32.88,50.6,E
+SL.EMP.MPYR.FE.ZS,"Employers, female (% of female employment) (modeled ILO estimate)",90.51,20.87,35.82,52.46,E
+SL.EMP.MPYR.MA.ZS,"Employers, male (% of male employment) (modeled ILO estimate)",89.48,22.5,24.39,49.76,F
+SL.EMP.MPYR.ZS,"Employers, total (% of total employment) (modeled ILO estimate)",89.61,21.63,29.15,50.7,E
+SL.EMP.SELF.FE.ZS,"Self-employed, female (% of female employment) (modeled ILO estimate)",89.45,21.14,22.86,48.89,F
+SL.EMP.SELF.MA.ZS,"Self-employed, male (% of male employment) (modeled ILO estimate)",88.85,20.91,26.82,49.56,F
+SL.EMP.SELF.ZS,"Self-employed, total (% of total employment) (modeled ILO estimate)",89.1,21.26,22.32,48.66,F
+SL.EMP.TOTL.SP.FE.ZS,"Employment to population ratio, 15+, female (%) (modeled ILO estimate)",87.72,20.4,28.8,49.43,F
+SL.EMP.TOTL.SP.MA.ZS,"Employment to population ratio, 15+, male (%) (modeled ILO estimate)",86.94,20.79,30.21,49.61,F
+SL.EMP.TOTL.SP.ZS,"Employment to population ratio, 15+, total (%) (modeled ILO estimate)",87.13,20.58,30.75,49.74,F
+SL.EMP.VULN.FE.ZS,"Vulnerable employment, female (% of female employment) (modeled ILO estimate)",89.58,21.39,27.17,50.11,E
+SL.EMP.VULN.MA.ZS,"Vulnerable employment, male (% of male employment) (modeled ILO estimate)",89.16,20.94,32.38,51.09,E
+SL.EMP.VULN.ZS,"Vulnerable employment, total (% of total employment) (modeled ILO estimate)",89.35,21.4,26.29,49.8,F
+SL.EMP.WORK.FE.ZS,"Wage and salaried workers, female (% of female employment) (modeled ILO estimate)",88.85,21.21,22.74,48.65,F
+SL.EMP.WORK.MA.ZS,"Wage and salaried workers, male (% of male employment) (modeled ILO estimate)",88.26,20.89,26.82,49.32,F
+SL.EMP.WORK.ZS,"Wage and salaried workers, total (% of total employment) (modeled ILO estimate)",88.49,21.26,22.25,48.4,F
+SL.FAM.WORK.FE.ZS,"Contributing family workers, female (% of female employment) (modeled ILO estimate)",90.92,20.46,40.91,53.76,E
+SL.FAM.WORK.MA.ZS,"Contributing family workers, male (% of male employment) (modeled ILO estimate)",91.23,21.02,31.25,51.66,E
+SL.FAM.WORK.ZS,"Contributing family workers, total (% of total employment) (modeled ILO estimate)",90.94,20.56,39.19,53.37,E
+SL.GDP.PCAP.EM.KD,GDP per person employed (constant 2021 PPP $),88.56,20.08,46.73,54.13,E
+SL.IND.EMPL.FE.ZS,"Employment in industry, female (% of female employment) (modeled ILO estimate)",88.86,26.59,17.55,49.24,F
+SL.IND.EMPL.MA.ZS,"Employment in industry, male (% of male employment) (modeled ILO estimate)",88.19,20.84,21.31,47.9,F
+SL.IND.EMPL.ZS,Employment in industry (% of total employment) (modeled ILO estimate),88.21,22.23,41.4,53.41,E
+SL.SRV.EMPL.FE.ZS,"Employment in services, female (% of female employment) (modeled ILO estimate)",88.29,20.76,31.18,50.38,E
+SL.SRV.EMPL.MA.ZS,"Employment in services, male (% of male employment) (modeled ILO estimate)",87.93,20.82,32.17,50.5,E
+SL.SRV.EMPL.ZS,Employment in services (% of total employment) (modeled ILO estimate),88.04,20.63,35.12,51.22,E
+SL.TLF.ACTI.1524.FE.ZS,"Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)",88.06,20.14,27.63,49.18,F
+SL.TLF.ACTI.1524.MA.ZS,"Labor force participation rate for ages 15-24, male (%) (modeled ILO estimate)",87.47,21.14,23.57,48.28,F
+SL.TLF.ACTI.1524.ZS,"Labor force participation rate for ages 15-24, total (%) (modeled ILO estimate)",87.58,20.61,27.19,49.04,F
+SL.TLF.ACTI.FE.ZS,"Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate)",87.65,20.35,33.01,50.44,E
+SL.TLF.ACTI.MA.ZS,"Labor force participation rate, male (% of male population ages 15-64) (modeled ILO estimate)",86.64,21.49,27.68,49.1,F
+SL.TLF.ACTI.ZS,"Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)",87,20.45,31.85,49.92,F
+SL.TLF.CACT.FE.ZS,"Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",87.58,20.27,28.36,49.22,F
+SL.TLF.CACT.FM.ZS,Ratio of female to male labor force participation rate (%) (modeled ILO estimate),87.77,20.81,40.15,52.43,E
+SL.TLF.CACT.MA.ZS,"Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)",86.76,20.38,38.37,51.43,E
+SL.TLF.CACT.ZS,"Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)",86.96,20.44,32.04,49.95,F
+SL.TLF.TOTL.FE.ZS,"Labor force, female (% of total labor force)",87.54,22.49,19.93,47.87,F
+SL.TLF.TOTL.IN,"Labor force, total",94.65,68.16,26.95,68.45,D
+SL.UEM.1524.FE.ZS,"Unemployment, youth female (% of female labor force ages 15-24) (modeled ILO estimate)",89.25,21.85,23.74,49.28,F
+SL.UEM.1524.MA.ZS,"Unemployment, youth male (% of male labor force ages 15-24) (modeled ILO estimate)",89.02,21.76,23.59,49.12,F
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",89.01,21.6,25.23,49.47,F
+SL.UEM.NEET.FE.ME.ZS,"Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate)",80.16,20.13,20.61,44.26,F
+SL.UEM.TOTL.FE.ZS,"Unemployment, female (% of female labor force) (modeled ILO estimate)",89.03,20.53,23.9,48.77,F
+SL.UEM.TOTL.MA.ZS,"Unemployment, male (% of male labor force) (modeled ILO estimate)",88.57,20.32,31.73,50.47,E
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",88.58,20.46,28.25,49.66,F
+SM.POP.ASYS.EA,Asylum-seekers by country or territory of asylum,86.88,34.32,0,46.76,F
+SM.POP.ASYS.EO,Asylum-seekers by country or territory of origin,91.37,21.04,20.57,49.05,F
+SM.POP.NETM,Net migration,99.15,31.66,14.54,54.38,E
+SM.POP.RHCR.EA,Refugees under the mandate of the UNHCR by country or territory of asylum,88.81,41,47.64,61.78,D
+SM.POP.RHCR.EO,Refugees under the mandate of the UNHCR by country or territory of origin,91.83,30.52,43.23,58.22,E
+SP.ADO.TFRT,"Adolescent fertility rate (births per 1,000 women ages 15-19)",94.86,20.25,32.94,53.27,E
+SP.DYN.AMRT.FE,"Mortality rate, adult, female (per 1,000 female adults)",94.31,20.8,29.4,52.35,E
+SP.DYN.AMRT.MA,"Mortality rate, adult, male (per 1,000 male adults)",93.58,20.86,28.48,51.85,E
+SP.DYN.CBRT.IN,"Birth rate, crude (per 1,000 people)",92,20.42,27.92,50.93,E
+SP.DYN.CDRT.IN,"Death rate, crude (per 1,000 people)",90.97,20.97,33.95,52.22,E
+SP.DYN.IMRT.FE.IN,"Mortality rate, infant, female (per 1,000 live births)",86.18,39.98,31.79,56.41,E
+SP.DYN.IMRT.IN,"Mortality rate, infant (per 1,000 live births)",86.23,39.99,39.65,58.4,E
+SP.DYN.IMRT.MA.IN,"Mortality rate, infant, male (per 1,000 live births)",86.28,20.03,44.39,52.62,E
+SP.DYN.LE00.FE.IN,"Life expectancy at birth, female (years)",90.67,23.43,38.57,54.11,E
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",91.81,20.39,28.88,51.08,E
+SP.DYN.LE00.MA.IN,"Life expectancy at birth, male (years)",90.73,20.97,31.57,51.52,E
+SP.DYN.TFRT.IN,"Fertility rate, total (births per woman)",90.81,20.35,25.51,49.82,F
+SP.DYN.TO65.FE.ZS,"Survival to age 65, female (% of cohort)",92.51,20.46,40.41,54.27,E
+SP.DYN.TO65.MA.ZS,"Survival to age 65, male (% of cohort)",92.64,21.06,30.52,52.06,E
+SP.POP.0004.FE.5Y,"Population ages 00-04, female (% of female population)",93.57,20.31,30.71,52.21,E
+SP.POP.0004.MA.5Y,"Population ages 00-04, male (% of male population)",93.52,20.35,27.66,51.45,E
+SP.POP.0014.FE.IN,"Population ages 0-14, female",99.72,61.93,43.05,72.33,C
+SP.POP.0014.FE.ZS,"Population ages 0-14, female (% of female population)",93.28,20.73,26.76,51.26,E
+SP.POP.0014.MA.IN,"Population ages 0-14, male",99.73,60.84,43.47,72.05,C
+SP.POP.0014.MA.ZS,"Population ages 0-14, male (% of male population)",93.23,20.76,31.93,52.54,E
+SP.POP.0014.TO,"Population ages 0-14, total",99.74,62.02,43.03,72.36,C
+SP.POP.0014.TO.ZS,Population ages 0-14 (% of total population),93.25,20.91,34.53,53.25,E
+SP.POP.0509.FE.5Y,"Population ages 05-09, female (% of female population)",93.27,20.37,27.4,51.29,E
+SP.POP.0509.MA.5Y,"Population ages 05-09, male (% of male population)",93.22,20.62,41.4,54.86,E
+SP.POP.1014.FE.5Y,"Population ages 10-14, female (% of female population)",93.04,20.73,38.49,54.09,E
+SP.POP.1014.MA.5Y,"Population ages 10-14, male (% of male population)",92.99,20.72,40.4,54.55,E
+SP.POP.1519.FE.5Y,"Population ages 15-19, female (% of female population)",92.82,20.37,31.8,52.21,E
+SP.POP.1519.MA.5Y,"Population ages 15-19, male (% of male population)",92.76,20.43,39.6,54.15,E
+SP.POP.1564.FE.IN,"Population ages 15-64, female",99.75,67.77,40.18,73.66,C
+SP.POP.1564.FE.ZS,"Population ages 15-64, female (% of female population)",92.17,20.68,28.35,51.19,E
+SP.POP.1564.MA.IN,"Population ages 15-64, male",99.75,67.83,39.98,73.64,C
+SP.POP.1564.MA.ZS,"Population ages 15-64, male (% of male population)",92.26,20.12,24.47,50.06,E
+SP.POP.1564.TO,"Population ages 15-64, total",99.76,67.84,39.95,73.64,C
+SP.POP.1564.TO.ZS,Population ages 15-64 (% of total population),92.21,21.3,25.84,50.8,E
+SP.POP.2024.FE.5Y,"Population ages 20-24, female (% of female population)",92.58,20.36,38.74,53.84,E
+SP.POP.2024.MA.5Y,"Population ages 20-24, male (% of male population)",92.51,20.31,39.5,53.99,E
+SP.POP.2529.FE.5Y,"Population ages 25-29, female (% of female population)",92.43,20.26,35.65,52.98,E
+SP.POP.2529.MA.5Y,"Population ages 25-29, male (% of male population)",92.53,20.05,33.18,52.32,E
+SP.POP.3034.FE.5Y,"Population ages 30-34, female (% of female population)",92.43,20.58,39.6,54.07,E
+SP.POP.3034.MA.5Y,"Population ages 30-34, male (% of male population)",92.6,20.44,44.57,55.34,E
+SP.POP.3539.FE.5Y,"Population ages 35-39, female (% of female population)",92.55,20.11,33.95,52.55,E
+SP.POP.3539.MA.5Y,"Population ages 35-39, male (% of male population)",92.67,20.21,42.1,54.67,E
+SP.POP.4044.FE.5Y,"Population ages 40-44, female (% of female population)",92.69,25.85,35.99,55.12,E
+SP.POP.4044.MA.5Y,"Population ages 40-44, male (% of male population)",92.83,20.62,48.4,56.45,E
+SP.POP.4549.FE.5Y,"Population ages 45-49, female (% of female population)",92.92,20.43,30.19,51.87,E
+SP.POP.4549.MA.5Y,"Population ages 45-49, male (% of male population)",93.03,20.37,31.15,52.13,E
+SP.POP.5054.FE.5Y,"Population ages 50-54, female (% of female population)",93.2,20.52,29.29,51.78,E
+SP.POP.5054.MA.5Y,"Population ages 50-54, male (% of male population)",93.29,20.34,26.69,51.11,E
+SP.POP.5559.FE.5Y,"Population ages 55-59, female (% of female population)",93.49,20.28,23.68,50.41,E
+SP.POP.5559.MA.5Y,"Population ages 55-59, male (% of male population)",93.6,20.33,25.53,50.94,E
+SP.POP.6064.FE.5Y,"Population ages 60-64, female (% of female population)",93.78,20.54,40.74,54.89,E
+SP.POP.6064.MA.5Y,"Population ages 60-64, male (% of male population)",93.87,20.73,30.6,52.45,E
+SP.POP.6569.FE.5Y,"Population ages 65-69, female (% of female population)",94.07,20.41,28.73,51.95,E
+SP.POP.6569.MA.5Y,"Population ages 65-69, male (% of male population)",94.14,20.3,30.49,52.38,E
+SP.POP.65UP.FE.IN,"Population ages 65 and above, female",99.67,69.86,39.13,74.1,C
+SP.POP.65UP.FE.ZS,"Population ages 65 and above, female (% of female population)",94.64,20.71,36.53,54.24,E
+SP.POP.65UP.MA.IN,"Population ages 65 and above, male",99.66,69.84,39.16,74.1,C
+SP.POP.65UP.MA.ZS,"Population ages 65 and above, male (% of male population)",94.59,20.33,31.62,52.86,E
+SP.POP.65UP.TO,"Population ages 65 and above, total",99.71,69.65,39.25,74.07,C
+SP.POP.65UP.TO.ZS,Population ages 65 and above (% of total population),94.62,20.46,41.27,55.33,E
+SP.POP.7074.FE.5Y,"Population ages 70-74, female (% of female population)",94.41,20.4,27.07,51.67,E
+SP.POP.7074.MA.5Y,"Population ages 70-74, male (% of male population)",94.46,20.46,41.44,55.3,E
+SP.POP.7579.FE.5Y,"Population ages 75-79, female (% of female population)",94.81,20.82,45.95,56.7,E
+SP.POP.7579.MA.5Y,"Population ages 75-79, male (% of male population)",94.84,21.01,41.56,55.68,E
+SP.POP.80UP.FE.5Y,"Population ages 80 and above, female (% of female population)",95.83,20.67,39.49,55.44,E
+SP.POP.80UP.MA.5Y,"Population ages 80 and above, male (% of male population)",95.96,20.32,39.96,55.49,E
+SP.POP.BRTH.MF,Sex ratio at birth (male births per female births),85.56,26.34,31.48,51.31,E
+SP.POP.DPND,Age dependency ratio (% of working-age population),92.97,20.76,31.88,52.42,E
+SP.POP.DPND.OL,"Age dependency ratio, old (% of working-age population)",94.51,20.58,37.98,54.5,E
+SP.POP.DPND.YG,"Age dependency ratio, young (% of working-age population)",93.66,20.82,40.51,54.88,E
+SP.POP.GROW,Population growth (annual %),96.35,20.83,27.73,52.76,E
+SP.POP.TOTL,"Population, total",99.76,66.57,40.74,73.39,C
+SP.POP.TOTL.FE.IN,"Population, female",99.76,66.37,40.81,73.34,C
+SP.POP.TOTL.FE.ZS,"Population, female (% of total population)",92,20.06,35.58,52.72,E
+SP.POP.TOTL.MA.IN,"Population, male",99.76,66.24,40.89,73.31,C
+SP.POP.TOTL.MA.ZS,"Population, male (% of total population)",92,20.05,35.58,52.71,E
+SP.RUR.TOTL,Rural population,99.25,66.81,55.73,77.02,C
+SP.RUR.TOTL.ZG,Rural population growth (annual %),97.84,21.16,21.11,51.82,E
+SP.RUR.TOTL.ZS,Rural population (% of total population),93.45,20.32,21.93,49.97,F
+SP.URB.GROW,Urban population growth (annual %),95.77,20.67,14.99,49.29,F
+SP.URB.TOTL,Urban population,99.75,70.4,38.83,74.25,C
+SP.URB.TOTL.IN.ZS,Urban population (% of total population),93.02,20.31,19.36,49.16,F
+ST.INT.ARVL,"International tourism, number of arrivals",86.46,0,0,34.58,F
+ST.INT.RCPT.CD,"International tourism, receipts (current US$)",81.78,0,0,32.71,F
+ST.INT.TVLR.CD,"International tourism, receipts for travel items (current US$)",85.35,0,0,34.14,F
+ST.INT.TVLX.CD,"International tourism, expenditures for travel items (current US$)",84.77,0,0,33.91,F
+ST.INT.XPND.CD,"International tourism, expenditures (current US$)",80.99,0,0,32.4,F
+TG.VAL.TOTL.GD.ZS,Merchandise trade (% of GDP),91.21,21.54,34.27,52.59,E
+TM.VAL.AGRI.ZS.UN,Agricultural raw materials imports (% of merchandise imports),85.71,21.73,28.8,49.09,F
+TM.VAL.FOOD.ZS.UN,Food imports (% of merchandise imports),84.63,21.21,20.57,46.42,F
+TM.VAL.FUEL.ZS.UN,Fuel imports (% of merchandise imports),84.59,20.1,19.82,45.83,F
+TM.VAL.INSF.ZS.WT,Insurance and financial services (% of commercial service imports),86.9,20.93,20.61,47.24,F
+TM.VAL.MANF.ZS.UN,Manufactures imports (% of merchandise imports),83.2,19.95,41.02,50.52,E
+TM.VAL.MMTL.ZS.UN,Ores and metals imports (% of merchandise imports),86.01,33.81,52.17,59.28,E
+TM.VAL.MRCH.AL.ZS,Merchandise imports from economies in the Arab World (% of total merchandise imports),92.96,21.81,30.18,52.36,E
+TM.VAL.MRCH.CD.WT,Merchandise imports (current US$),96.2,50.87,49.56,68.67,D
+TM.VAL.MRCH.HI.ZS,Merchandise imports from high-income economies (% of total merchandise imports),90.54,20.47,28.97,50.62,E
+TM.VAL.MRCH.OR.ZS,Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports),92.12,20.17,16.21,47.96,F
+TM.VAL.MRCH.R1.ZS,Merchandise imports from low- and middle-income economies in East Asia & Pacific (% of total merchandise imports),92.29,20.53,16,48.1,F
+TM.VAL.MRCH.R2.ZS,Merchandise imports from low- and middle-income economies in Europe & Central Asia (% of total merchandise imports),94.89,21.18,16.05,49.38,F
+TM.VAL.MRCH.R3.ZS,Merchandise imports from low- and middle-income economies in Latin America & the Caribbean (% of total merchandise imports),94.67,26.25,21.1,52.33,E
+TM.VAL.MRCH.R4.ZS,Merchandise imports from low- and middle-income economies in Middle East & North Africa (% of total merchandise imports),93.22,21.95,23.08,50.74,E
+TM.VAL.MRCH.R5.ZS,Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports),96.63,21.57,35.75,55.14,E
+TM.VAL.MRCH.R6.ZS,Merchandise imports from low- and middle-income economies in Sub-Saharan Africa (% of total merchandise imports),96.21,24.77,27.8,54.1,E
+TM.VAL.MRCH.RS.ZS,"Merchandise imports by the reporting economy, residual (% of total merchandise imports)",94.57,22.38,28.24,52.72,E
+TM.VAL.MRCH.WL.CD,Merchandise imports by the reporting economy (current US$),97.33,50.02,41.49,66.81,D
+TM.VAL.MRCH.WR.ZS,Merchandise imports from low- and middle-income economies within region (% of total merchandise imports),92.45,20.25,39.63,53.98,E
+TM.VAL.OTHR.ZS.WT,"Computer, communications and other services (% of commercial service imports)",85.96,20.85,22.68,47.35,F
+TM.VAL.SERV.CD.WT,Commercial service imports (current US$),92.83,46.92,29.97,61.05,D
+TM.VAL.TRAN.ZS.WT,Transport services (% of commercial service imports),85.67,21.09,38.71,51.33,E
+TM.VAL.TRVL.ZS.WT,Travel services (% of commercial service imports),86.08,20.58,37.1,50.91,E
+TX.QTY.MRCH.XD.WD,Export volume index (2015 = 100),85.08,40.01,28.12,55.07,E
+TX.VAL.AGRI.ZS.UN,Agricultural raw materials exports (% of merchandise exports),89.86,20.9,29.93,50.74,E
+TX.VAL.FOOD.ZS.UN,Food exports (% of merchandise exports),86.56,23.02,20.21,47.73,F
+TX.VAL.FUEL.ZS.UN,Fuel exports (% of merchandise exports),86.18,22.92,27.93,49.48,F
+TX.VAL.INSF.ZS.WT,Insurance and financial services (% of commercial service exports),87.61,20.8,20.08,47.34,F
+TX.VAL.MANF.ZS.UN,Manufactures exports (% of merchandise exports),84.81,26.54,61.22,58.52,E
+TX.VAL.MMTL.ZS.UN,Ores and metals exports (% of merchandise exports),88.41,22.3,22.85,48.88,F
+TX.VAL.MRCH.AL.ZS,Merchandise exports to economies in the Arab World (% of total merchandise exports),95.13,22.94,26.98,52.83,E
+TX.VAL.MRCH.CD.WT,Merchandise exports (current US$),95.75,57.07,49,70.52,C
+TX.VAL.MRCH.HI.ZS,Merchandise exports to high-income economies (% of total merchandise exports),90.7,19.89,40.73,53.42,E
+TX.VAL.MRCH.OR.ZS,Merchandise exports to low- and middle-income economies outside region (% of total merchandise exports),92.88,20.54,33.3,52.67,E
+TX.VAL.MRCH.R1.ZS,Merchandise exports to low- and middle-income economies in East Asia & Pacific (% of total merchandise exports),94.18,21.56,17.98,49.71,F
+TX.VAL.MRCH.R2.ZS,Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports),93.72,21.86,26.59,51.79,E
+TX.VAL.MRCH.R3.ZS,Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports),94.87,28.35,19.29,52.69,E
+TX.VAL.MRCH.R4.ZS,Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports),93.62,23.63,22.06,51.23,E
+TX.VAL.MRCH.R5.ZS,Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports),94.97,21.49,34.04,54.02,E
+TX.VAL.MRCH.R6.ZS,Merchandise exports to low- and middle-income economies in Sub-Saharan Africa (% of total merchandise exports),95.63,22.34,32.92,54.3,E
+TX.VAL.MRCH.RS.ZS,"Merchandise exports by the reporting economy, residual (% of total merchandise exports)",93.72,21.97,36.93,54.41,E
+TX.VAL.MRCH.WL.CD,Merchandise exports by the reporting economy (current US$),97.34,55.78,40.85,68.67,D
+TX.VAL.MRCH.WR.ZS,Merchandise exports to low- and middle-income economies within region (% of total merchandise exports),92.71,20.87,26.4,50.99,E
+TX.VAL.MRCH.XD.WD,Export value index (2015 = 100),85.47,20,28.54,48.32,F
+TX.VAL.OTHR.ZS.WT,"Computer, communications and other services (% of commercial service exports)",86.37,24.03,13.98,46.45,F
+TX.VAL.SERV.CD.WT,Commercial service exports (current US$),92.58,43.18,28.57,59.29,E
+TX.VAL.TRAN.ZS.WT,Transport services (% of commercial service exports),86.27,20.99,28.45,48.97,F
+TX.VAL.TRVL.ZS.WT,Travel services (% of commercial service exports),85.86,21.18,20.49,46.88,F

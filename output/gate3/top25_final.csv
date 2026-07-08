@@ -1,0 +1,26 @@
+Rank,Indicator Code,Indicator Name,DQS,IPS,RS,GDS,Tier
+1,IP.JRN.ARTC.SC,Scientific and technical journal articles,94.06,76.25,91.64,87.22,B
+2,ER.FSH.CAPT.MT,Capture fisheries production (metric tons),98.33,73.29,85.49,86.36,B
+3,AG.PRD.CREL.MT,Cereal production (metric tons),93.16,80.79,82.59,86.19,B
+4,IS.AIR.DPRT,"Air transport, registered carrier departures worldwide",87.39,78.29,93.23,85.67,B
+5,ER.FSH.PROD.MT,Total fisheries production (metric tons),98.55,72.35,83.43,85.6,B
+6,IT.CEL.SETS,Mobile cellular subscriptions,96.03,72.92,83.27,84.75,B
+7,ER.FSH.AQUA.MT,Aquaculture production (metric tons),96.37,66.47,74.38,80.41,B
+8,IS.AIR.GOOD.MT.K1,"Air transport, freight (million ton-km)",85.84,73.33,69.99,77.5,C
+9,AG.LND.FRST.K2,Forest area (sq. km),96.72,68.57,59.14,77.47,C
+10,SP.RUR.TOTL,Rural population,99.25,66.81,55.73,77.02,C
+11,SH.DTH.1519,Number of deaths ages 15-19 years,92.88,56.57,78.93,76.68,C
+12,BM.KLT.DINV.CD.WD,"Foreign direct investment, net outflows (BoP, current US$)",90.33,60.52,74.98,76.06,C
+13,SP.URB.TOTL,Urban population,99.75,70.4,38.83,74.25,C
+14,SH.DTH.NMRT,Number of neonatal deaths,93.85,48.38,79.08,74.24,C
+15,SP.POP.65UP.FE.IN,"Population ages 65 and above, female",99.67,69.86,39.13,74.1,C
+16,SP.POP.65UP.MA.IN,"Population ages 65 and above, male",99.66,69.84,39.16,74.1,C
+17,SP.POP.65UP.TO,"Population ages 65 and above, total",99.71,69.65,39.25,74.07,C
+18,SP.POP.1564.FE.IN,"Population ages 15-64, female",99.75,67.77,40.18,73.66,C
+19,SP.POP.1564.MA.IN,"Population ages 15-64, male",99.75,67.83,39.98,73.64,C
+20,SP.POP.1564.TO,"Population ages 15-64, total",99.76,67.84,39.95,73.64,C
+21,NY.GDS.TOTL.CD,Gross domestic savings (current US$),91.02,62.29,61.15,73.5,C
+22,NY.GDP.FCST.KD,Gross value added at basic prices (GVA) (constant 2015 US$),91.09,70.19,49.77,73.44,C
+23,SP.POP.TOTL,"Population, total",99.76,66.57,40.74,73.39,C
+24,SP.POP.TOTL.FE.IN,"Population, female",99.76,66.37,40.81,73.34,C
+25,SP.POP.TOTL.MA.IN,"Population, male",99.76,66.24,40.89,73.31,C

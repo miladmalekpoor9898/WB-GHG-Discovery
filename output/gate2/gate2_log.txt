@@ -1,0 +1,10 @@
+=========================================
+GIAF v2.0 - Gate 2 - Stage 2.1
+Load & Validate Candidates
+=========================================
+Timestamp        : 2026-07-08 00:23:32.71087
+Gate1 indicators : 812
+PASS candidates  : 625
+Target code      : EN.GHG.ALL.MT.CE.AR5
+Target verified  : TRUE
+=========================================

@@ -1,0 +1,51 @@
+Rank,Indicator Code,Indicator Name,DQS,IPS,RS,GDS,Tier
+1,IP.JRN.ARTC.SC,Scientific and technical journal articles,94.06,76.25,91.64,87.22,B
+2,ER.FSH.CAPT.MT,Capture fisheries production (metric tons),98.33,73.29,85.49,86.36,B
+3,AG.PRD.CREL.MT,Cereal production (metric tons),93.16,80.79,82.59,86.19,B
+4,IS.AIR.DPRT,"Air transport, registered carrier departures worldwide",87.39,78.29,93.23,85.67,B
+5,ER.FSH.PROD.MT,Total fisheries production (metric tons),98.55,72.35,83.43,85.6,B
+6,IT.CEL.SETS,Mobile cellular subscriptions,96.03,72.92,83.27,84.75,B
+7,ER.FSH.AQUA.MT,Aquaculture production (metric tons),96.37,66.47,74.38,80.41,B
+8,IS.AIR.GOOD.MT.K1,"Air transport, freight (million ton-km)",85.84,73.33,69.99,77.5,C
+9,AG.LND.FRST.K2,Forest area (sq. km),96.72,68.57,59.14,77.47,C
+10,SP.RUR.TOTL,Rural population,99.25,66.81,55.73,77.02,C
+11,SH.DTH.1519,Number of deaths ages 15-19 years,92.88,56.57,78.93,76.68,C
+12,BM.KLT.DINV.CD.WD,"Foreign direct investment, net outflows (BoP, current US$)",90.33,60.52,74.98,76.06,C
+13,SP.URB.TOTL,Urban population,99.75,70.4,38.83,74.25,C
+14,SH.DTH.NMRT,Number of neonatal deaths,93.85,48.38,79.08,74.24,C
+15,SP.POP.65UP.FE.IN,"Population ages 65 and above, female",99.67,69.86,39.13,74.1,C
+16,SP.POP.65UP.MA.IN,"Population ages 65 and above, male",99.66,69.84,39.16,74.1,C
+17,SP.POP.65UP.TO,"Population ages 65 and above, total",99.71,69.65,39.25,74.07,C
+18,SP.POP.1564.FE.IN,"Population ages 15-64, female",99.75,67.77,40.18,73.66,C
+19,SP.POP.1564.MA.IN,"Population ages 15-64, male",99.75,67.83,39.98,73.64,C
+20,SP.POP.1564.TO,"Population ages 15-64, total",99.76,67.84,39.95,73.64,C
+21,NY.GDS.TOTL.CD,Gross domestic savings (current US$),91.02,62.29,61.15,73.5,C
+22,NY.GDP.FCST.KD,Gross value added at basic prices (GVA) (constant 2015 US$),91.09,70.19,49.77,73.44,C
+23,SP.POP.TOTL,"Population, total",99.76,66.57,40.74,73.39,C
+24,SP.POP.TOTL.FE.IN,"Population, female",99.76,66.37,40.81,73.34,C
+25,SP.POP.TOTL.MA.IN,"Population, male",99.76,66.24,40.89,73.31,C
+26,NV.IND.TOTL.CD,"Industry (including construction), value added (current US$)",95.84,65.98,47.2,73.23,C
+27,NV.SRV.TOTL.CD,"Services, value added (current US$)",95.54,60.77,52.54,72.62,C
+28,NV.AGR.TOTL.KD,"Agriculture, forestry, and fishing, value added (constant 2015 US$)",94.06,68.45,43.36,72.42,C
+29,NY.GDP.FCST.CD,Gross value added at basic prices (GVA) (current US$),93.51,66.35,46.92,72.36,C
+30,SP.POP.0014.TO,"Population ages 0-14, total",99.74,62.02,43.03,72.36,C
+31,SP.POP.0014.FE.IN,"Population ages 0-14, female",99.72,61.93,43.05,72.33,C
+32,BX.KLT.DINV.CD.WD,"Foreign direct investment, net inflows (BoP, current US$)",96.02,54.29,59.49,72.28,C
+33,SP.POP.0014.MA.IN,"Population ages 0-14, male",99.73,60.84,43.47,72.05,C
+34,NV.AGR.TOTL.CD,"Agriculture, forestry, and fishing, value added (current US$)",95.92,62.06,47.8,72.04,C
+35,NY.GDP.MKTP.PP.KD,"GDP, PPP (constant 2021 international $)",96.35,67.19,35.36,70.9,C
+36,NE.GDI.FTOT.KD,Gross fixed capital formation (constant 2015 US$),85.62,65.15,54.74,70.74,C
+37,NY.GNP.MKTP.PP.KD,"GNI, PPP (constant 2021 international $)",82.93,68.4,54.48,70.73,C
+38,NE.CON.PRVT.PP.KD,"Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $)",87.84,67,48.29,70.66,C
+39,NV.IND.MANF.KD,"Manufacturing, value added (constant 2015 US$)",90.15,63.73,49.02,70.62,C
+40,AG.LND.CREL.HA,Land under cereal production (hectares),92.9,73.18,31.3,70.6,C
+41,TX.VAL.MRCH.CD.WT,Merchandise exports (current US$),95.75,57.07,49,70.52,C
+42,NV.IND.TOTL.KD,"Industry (including construction), value added (constant 2015 US$)",93.87,67.69,36.42,70.34,C
+43,NV.IND.MANF.CD,"Manufacturing, value added (current US$)",93.76,66.85,36.41,70,C
+44,NE.CON.PRVT.KD,Households and NPISHs Final consumption expenditure (constant 2015 US$),88.48,59.05,55.64,69.97,D
+45,IT.MLT.MAIN,Fixed telephone subscriptions,95.76,70.08,27.14,69.62,D
+46,NE.CON.GOVT.CD,General government final consumption expenditure (current US$),90.73,59.69,48.75,69.37,D
+47,BM.TRF.PWKR.CD.DT,"Personal remittances, paid (current US$)",94.37,44.5,63.42,69.18,D
+48,NE.CON.PRVT.CD,Households and NPISHs Final consumption expenditure (current US$),91.05,56.85,51.16,69.11,D
+49,NE.EXP.GNFS.KD,Exports of goods and services (constant 2015 US$),87.51,55.77,58.1,69.05,D
+50,NE.GDI.TOTL.KD,Gross capital formation (constant 2015 US$),86.61,63.05,47.96,68.7,D
