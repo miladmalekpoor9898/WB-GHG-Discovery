@@ -1,0 +1,83 @@
+---
+title: "GIAF v2.0 - Gate 2 Report"
+subtitle: "Predictive Assessment Engine"
+date: "`r format(Sys.time(), '%Y-%m-%d %H:%M')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: flatly
+params:
+  candidates:  NULL
+  removed:     NULL
+  performance: NULL
+  ranked:      NULL
+  config:      NULL
+  timing:      NULL
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(data.table)
+library(ggplot2)
+
+candidates  <- params$candidates
+removed     <- params$removed
+performance <- params$performance
+ranked      <- params$ranked
+config      <- params$config
+timing      <- params$timing
+```
+
+## Summary
+
+- Candidate indicators entering Gate 2: **`r nrow(candidates) + nrow(removed)`**
+- Removed as target leakage: **`r nrow(removed)`**
+- Indicators fully scored: **`r nrow(ranked)`**
+- Runtime: **`r timing`**
+
+## Configuration
+
+```{r config-table}
+knitr::kable(data.frame(Setting = names(config), Value = unlist(config)))
+```
+
+## Removed Indicators (Target Leakage)
+
+```{r removed-table}
+knitr::kable(head(removed[, .(`Indicator Code`, `Indicator Name`, Category, MatchedPattern)], 25))
+```
+
+## Model Performance Summary
+
+```{r perf-table}
+knitr::kable(
+  performance[
+    split == "test",
+    .(MeanR2 = round(mean(R2, na.rm = TRUE), 3),
+      MeanRMSE = round(mean(RMSE, na.rm = TRUE), 3)),
+    by = model_type
+  ]
+)
+```
+
+## Best Indicators
+
+```{r top-table}
+knitr::kable(head(ranked[, .(Rank, `Indicator Code`, `Indicator Name`, DQS, IPS)], 25))
+```
+
+## Plots
+
+```{r plots, fig.show='hold', out.width='50%'}
+plot_paths <- c(
+  "output/gate2/plots/ips_histogram.png",
+  "output/gate2/plots/top_indicators.png",
+  "output/gate2/plots/dqs_vs_ips.png",
+  "output/gate2/plots/performance_distribution.png"
+)
+
+for(p in plot_paths){
+  if(file.exists(p)) knitr::include_graphics(p)
+}
+```

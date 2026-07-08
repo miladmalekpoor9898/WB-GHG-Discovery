@@ -1,0 +1,64 @@
+---
+title: "GIAF v2.0 - Gate 3 Report"
+subtitle: "Robustness & Consensus Engine"
+date: "`r format(Sys.time(), '%Y-%m-%d %H:%M')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: flatly
+params:
+  ranked:     NULL
+  kendalls_w: NULL
+  config:     NULL
+  timing:     NULL
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(data.table)
+library(ggplot2)
+
+ranked     <- params$ranked
+kendalls_w <- params$kendalls_w
+config     <- params$config
+timing     <- params$timing
+```
+
+## Summary
+
+- Indicators scored: **`r nrow(ranked)`**
+- Overall cross-algorithm concordance (Kendall's W): **`r round(kendalls_w, 3)`**
+- Runtime: **`r timing`**
+
+## Configuration
+
+```{r config-table}
+knitr::kable(data.frame(Setting = names(config), Value = unlist(config)))
+```
+
+## Tier Distribution
+
+```{r tier-table}
+knitr::kable(ranked[, .N, by = Tier][order(Tier)])
+```
+
+## Best Indicators (Final GDS Ranking)
+
+```{r top-table}
+knitr::kable(head(ranked[, .(Rank, `Indicator Code`, `Indicator Name`, DQS, IPS, RS, GDS, Tier)], 25))
+```
+
+## Plots
+
+```{r plots, fig.show='hold', out.width='50%'}
+plot_paths <- c(
+  "output/gate3/plots/pillar_correlation.png",
+  "output/gate3/plots/tier_distribution.png",
+  "output/gate3/plots/robustness_vs_ips.png"
+)
+
+for(p in plot_paths){
+  if(file.exists(p)) knitr::include_graphics(p)
+}
+```
